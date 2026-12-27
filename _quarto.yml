@@ -1,54 +1,65 @@
 project:
   type: website
   output-dir: docs
+  resources:
+    - fonts
 
 website:
   title: ""
+  favicon: pic/favicon.svg
   navbar:
-    logo: "pic/manylang.png"
+    logo: "pic/manylang-dark.png"
+    logo-alt: "ManyLanguages"
     right:
-      - href: index.qmd
-        text: Home
-      - href: about.qmd
-        text: About
-      - href: collabs.qmd
-        text: Collaborations
+      - text: About
+        menu:
+          - href: about.qmd
+            text: About ManyLanguages
+          - collabs.qmd
+          - partners.qmd
       - text: Studies
-        menu: 
-          - href: calls.qmd
-            text: Call for Projects
+        menu:
           - href: projects.qmd
             text: Projects
+          - href: calls.qmd
+            text: Call for Projects
+      - text: Policies
+        menu:
+          - cocpolicy.qmd
+          - peoplepolicy.qmd
+          - studypolicy.qmd
+          - authorpolicy.qmd
+      - href: https://canvas.psysciacc.org
+        text: Canvas
+        target: _blank
+        rel: noopener
+      - href: join.qmd
+        text: Join and Help
+  page-footer:
+    border: false
+    left: |
+      Contact us at [many-languages at googlegroups dot com](mailto:many-languages@googlegroups.com).
+    right:
       - href: https://forms.gle/9mHjddrMFGzJzVLa8
         text: Feedback
-      - text: Membership
-        menu: 
-          - href: join.qmd
-            text: Join and Help
-          - href: https://canvas.psysciacc.org
-            text: Canvas
-
-      - text: "Policies"
-        menu: 
-        - cocpolicy.qmd
-        - peoplepolicy.qmd
-        - studypolicy.qmd
-        - authorpolicy.qmd
-        - partners.qmd
-    tools:
-        - icon: github
-          href:  https://github.com/many-languages/many-languages.github.io
+        target: _blank
+        rel: noopener
+      - href: https://github.com/many-languages/many-languages.github.io
+        text: GitHub
+        target: _blank
+        rel: noopener
 
 format:
   html:
-    theme: simplex
+    theme: [default, theme.scss]
     css: styles.css
+    link-external-newwindow: true
     toc: true
-    toc-depth: 4
+    toc-depth: 3
     toc-title: Contents
     grid:
-      body-width: 1000px
-      margin-width: 250px
+      body-width: 840px
+      margin-width: 270px
 
 editor: visual
 

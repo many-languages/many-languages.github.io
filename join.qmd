@@ -24,6 +24,7 @@ When you register, the following will happen:
 
 -   You can learn more from the <a href="https://community.canvaslms.com/t5/Student-Guide/tkb-p/student">Canvas Student Guide</a>.
 
+::: videos
 -   Tutorial Videos for Canvas:
 
     -   How to Register
@@ -65,3 +66,4 @@ When you register, the following will happen:
         <source src="https://github.com/psysciacc/psa-videos/raw/main/canvas_groups.mp4" type="video/mp4" />
 
         </video>
+:::

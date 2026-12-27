@@ -30,6 +30,7 @@ ul.task-list li input[type="checkbox"] {
 <script src="site_libs/quarto-search/fuse.min.js"></script>
 <script src="site_libs/quarto-search/quarto-search.js"></script>
 <meta name="quarto:offset" content="./">
+<link href="./pic/favicon.svg" rel="icon" type="image/svg+xml">
 <script src="site_libs/quarto-html/quarto.js" type="module"></script>
 <script src="site_libs/quarto-html/tabsets/tabsets.js" type="module"></script>
 <script src="site_libs/quarto-html/axe/axe-check.js" type="module"></script>
@@ -37,10 +38,10 @@ ul.task-list li input[type="checkbox"] {
 <script src="site_libs/quarto-html/tippy.umd.min.js"></script>
 <script src="site_libs/quarto-html/anchor.min.js"></script>
 <link href="site_libs/quarto-html/tippy.css" rel="stylesheet">
-<link href="site_libs/quarto-html/quarto-syntax-highlighting-587c61ba64f3a5504c4d52d930310e48.css" rel="stylesheet" id="quarto-text-highlighting-styles">
+<link href="site_libs/quarto-html/quarto-syntax-highlighting-dark-b758ccaa5987ceb1b75504551e579abf.css" rel="stylesheet" id="quarto-text-highlighting-styles">
 <script src="site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="site_libs/bootstrap/bootstrap-a7d08c61c75cf97e6f945bd7a6d7ef7e.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<link href="site_libs/bootstrap/bootstrap-435899ca931755b7c49c1efcf371c85b.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="dark">
 <script id="quarto-search-options" type="application/json">{
   "location": "navbar",
   "copy-button": false,
@@ -81,8 +82,8 @@ ul.task-list li input[type="checkbox"] {
       <div class="navbar-container container-fluid">
       <div class="navbar-brand-container mx-auto">
     <a href="./index.html" class="navbar-brand navbar-brand-logo">
-    <img src="./pic/manylang.png" alt="" class="navbar-logo light-content">
-    <img src="./pic/manylang.png" alt="" class="navbar-logo dark-content">
+    <img src="./pic/manylang-dark.png" alt="ManyLanguages" class="navbar-logo light-content">
+    <img src="./pic/manylang-dark.png" alt="ManyLanguages" class="navbar-logo dark-content">
     </a>
   </div>
             <div id="quarto-search" class="" title="Search"></div>
@@ -91,49 +92,37 @@ ul.task-list li input[type="checkbox"] {
 </button>
           <div class="collapse navbar-collapse" id="navbarCollapse">
             <ul class="navbar-nav navbar-nav-scroll ms-auto">
-  <li class="nav-item">
-    <a class="nav-link" href="./index.html"> 
-<span class="menu-text">Home</span></a>
+  <li class="nav-item dropdown ">
+    <a class="nav-link dropdown-toggle" href="#" id="nav-menu-about" role="link" data-bs-toggle="dropdown" aria-expanded="false">
+ <span class="menu-text">About</span>
+    </a>
+    <ul class="dropdown-menu dropdown-menu-end" aria-labelledby="nav-menu-about">    
+        <li>
+    <a class="dropdown-item" href="./about.html">
+ <span class="dropdown-text">About ManyLanguages</span></a>
   </li>  
-  <li class="nav-item">
-    <a class="nav-link active" href="./about.html" aria-current="page"> 
-<span class="menu-text">About</span></a>
+        <li>
+    <a class="dropdown-item" href="./collabs.html">
+ <span class="dropdown-text">Collaborations</span></a>
   </li>  
-  <li class="nav-item">
-    <a class="nav-link" href="./collabs.html"> 
-<span class="menu-text">Collaborations</span></a>
+        <li>
+    <a class="dropdown-item" href="./partners.html">
+ <span class="dropdown-text">Partnerships</span></a>
   </li>  
+    </ul>
+  </li>
   <li class="nav-item dropdown ">
     <a class="nav-link dropdown-toggle" href="#" id="nav-menu-studies" role="link" data-bs-toggle="dropdown" aria-expanded="false">
  <span class="menu-text">Studies</span>
     </a>
     <ul class="dropdown-menu dropdown-menu-end" aria-labelledby="nav-menu-studies">    
         <li>
-    <a class="dropdown-item" href="./calls.html">
- <span class="dropdown-text">Call for Projects</span></a>
-  </li>  
-        <li>
     <a class="dropdown-item" href="./projects.html">
  <span class="dropdown-text">Projects</span></a>
   </li>  
-    </ul>
-  </li>
-  <li class="nav-item">
-    <a class="nav-link" href="https://forms.gle/9mHjddrMFGzJzVLa8"> 
-<span class="menu-text">Feedback</span></a>
-  </li>  
-  <li class="nav-item dropdown ">
-    <a class="nav-link dropdown-toggle" href="#" id="nav-menu-membership" role="link" data-bs-toggle="dropdown" aria-expanded="false">
- <span class="menu-text">Membership</span>
-    </a>
-    <ul class="dropdown-menu dropdown-menu-end" aria-labelledby="nav-menu-membership">    
         <li>
-    <a class="dropdown-item" href="./join.html">
- <span class="dropdown-text">Join and Help</span></a>
-  </li>  
-        <li>
-    <a class="dropdown-item" href="https://canvas.psysciacc.org">
- <span class="dropdown-text">Canvas</span></a>
+    <a class="dropdown-item" href="./calls.html">
+ <span class="dropdown-text">Call for Projects</span></a>
   </li>  
     </ul>
   </li>
@@ -158,16 +147,19 @@ ul.task-list li input[type="checkbox"] {
     <a class="dropdown-item" href="./authorpolicy.html">
  <span class="dropdown-text">Authorship Policies</span></a>
   </li>  
-        <li>
-    <a class="dropdown-item" href="./partners.html">
- <span class="dropdown-text">Partnerships</span></a>
-  </li>  
     </ul>
   </li>
+  <li class="nav-item">
+    <a class="nav-link" href="https://canvas.psysciacc.org" rel="noopener" target="_blank"> 
+<span class="menu-text">Canvas</span></a>
+  </li>  
+  <li class="nav-item">
+    <a class="nav-link" href="./join.html"> 
+<span class="menu-text">Join and Help</span></a>
+  </li>  
 </ul>
           </div> <!-- /navcollapse -->
             <div class="quarto-navbar-tools">
-    <a href="https://github.com/many-languages/many-languages.github.io" title="" class="quarto-navigation-tool px-1" aria-label=""><i class="bi bi-github"></i></a>
 </div>
       </div> <!-- /container-fluid -->
     </nav>
@@ -211,12 +203,14 @@ ul.task-list li input[type="checkbox"] {
 
 <section id="core-values" class="level2">
 <h2 class="anchored" data-anchor-id="core-values"><strong>Core Values</strong></h2>
+<div class="values">
 <ul>
 <li><p><strong>Diversity and inclusion</strong>: Language research is a diverse field that intersects with numerous branches of qualitative and quantitative science. We encourage scientists from all fields to participate in ManyLanguages and support diversity in the types of projects, languages, participants, and researchers in our community.</p></li>
 <li><p><strong>Transparency</strong>: We engage in transparency on all policies, procedures, and projects. Each project will include a pre-registered plan. These plans may include a hypothesis, methods, and analysis for that specific research area. However, we encourage all types of projects, but they should include plans for the project to register and propose to collaborators. All policies are posted on our website for at-large review.</p></li>
 <li><p><strong>Openness</strong>: We believe that the languages sciences can only benefit from open sharing of research. When appropriate, data, code, materials, preprints, etc. will be shared in an open and reusable format. We strive to make these research outputs FAIR (findable, accessible, interoperable, and reusable) by posting to open source platforms and organising information. Given ethical concerns, we will strive to create synthetic or otherwise suitably anonymous research outputs.</p></li>
 <li><p><strong>Responsiveness</strong>: We expect a diversity of ideas and backgrounds within the ManyLanguages community. We will be responsive to criticism, challenges of beliefs, and other feedback within the guidelines of our code of conduct. Policies and procedures will be updated based on discussion and feedback from members.</p></li>
 </ul>
+</div>
 </section>
 <section id="what-manylanguages-offers-the-community" class="level2">
 <h2 class="anchored" data-anchor-id="what-manylanguages-offers-the-community">What ManyLanguages offers the community</h2>
@@ -230,6 +224,7 @@ ul.task-list li input[type="checkbox"] {
 <section id="current-leadership" class="level2">
 <h2 class="anchored" data-anchor-id="current-leadership">Current Leadership</h2>
 <p>The current leadership team consists of:</p>
+<div class="people">
 <ul>
 <li><p><a href="https://timo-b-roettger.github.io/">Timo B. Roettger (Director)</a></p></li>
 <li><p><a href="https://www.aggieerin.com/">Erin M. Buchanan (Deputy Director, Infrastructure Lead)</a></p></li>
@@ -241,6 +236,7 @@ ul.task-list li input[type="checkbox"] {
 <li><p><a href="https://congzhang-linguist.github.io/">Cong Zhang (Community Manager)</a></p></li>
 <li><p><a href="https://en.unimib.it/simona-amenta">Simona Amenta (Project Coordinator)</a></p></li>
 </ul>
+</div>
 
 
 </section>
@@ -333,6 +329,11 @@ ul.task-list li input[type="checkbox"] {
           if (link.dataset.originalHref !== undefined) {
             link.href = link.dataset.originalHref;
           }
+            // target, if specified
+            link.setAttribute("target", "_blank");
+            if (link.getAttribute("rel") === null) {
+              link.setAttribute("rel", "noopener");
+            }
         }
       }
     function tippyHover(el, contentFn, onTriggerFn, onUntriggerFn) {
@@ -647,6 +648,30 @@ ul.task-list li input[type="checkbox"] {
   });
   </script>
 </div> <!-- /content -->
+<footer class="footer">
+  <div class="nav-footer">
+    <div class="nav-footer-left">
+<p>Contact us at <a href="mailto:many-languages@googlegroups.com">many-languages at googlegroups dot com</a>.</p>
+</div>   
+    <div class="nav-footer-center">
+      &nbsp;
+    </div>
+    <div class="nav-footer-right">
+      <ul class="footer-items list-unstyled">
+    <li class="nav-item">
+    <a class="nav-link" href="https://forms.gle/9mHjddrMFGzJzVLa8" rel="noopener" target="_blank">
+<p>Feedback</p>
+</a>
+  </li>  
+    <li class="nav-item">
+    <a class="nav-link" href="https://github.com/many-languages/many-languages.github.io" rel="noopener" target="_blank">
+<p>GitHub</p>
+</a>
+  </li>  
+</ul>
+    </div>
+  </div>
+</footer>
 
 
 

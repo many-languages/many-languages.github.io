@@ -1,0 +1,204 @@
+/*-- scss:defaults --*/
+// ManyLanguages dark theme. The three accents are the petal colours of the logo.
+$indigo-petal: #635CCE;
+$teal-petal: #5CC9CE;
+$green-petal: #9CCE5C;
+
+$ground: #13111f;
+$raised: #1d1a2f;
+$line: #39345a;
+$ink: #f1effa;
+$soft: #bdb8d6;
+$lilac: #a7a2f2; // indigo petal, lightened so that text in it is readable on the ground
+
+$body-bg: $ground;
+$body-color: $ink;
+$primary: $indigo-petal;
+$secondary: $soft;
+$link-color: $teal-petal;
+$link-decoration: underline;
+$border-color: $line;
+$font-family-sans-serif: "Figtree", system-ui, sans-serif;
+$headings-font-family: "Lexend", "Figtree", system-ui, sans-serif;
+$headings-font-weight: 500;
+$headings-color: $ink;
+$font-size-root: 17px;
+$line-height-base: 1.62;
+$navbar-bg: $ground;
+$navbar-fg: $ink;
+$navbar-hl: $teal-petal;
+$footer-bg: $raised;
+$footer-fg: $soft;
+$dropdown-bg: $raised;
+$dropdown-link-color: $ink;
+$dropdown-link-hover-bg: $indigo-petal;
+$dropdown-link-hover-color: #fff;
+$dropdown-border-color: $line;
+$input-bg: $raised;
+$code-color: $green-petal;
+$code-bg: $raised;
+$toc-color: $teal-petal;
+
+/*-- scss:rules --*/
+
+// A petal is a circle with one square corner. The same corner is used on
+// buttons and panels: $petal-corner names the corner that stays square.
+@mixin petal($r, $corner: bottom-left) {
+  border-radius: $r;
+  border-#{$corner}-radius: 0;
+}
+@mixin gutter { padding-inline: max(5vw, 1.1rem); }
+
+body { overflow-x: clip; }
+h1, h2, h3, h4 { letter-spacing: -.012em; text-wrap: balance; }
+a { text-underline-offset: .18em; text-decoration-thickness: 1px; }
+a:hover { color: $green-petal; }
+:focus-visible { outline: 2px solid $green-petal; outline-offset: 3px; }
+::selection { background: $indigo-petal; color: #fff; }
+
+/* Navigation */
+.navbar { border-bottom: 1px solid $line; padding-block: .55rem; }
+.navbar .navbar-container { padding-inline: max(5vw, 1.1rem) !important; max-width: none; }
+.navbar-brand-container { margin-left: 0 !important; padding-left: 0 !important; }
+.navbar-brand { margin-left: 0 !important; padding-left: 0 !important; }
+.navbar-brand img, .navbar-logo { max-height: 38px !important; }
+.navbar .nav-link { padding: .55rem .9rem !important; border-radius: 1.2rem; }
+.navbar .nav-link:hover, .navbar .nav-link.show { color: $teal-petal; }
+.dropdown-menu { padding: .5rem; border-radius: 1rem; border-top-right-radius: 0; }
+.dropdown-item { padding: .5rem .9rem; border-radius: .7rem; }
+.navbar .nav-link[href$="join.html"], .button {
+  background: $green-petal;
+  color: #17220a !important;
+  font-weight: 600;
+  text-decoration: none;
+  @include petal(1.4rem);
+  &:hover { background: $teal-petal; color: #0a2022 !important; }
+}
+.navbar .nav-link[href$="join.html"] { padding-inline: 1.25rem !important; margin-inline: .5rem; }
+
+/* Inside pages */
+#title-block-header { margin: 2.6rem 0 2.2rem; }
+#title-block-header .title { font-size: clamp(2.1rem, 4.5vw, 3.1rem); line-height: 1.08; }
+#title-block-header .title::before {
+  content: "";
+  display: block;
+  width: 3.4rem;
+  height: 3rem;
+  margin-bottom: 1.1rem;
+  background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 62 62'%3E%3Cpath fill='%23635CCE' d='M41 21v20H21a20 20 0 1 1 20-20Z'/%3E%3Cpath fill='%239CCE5C' d='M41 30v11h11a11 11 0 1 0-11-11Z'/%3E%3Cpath fill='%235CC9CE' d='M41 52V41H30a11 11 0 1 0 11 11Z'/%3E%3C/svg%3E") left center / contain no-repeat;
+}
+.quarto-title-meta-heading { color: $soft; text-transform: none; font-size: .85rem; }
+main.content section > h1 { font-size: 1.9rem; margin-top: 3.2rem; }
+main.content section > h2 { font-size: 1.55rem; margin-top: 2.8rem; padding-bottom: 0; border-bottom: 0; }
+main.content section > h3 { font-size: 1.2rem; margin-top: 2rem; }
+main.content h2 strong, main.content h3 strong { font-weight: inherit; }
+main.content li { margin-bottom: .35rem; }
+main.content li::marker { color: $lilac; }
+#quarto-margin-sidebar { padding-top: 3rem; }
+.sidebar nav[role="doc-toc"] > h2 { color: $soft; font-size: .95rem; font-family: $font-family-sans-serif; }
+.sidebar nav[role="doc-toc"] ul > li > a { color: $soft; border-left-color: $line; padding-block: .3rem; }
+.sidebar nav[role="doc-toc"] ul > li > a.active, .sidebar nav[role="doc-toc"] ul > li > a:hover {
+  color: $teal-petal !important; border-left-color: $teal-petal !important;
+}
+main.content .table {
+  --bs-table-bg: transparent;
+  --bs-table-striped-bg: transparent;
+  --bs-table-color: #{$ink};
+  --bs-table-striped-color: #{$ink};
+  border-color: $line;
+  th { color: $lilac; font-weight: 600; }
+  td, th { padding: .8rem 1rem .8rem 0; vertical-align: top; }
+  td:first-child { font-weight: 600; }
+}
+main.content img:not(.world) { background: #fff; padding: 1rem; border-radius: 1.2rem; border-bottom-left-radius: 0; }
+
+/* About: values as a grid, leadership as a list of links */
+.values > ul {
+  list-style: none; padding: 0; margin-top: 1.4rem;
+  display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 340px), 1fr)); gap: 1rem;
+  > li { background: $raised; padding: 1.7rem 1.7rem .9rem; margin: 0; @include petal(2rem, bottom-right); }
+  > li:nth-child(2) { border-radius: 2rem; border-bottom-left-radius: 0; }
+  > li:nth-child(3) { border-radius: 2rem; border-top-right-radius: 0; }
+  > li:nth-child(4) { border-radius: 2rem; border-top-left-radius: 0; }
+  strong { font-family: $headings-font-family; font-weight: 500; font-size: 1.2rem; color: $green-petal; }
+  li:nth-child(2) strong { color: $teal-petal; }
+  li:nth-child(3) strong { color: $lilac; }
+}
+.people > ul {
+  list-style: none; padding: 0;
+  display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 340px), 1fr)); column-gap: 2rem;
+  li { margin: 0; border-bottom: 1px solid $line; }
+  p { margin: 0; }
+  a { display: block; padding: .95rem 0; color: $ink; text-decoration: none; }
+  a:hover { color: $green-petal; }
+}
+
+/* Projects: one panel each, in the logo colours */
+.project { margin-top: 1.6rem; padding: 2.1rem clamp(1.3rem, 4vw, 2.6rem) 1.3rem; background: $raised; @include petal(2.6rem, bottom-right); }
+.project h1 { margin-top: 0 !important; color: $lilac; }
+.project ~ .project { border-radius: 2.6rem; border-bottom-left-radius: 0; h1 { color: $teal-petal; } }
+.project ~ .project ~ .project { border-radius: 2.6rem; border-top-right-radius: 0; h1 { color: $green-petal; } }
+
+/* Join: tutorial videos side by side */
+.videos > ul > li > ul {
+  list-style: none; padding: 0; margin-top: 1rem;
+  display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 300px), 1fr)); gap: 1.6rem;
+  video { width: 100%; height: auto; aspect-ratio: 16/9; background: $raised; border-radius: 1.2rem; border-bottom-left-radius: 0; }
+}
+
+/* Home */
+body.home #quarto-content { display: block; padding: 0; }
+body.home main { padding: 0; margin: 0; max-width: none; }
+body.home #title-block-header { display: none; }
+.hero {
+  position: relative;
+  display: grid; align-items: center;
+  min-height: min(43rem, 82vh);
+  overflow: hidden;
+  @include gutter;
+  > p { margin: 0; }
+  .world { position: absolute; width: 74vw; max-width: none; right: -6vw; top: 50%; transform: translateY(-50%); }
+}
+.hero-text {
+  position: relative; max-width: 31rem;
+  h1 { font-size: clamp(2.3rem, 4.5vw, 4rem) !important; line-height: 1.02; margin: 0 0 1.3rem !important; }
+  p { font-size: 1.22rem; line-height: 1.5; }
+  p:last-child { margin: 2rem 0 0; display: flex; flex-wrap: wrap; gap: .8rem; }
+}
+.button { display: inline-block; font-size: 1.05rem; padding: .7rem 1.5rem; }
+.button.quiet { background: $ground; color: $ink !important; box-shadow: inset 0 0 0 1.5px $lilac; &:hover { background: $indigo-petal; color: #fff !important; } }
+.band { @include gutter; padding-block: clamp(3rem, 6vw, 5.5rem); }
+.band h2 { font-size: clamp(1.8rem, 3.4vw, 2.6rem) !important; margin: 0 0 1.5rem !important; }
+.vision { background: $indigo-petal; color: #fff; h2 { color: #fff; } a, a:hover { color: #fff; } }
+.vision section, section.vision { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 2fr); gap: 1rem 4rem; }
+.vision-text { max-width: 46rem; font-size: 1.15rem; p:last-child { margin-bottom: 0; } }
+.study-list {
+  display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 1.2rem;
+  p { margin: 0; display: grid; }
+  a {
+    display: flex; align-items: flex-end; min-height: 17rem; padding: 2.2rem;
+    font: 500 1.5rem/1.22 $headings-font-family; text-decoration: none;
+    color: #fff; background: $indigo-petal; @include petal(7rem, bottom-right);
+    padding-left: 3rem; padding-bottom: 3.2rem;
+    transition: transform .2s;
+  }
+  p:nth-child(2) a { color: #0a2022; background: $teal-petal; }
+  p:nth-child(3) a { color: #17220a; background: $green-petal; }
+  a:hover { transform: translateY(-6px); }
+}
+.map { padding-top: 0; iframe { display: block; border-radius: 2rem; border-bottom-left-radius: 0; background: $raised; } }
+
+/* Footer */
+.nav-footer { padding: 2rem max(5vw, 1.1rem) !important; font-size: .95rem; background: $raised; }
+.nav-footer a { color: $ink; }
+body.home .nav-footer { margin-top: 0; }
+
+@media (max-width: 991px) {
+  .navbar .nav-link[href$="join.html"] { display: inline-block; margin: .5rem 0; }
+}
+@media (max-width: 860px) {
+  .hero { min-height: 0; padding-block: 0 3rem; .world { position: static; transform: none; width: 116vw; margin: 1.5rem -12vw 1rem; } }
+  .vision section, section.vision, .study-list { grid-template-columns: minmax(0, 1fr); }
+  .study-list a { min-height: 11rem; border-radius: 4rem; border-bottom-right-radius: 0; }
+}
+@media (prefers-reduced-motion: reduce) { .study-list a { transition: none; &:hover { transform: none; } } }

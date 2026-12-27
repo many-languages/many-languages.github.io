@@ -30,6 +30,7 @@ ul.task-list li input[type="checkbox"] {
 <script src="site_libs/quarto-search/fuse.min.js"></script>
 <script src="site_libs/quarto-search/quarto-search.js"></script>
 <meta name="quarto:offset" content="./">
+<link href="./pic/favicon.svg" rel="icon" type="image/svg+xml">
 <script src="site_libs/quarto-html/quarto.js" type="module"></script>
 <script src="site_libs/quarto-html/tabsets/tabsets.js" type="module"></script>
 <script src="site_libs/quarto-html/axe/axe-check.js" type="module"></script>
@@ -37,10 +38,10 @@ ul.task-list li input[type="checkbox"] {
 <script src="site_libs/quarto-html/tippy.umd.min.js"></script>
 <script src="site_libs/quarto-html/anchor.min.js"></script>
 <link href="site_libs/quarto-html/tippy.css" rel="stylesheet">
-<link href="site_libs/quarto-html/quarto-syntax-highlighting-587c61ba64f3a5504c4d52d930310e48.css" rel="stylesheet" id="quarto-text-highlighting-styles">
+<link href="site_libs/quarto-html/quarto-syntax-highlighting-dark-b758ccaa5987ceb1b75504551e579abf.css" rel="stylesheet" id="quarto-text-highlighting-styles">
 <script src="site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="site_libs/bootstrap/bootstrap-a7d08c61c75cf97e6f945bd7a6d7ef7e.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<link href="site_libs/bootstrap/bootstrap-435899ca931755b7c49c1efcf371c85b.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="dark">
 <script id="quarto-search-options" type="application/json">{
   "location": "navbar",
   "copy-button": false,
@@ -81,8 +82,8 @@ ul.task-list li input[type="checkbox"] {
       <div class="navbar-container container-fluid">
       <div class="navbar-brand-container mx-auto">
     <a href="./index.html" class="navbar-brand navbar-brand-logo">
-    <img src="./pic/manylang.png" alt="" class="navbar-logo light-content">
-    <img src="./pic/manylang.png" alt="" class="navbar-logo dark-content">
+    <img src="./pic/manylang-dark.png" alt="ManyLanguages" class="navbar-logo light-content">
+    <img src="./pic/manylang-dark.png" alt="ManyLanguages" class="navbar-logo dark-content">
     </a>
   </div>
             <div id="quarto-search" class="" title="Search"></div>
@@ -91,49 +92,37 @@ ul.task-list li input[type="checkbox"] {
 </button>
           <div class="collapse navbar-collapse" id="navbarCollapse">
             <ul class="navbar-nav navbar-nav-scroll ms-auto">
-  <li class="nav-item">
-    <a class="nav-link" href="./index.html"> 
-<span class="menu-text">Home</span></a>
+  <li class="nav-item dropdown ">
+    <a class="nav-link dropdown-toggle" href="#" id="nav-menu-about" role="link" data-bs-toggle="dropdown" aria-expanded="false">
+ <span class="menu-text">About</span>
+    </a>
+    <ul class="dropdown-menu dropdown-menu-end" aria-labelledby="nav-menu-about">    
+        <li>
+    <a class="dropdown-item" href="./about.html">
+ <span class="dropdown-text">About ManyLanguages</span></a>
   </li>  
-  <li class="nav-item">
-    <a class="nav-link" href="./about.html"> 
-<span class="menu-text">About</span></a>
+        <li>
+    <a class="dropdown-item" href="./collabs.html">
+ <span class="dropdown-text">Collaborations</span></a>
   </li>  
-  <li class="nav-item">
-    <a class="nav-link" href="./collabs.html"> 
-<span class="menu-text">Collaborations</span></a>
+        <li>
+    <a class="dropdown-item" href="./partners.html">
+ <span class="dropdown-text">Partnerships</span></a>
   </li>  
+    </ul>
+  </li>
   <li class="nav-item dropdown ">
     <a class="nav-link dropdown-toggle" href="#" id="nav-menu-studies" role="link" data-bs-toggle="dropdown" aria-expanded="false">
  <span class="menu-text">Studies</span>
     </a>
     <ul class="dropdown-menu dropdown-menu-end" aria-labelledby="nav-menu-studies">    
         <li>
-    <a class="dropdown-item" href="./calls.html">
- <span class="dropdown-text">Call for Projects</span></a>
-  </li>  
-        <li>
     <a class="dropdown-item" href="./projects.html">
  <span class="dropdown-text">Projects</span></a>
   </li>  
-    </ul>
-  </li>
-  <li class="nav-item">
-    <a class="nav-link" href="https://forms.gle/9mHjddrMFGzJzVLa8"> 
-<span class="menu-text">Feedback</span></a>
-  </li>  
-  <li class="nav-item dropdown ">
-    <a class="nav-link dropdown-toggle" href="#" id="nav-menu-membership" role="link" data-bs-toggle="dropdown" aria-expanded="false">
- <span class="menu-text">Membership</span>
-    </a>
-    <ul class="dropdown-menu dropdown-menu-end" aria-labelledby="nav-menu-membership">    
         <li>
-    <a class="dropdown-item" href="./join.html">
- <span class="dropdown-text">Join and Help</span></a>
-  </li>  
-        <li>
-    <a class="dropdown-item" href="https://canvas.psysciacc.org">
- <span class="dropdown-text">Canvas</span></a>
+    <a class="dropdown-item" href="./calls.html">
+ <span class="dropdown-text">Call for Projects</span></a>
   </li>  
     </ul>
   </li>
@@ -158,16 +147,19 @@ ul.task-list li input[type="checkbox"] {
     <a class="dropdown-item" href="./authorpolicy.html">
  <span class="dropdown-text">Authorship Policies</span></a>
   </li>  
-        <li>
-    <a class="dropdown-item" href="./partners.html">
- <span class="dropdown-text">Partnerships</span></a>
-  </li>  
     </ul>
   </li>
+  <li class="nav-item">
+    <a class="nav-link" href="https://canvas.psysciacc.org" rel="noopener" target="_blank"> 
+<span class="menu-text">Canvas</span></a>
+  </li>  
+  <li class="nav-item">
+    <a class="nav-link" href="./join.html"> 
+<span class="menu-text">Join and Help</span></a>
+  </li>  
 </ul>
           </div> <!-- /navcollapse -->
             <div class="quarto-navbar-tools">
-    <a href="https://github.com/many-languages/many-languages.github.io" title="" class="quarto-navigation-tool px-1" aria-label=""><i class="bi bi-github"></i></a>
 </div>
       </div> <!-- /container-fluid -->
     </nav>
@@ -209,31 +201,30 @@ ul.task-list li input[type="checkbox"] {
 </header>
 
 
-<section id="ml1-manytones" class="level1">
+<section id="ml1-manytones" class="level1 project">
 <h1>ML1: ManyTones</h1>
 <p>Variations in onset fundamental frequency (f0) of vowels have been systematically found to be influenced by the laryngeal states of adjacent consonants — the onset f0 of a vowel is higher following a voiceless compared to a voiced obstruent. This phenomenon, the consonant-related f0 perturbation (CF0), has been considered to be a key source of tonogenesis. Previous findings on phonetic explanations of tonal development include listeners’ ability to detect small CF0 perturbations, use of f0 perturbations as cues for laryngeal contrasts, and the emergence of f0 perturbations as primary cues when other consonantal cues diminish. Despite extensive acoustic and perceptual studies, the understanding of CF0 perception remains limited. This project aims to investigate the perception of minimal perceptible f0 perturbations, both in magnitude and timing, over many languages, and to gain insights on dynamic pitch perception in speech. Additionally, we propose to explore the effects of language background and musical training on CF0 perception. In this proposal, we detail the plans for developing and deploying an online framework for large-scale CF0 perception data that can be made use of by speech laboratories across the globe so as to enrich our knowledge of CF0 informed by many languages.</p>
 <ul>
 <li><p>Email to reach the team: <a href="mailto:manytones@many-languages.com">manytones@many-languages.com</a></p></li>
 <li><p><a href="https://chenchenzi.github.io/manytones/">Website</a></p></li>
 </ul>
-<p>&nbsp; &nbsp;</p>
 </section>
-<section id="ml2-claps---a-crosslinguistic-approach-to-passive-semantics" class="level1">
+<section id="ml2-claps---a-crosslinguistic-approach-to-passive-semantics" class="level1 project">
 <h1>ML2: CLAPS - A Crosslinguistic Approach to Passive Semantics</h1>
 <p>Passives (e.g., The man was pushed by the woman) have long served as key testing ground for debates between the representation and acquisition of syntax, as well as typological debates surrounding putative linguistic universals. Several recent articles have proposed that, across languages, the passive is associated with the semantic property of affectedness (i.e., “[B] (mapped onto the surface [passive] subject) is in a state or circumstance characterized by [A] (mapped onto the by-object or an understood argument) having acted upon it”. Preliminary support for this claim comes from grammatical-acceptability judgments studies of Balinese, English, Hebrew, Indonesian and Mandarin which found that independently-obtained verb-by-verb ratings of semantic affectedness predict verbs’ acceptability in passive constructions, but not (or, at least, to a significantly lesser extent) active constructions (e.g., The woman pushed the man) or pseudo-passive topicalizization/focus constructions (e.g., The man, the woman pushed). The CLAPS project investigates whether this finding generalizes to a wider sample of typologically-distinct languages, and thus provides important new evidence regarding the claim that this semantic property of the passive constitutes a typological universal.</p>
 <ul>
 <li>Email to reach the team: <a href="mailto:ben.ambridge@manchester.ac.uk">ben.ambridge at manchester dot ac dot uk</a></li>
 </ul>
 </section>
-<section id="ml3-many-uses" class="level1">
+<section id="ml3-many-uses" class="level1 project">
 <h1>ML3: Many Uses</h1>
 <p>Norms are essential for quantifying relations between words. These relations are often assessed via associative and semantic norms, but these measures may overlook how interactive properties also shape a word’s meaning. Recently, Maxwell et al.&nbsp;(2024) explored this possibility by developing a set of affordance norms for concrete nouns, which measured perceived actor-object interactions. Using an open-ended response format, the authors computed three affordance measures for 2825 concrete English nouns: Affordance strength (AFS), affordance proportion (AFP), and affordances set size (AFSS). These measures correlated with embodied ratings (e.g., body-object interaction (BOI) and sensorimotor strength) but showed low overlap with associative/semantic measures. This suggests that affordance measures capture unique information relative to associative/semantic norms. Our proposed study will build upon this work in two ways. First, we will expand Maxwell et al.’s English norms, providing greater overlap with previously normed datasets. Second, we will extend data collection to six additional languages. Across all languages, we will test for correlations between affordance embodied measures (Aim 1), affordance and associative/semantic measures (Aim 2), and test whether AFSS can predict semantic priming effects (Aim 3). Finally, we will explore whether affordance norms are consistent across our target languages (Aim 4).</p>
 <ul>
 <li>Email to reach the team: <a href="mailto:nicholas.maxwell@msutexas.edu">nicholas.maxwell at msutexas dot edu</a></li>
 </ul>
-
-
 </section>
+
+
 
 </main> <!-- /main -->
 <script id="quarto-html-after-body" type="application/javascript">
@@ -323,6 +314,11 @@ ul.task-list li input[type="checkbox"] {
           if (link.dataset.originalHref !== undefined) {
             link.href = link.dataset.originalHref;
           }
+            // target, if specified
+            link.setAttribute("target", "_blank");
+            if (link.getAttribute("rel") === null) {
+              link.setAttribute("rel", "noopener");
+            }
         }
       }
     function tippyHover(el, contentFn, onTriggerFn, onUntriggerFn) {
@@ -637,6 +633,30 @@ ul.task-list li input[type="checkbox"] {
   });
   </script>
 </div> <!-- /content -->
+<footer class="footer">
+  <div class="nav-footer">
+    <div class="nav-footer-left">
+<p>Contact us at <a href="mailto:many-languages@googlegroups.com">many-languages at googlegroups dot com</a>.</p>
+</div>   
+    <div class="nav-footer-center">
+      &nbsp;
+    </div>
+    <div class="nav-footer-right">
+      <ul class="footer-items list-unstyled">
+    <li class="nav-item">
+    <a class="nav-link" href="https://forms.gle/9mHjddrMFGzJzVLa8" rel="noopener" target="_blank">
+<p>Feedback</p>
+</a>
+  </li>  
+    <li class="nav-item">
+    <a class="nav-link" href="https://github.com/many-languages/many-languages.github.io" rel="noopener" target="_blank">
+<p>GitHub</p>
+</a>
+  </li>  
+</ul>
+    </div>
+  </div>
+</footer>
 
 
 

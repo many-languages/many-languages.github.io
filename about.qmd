@@ -4,6 +4,7 @@ title: "About ManyLanguages"
 
 ## **Core Values**
 
+::: values
 - **Diversity and inclusion**: Language research is a diverse field that intersects with numerous branches of qualitative and quantitative science. We encourage scientists from all fields to participate in ManyLanguages and support diversity in the types of projects, languages, participants, and researchers in our community.
 
 - **Transparency**: We engage in transparency on all policies, procedures, and projects. Each project will include a pre-registered plan. These plans may include a hypothesis, methods, and analysis for that specific research area. However, we encourage all types of projects, but they should include plans for the project to register and propose to collaborators. All policies are posted on our website for at-large review.
@@ -11,6 +12,8 @@ title: "About ManyLanguages"
 - **Openness**: We believe that the languages sciences can only benefit from open sharing of research. When appropriate, data, code, materials, preprints, etc. will be shared in an open and reusable format. We strive to make these research outputs FAIR (findable, accessible, interoperable, and reusable) by posting to open source platforms and organising information. Given ethical concerns, we will strive to create synthetic or otherwise suitably anonymous research outputs.
 
 - **Responsiveness**: We expect a diversity of ideas and backgrounds within the ManyLanguages community. We will be responsive to criticism, challenges of beliefs, and other feedback within the guidelines of our code of conduct. Policies and procedures will be updated based on discussion and feedback from members.
+
+:::
 
 ## What ManyLanguages offers the community
 
@@ -26,6 +29,7 @@ Please use this [form](https://forms.gle/9mHjddrMFGzJzVLa8) to give feedback to 
 
 The current leadership team consists of:
 
+::: people
 - [Timo B. Roettger (Director)](https://timo-b-roettger.github.io/)
 
 - [Erin M. Buchanan (Deputy Director, Infrastructure Lead)](https://www.aggieerin.com/)
@@ -43,3 +47,4 @@ The current leadership team consists of:
 - [Cong Zhang (Community Manager)](https://congzhang-linguist.github.io/)
 
 - [Simona Amenta (Project Coordinator)](https://en.unimib.it/simona-amenta)
+:::

@@ -1,21 +1,51 @@
 ---
 title: "ManyLanguages"
+page-layout: full
+toc: false
+title-block-style: none
+body-classes: home
 ---
 
-## Vision Statement
+::: hero
+![](pic/petal-world.svg){.world alt=""}
+
+::: hero-text
+# ManyLanguages {.unlisted}
 
 ManyLanguages is a globally distributed network of language science laboratories that coordinates data collection for democratically selected studies.
 
+[Join Many Languages](join.qmd){.button} [Projects](projects.qmd){.button .quiet}
+:::
+:::
+
+::: {.band .vision}
+## Vision Statement
+
+::: vision-text
 Our mission is to facilitate the connection between language science researchers to diversify the languages, participants, researchers, and projects represented in the language sciences. We will facilitate the collection of evidence across the language sciences by supporting a distributed laboratory network that is ongoing, diverse, and inclusive. We embrace open science principles by sharing collected data, materials, translations, and other research outputs from the network. We strive to engage research across a broad spectrum of language sciences creating an inclusive and diverse environment for ideas, investigation, and participation.
 
 Contact us at [many-languages at googlegroups dot com](mailto:many-languages@googlegroups.com).
+:::
+:::
 
-------------------------------------------------------------------------
+::: {.band .studies}
+## Projects
 
+::: study-list
+[ML1: ManyTones](projects.qmd#ml1-manytones)
+
+[ML2: CLAPS - A Crosslinguistic Approach to Passive Semantics](projects.qmd#ml2-claps---a-crosslinguistic-approach-to-passive-semantics)
+
+[ML3: Many Uses](projects.qmd#ml3-many-uses)
+:::
+:::
+
+::: {.band .map}
 <a href = "https://shiny.thedoomlab.com/psadata/ManyLanguagesMap/" target = "_blank"> Click here to view the member map full screen.</a> It may take a moment to load below on this page.
 
 ::: iframe-container
-<iframe src="https://shiny.thedoomlab.com/psadata/ManyLanguagesMap/" width="100%" height="800" style="border:none;">
+<iframe src="https://shiny.thedoomlab.com/psadata/ManyLanguagesMap/" width="100%" height="800" style="border:none;" title="ManyLanguages member map" loading="lazy">
 
 </iframe>
+:::
 :::
