@@ -1,0 +1,65 @@
+# Refreshes the member map on the homepage once a month and publishes it.
+# To run it at any time: Actions > Refresh member map > Run workflow.
+# If the member dashboard can't be read, the job stops, the last map stays
+# in place, and an issue is opened.
+name: Refresh member map
+
+on:
+  schedule:
+    - cron: "17 6 1 * *" # the 1st of every month, 06:17 UTC
+  workflow_dispatch:
+  push: # temporary: one test run on this branch
+    branches: [revamp-26]
+    paths: [.github/workflows/member-map.yml]
+
+permissions:
+  contents: write # save the new map
+  pages: write # publish it
+  issues: write # report a failure
+
+concurrency: member-map
+
+env:
+  GH_TOKEN: ${{ github.token }}
+  QUARTO: 1.8.26 # the version the rest of the site was rendered with
+
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v7
+
+      - name: Install Quarto
+        run: |
+          curl -fsSL --retry 3 -o "$RUNNER_TEMP/quarto.deb" \
+            "https://github.com/quarto-dev/quarto-cli/releases/download/v$QUARTO/quarto-$QUARTO-linux-amd64.deb"
+          sudo dpkg -i "$RUNNER_TEMP/quarto.deb"
+
+      - name: Read the current numbers and redraw the map
+        run: quarto run tools/member-map.ts
+
+      - name: Render the homepage
+        run: quarto render index.qmd
+
+      - name: Save
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add tools/members.json _member-map.qmd docs
+          git diff --cached --quiet || git commit -m "Refresh the member map"
+          git push
+
+      # GitHub does not publish the site by itself after a push made by a job
+      - name: Publish
+        if: github.ref_name == github.event.repository.default_branch
+        run: gh api -X POST "repos/$GITHUB_REPOSITORY/pages/builds"
+
+      - name: Report a failure
+        if: failure()
+        run: |
+          title="The monthly member map refresh failed"
+          open=$(gh issue list --state open --search "in:title \"$title\"" --json number --jq length)
+          if [ "$open" = 0 ]; then
+            gh issue create --title "$title" --body "The homepage still shows the last map that worked. Details: $GITHUB_SERVER_URL/$GITHUB_REPOSITORY/actions/runs/$GITHUB_RUN_ID"
+          fi

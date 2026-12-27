@@ -1,4 +1,5 @@
-// Refreshes the member map on the homepage. Run from the main folder:
+// Refreshes the member map on the homepage. GitHub runs it once a month, see
+// .github/workflows/member-map.yml. To run it yourself, from the main folder:
 //
 //   quarto run tools/member-map.ts
 //
@@ -31,8 +32,8 @@ interface Petal extends Place { x: number; y: number; r: number }
 // The dashboard is an R Shiny app. It sends its data over a WebSocket once
 // the browser has said which outputs are visible.
 function readDashboard(): Promise<Record<string, any>> {
-  const url = DASHBOARD.replace("https", "wss") + "__sockjs__/n=manylanguagesmap/000/" +
-    crypto.randomUUID().slice(0, 8) + "/websocket";
+  const id = crypto.randomUUID().replaceAll("-", ""); // the dashboard refuses an id it has seen before
+  const url = DASHBOARD.replace("https", "wss") + `__sockjs__/n=${id.slice(0, 18)}/000/${id.slice(-8)}/websocket`;
   const visible = { ".clientdata_output_user_map_hidden": false, ".clientdata_output_user_map_width": 1000,
     ".clientdata_output_user_map_height": 400, ".clientdata_output_map_note_hidden": false };
   return new Promise((resolve, reject) => {
@@ -50,6 +51,7 @@ function readDashboard(): Promise<Record<string, any>> {
         socket.send(JSON.stringify(["0#0|o|"]));
         socket.send(JSON.stringify(["1#0|m|" + JSON.stringify({ method: "init", data: visible })]));
       }
+      if (data[0] === "c") finish(new Error("The dashboard closed the connection: " + data));
       if (data[0] !== "a") return;
       for (const frame of JSON.parse(data.slice(1))) {
         const text = frame.split("|m|")[1];
@@ -58,6 +60,18 @@ function readDashboard(): Promise<Record<string, any>> {
       if (values.user_map && values.map_note) finish();
     };
   });
+}
+
+async function readWithRetries(tries = 3): Promise<Record<string, any>> {
+  for (let i = 1; ; i++) {
+    try {
+      return await readDashboard();
+    } catch (error) {
+      if (i === tries) throw error;
+      console.log(`${(error as Error).message} Trying again.`);
+      await new Promise((wait) => setTimeout(wait, 10000));
+    }
+  }
 }
 
 function parse(values: Record<string, any>): Data {
@@ -76,6 +90,7 @@ function parse(values: Record<string, any>): Data {
   const [shown, members, stated, byEmail] = note.slice(1).map(Number);
   const list = [...places.values()].sort((a, b) => a.name.localeCompare(b.name, "en"));
   const sum = list.reduce((n, p) => n + p.members, 0);
+  if (!sum) throw new Error("The dashboard shows no members.");
   if (sum !== shown) throw new Error(`The countries add up to ${sum} members, but the dashboard says ${shown}.`);
   return { date: new Date().toISOString().slice(0, 10), members, shown, stated, byEmail, places: list };
 }
@@ -213,7 +228,7 @@ ${data.places.map((p) => `<li><span>${escape(p.name)}</span> <span>${p.members}<
 
 const base = JSON.parse(await Deno.readTextFile(LAND));
 if (!Deno.args.includes("--offline")) {
-  await Deno.writeTextFile(DATA, JSON.stringify(parse(await readDashboard()), null, 1) + "\n");
+  await Deno.writeTextFile(DATA, JSON.stringify(parse(await readWithRetries()), null, 1) + "\n");
 }
 const data: Data = JSON.parse(await Deno.readTextFile(DATA));
 await Deno.writeTextFile(OUTPUT, draw(data, base));
