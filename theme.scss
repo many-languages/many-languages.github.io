@@ -256,7 +256,36 @@ body.home #title-block-header { display: none; }
   p:nth-child(3) a { color: #17220a; background: $green-petal; }
   a:hover { transform: translateY(-6px); }
 }
-.map { padding-top: 0; iframe { display: block; border-radius: 2rem; border-bottom-left-radius: 0; background: $raised; } }
+
+/* Member map, drawn by tools/member-map.ts. Both maps have the same scale of petals. */
+.map { padding-top: 0; }
+.member-map {
+  position: relative; display: grid; grid-template-columns: 880fr 560fr; gap: 1.6rem; align-items: start;
+  figure { margin: 0; }
+  svg { display: block; width: 100%; height: auto; overflow: visible; }
+  .land { fill: #2b2745; }
+  .frame { fill: none; stroke: $lilac; stroke-width: 1.5; }
+  .petal path { fill: $teal-petal; stroke: $ground; stroke-width: 1.5; }
+  .hit { fill: transparent; }
+  text { font-family: $headings-font-family; font-weight: 500; pointer-events: none; }
+  .number { fill: #0a2022; text-anchor: middle; }
+  .name { fill: $ink; font-size: 15px; font-weight: 400; stroke: $ground; stroke-width: 4px; stroke-linejoin: round; paint-order: stroke; }
+  [data-label]:hover .petal path { fill: $green-petal; }
+  .member-europe svg { overflow: hidden; border: 1.5px solid $lilac; @include petal(1.6rem, bottom-left); }
+  figcaption { margin-top: .6rem; color: $soft; font-size: .95rem; }
+}
+.member-tip {
+  position: absolute; z-index: 2; transform: translate(-50%, calc(-100% - .5rem)); pointer-events: none; white-space: nowrap;
+  padding: .5rem .95rem; background: $ink; color: $ground; font-size: .95rem; line-height: 1.35; @include petal(.9rem, bottom-left);
+  strong { display: block; }
+}
+.member-note { max-width: 46rem; margin: 1.6rem 0 1rem; color: $soft; }
+.member-list {
+  margin-bottom: 1.2rem;
+  summary { width: fit-content; padding-block: .4rem; color: $teal-petal; cursor: pointer; }
+  ul { list-style: none; margin: .8rem 0 0; padding: 0; columns: 13rem; column-gap: 2.5rem; }
+  li { display: flex; justify-content: space-between; gap: 1rem; margin: 0; padding-block: .3rem; border-bottom: 1px solid $line; break-inside: avoid; }
+}
 
 /* Footer */
 .nav-footer { padding: 2rem max(5vw, 1.1rem) !important; font-size: .95rem; background: $raised; }
@@ -274,6 +303,9 @@ body.home .nav-footer { margin-top: 0; }
   .study-list a { min-height: 9rem; padding: 2rem 2.4rem; border-radius: 4rem; border-bottom-right-radius: 0; }
 }
 @media (max-width: 860px) {
+  // The maps stand below each other, so their petals are enlarged to the same size
+  .member-map { grid-template-columns: minmax(0, 1fr); .name, .number.small { display: none; } }
+  .member-world .petal { transform: scale(1.6); }
   .vision section, section.vision { grid-template-columns: minmax(0, 1fr); }
 }
 @media (max-width: 600px) {

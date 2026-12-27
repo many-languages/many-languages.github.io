@@ -21,6 +21,7 @@ GitHub Pages publishes what is in `docs/`, so an edit without step 3 does not sh
 | Newsletter archive | `newsletter.qmd` |
 | Open a new call | Copy the text of `_call-template.qmd` into `calls.qmd` and fill in the dates and links |
 | Study process diagram | `_study-flow.qmd` |
+| Member map on the homepage | Run `quarto run tools/member-map.ts`, which reads the current numbers from the member dashboard and redraws the map, then `quarto render` |
 | Colors, fonts and layout | `theme.scss`, with the font files listed in `styles.css` |
 
 Comments in each file explain how its entries work.
