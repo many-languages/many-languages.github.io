@@ -1,5 +1,6 @@
 ---
 title: "Join Many Languages"
+description: "How to register as a member of ManyLanguages and how to use Canvas."
 ---
 
 To register for our membership website, please visit <https://member.psysciacc.org/>. You can register for the Psychological Science Accelerator and/or ManyLanguages, as we use the same Canvas system to communicate with members and track studies.

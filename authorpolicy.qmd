@@ -1,5 +1,6 @@
 ---
 title: "Authorship Policies"
+description: "Collaboration agreements, CRediT roles and authorship in ManyLanguages studies."
 date: "2023-08-03"
 ---
 
@@ -21,7 +22,7 @@ All studies will include a collaboration agreement with the following sections (
 
 ## CRediT
 
-We will use CRediT guidelines to establish roles and denote the contributions for each member of a project. Each author must usually complete at least **two** CRediT categories for inclusion on a manuscript for publication. Journal policies often require that all authors must include Writing - Review & Editing. The definitions for CRediT are purposely vague in order to be flexible. However, we provide a table below that gives a general idea of how each project may define contributions for projects (taken from [here](https://manyprimates.github.io/authorship/) and edited).
+We will use CRediT guidelines to establish roles and denote the contributions for each member of a project. Each author must usually complete at least **two** CRediT categories for inclusion on a manuscript for publication. Journal policies often require that all authors must include Writing – review & editing. The definitions for CRediT are purposely vague in order to be flexible. However, we provide a table below that gives a general idea of how each project may define contributions for projects (taken from [here](https://manyprimates.github.io/authorship/) and edited).
 
 | Contributor Role | Role Definition |
 |----|----|
@@ -34,9 +35,11 @@ We will use CRediT guidelines to establish roles and denote the contributions fo
 | Project Administration | Management and coordination responsibility for the research activity planning and execution. Preparing and disseminating protocols and coding instructions. Ensuring that deadlines are met. |
 | Resources | Developing or providing critical instrumentation or equipment to institutions other than one's own. Providing translation or other services for materials, stimuli, etc. |
 | Software | Programming, software development; designing computer programs; implementation of the computer code and supporting algorithms; testing of existing code components. |
+| Supervision | Oversight and leadership responsibility for the research activity planning and execution, including mentorship external to the core team. |
 | Validation | Verification of the overall replication/reproducibility of results/experiments and other research outputs. |
-| Visualisation | Preparation, creation and/or presentation of the published work, specifically visualisation/data presentation, provided these visualisations are included in the paper or supplementary materials. |
-| Writing | Preparation and creation of the published work by those from the original research group, specifically critical review, commentary or revision -- including pre- or post-publication stages. |
+| Visualization | Preparation, creation and/or presentation of the published work, specifically visualisation/data presentation, provided these visualisations are included in the paper or supplementary materials. |
+| Writing – original draft | Preparation, creation and/or presentation of the published work, specifically writing the initial draft (including substantive translation). |
+| Writing – review & editing | Preparation, creation and/or presentation of the published work by those from the original research group, specifically critical review, commentary or revision, including pre- or post-publication stages. |
 
 ## Consortium Authorship
 

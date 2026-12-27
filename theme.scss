@@ -88,6 +88,7 @@ a:hover { color: $green-petal; }
   margin-bottom: 1.1rem;
   background: left center / contain no-repeat; // image set in styles.css
 }
+#title-block-header .description { display: none; } // page descriptions are for search engines and link previews
 #title-block-header .quarto-title-meta-heading { color: $soft; text-transform: none; font-size: .9rem; opacity: 1; }
 main.content section > h1 { font-size: 1.9rem; margin-top: 3.2rem; }
 main.content section > h2 { font-size: 1.55rem; margin-top: 2.8rem; padding-bottom: 0; border-bottom: 0; }

@@ -1,5 +1,6 @@
 ---
 title: "Projects"
+description: "The big team science projects supported by ManyLanguages: ManyTones, CLAPS and Many Uses."
 ---
 
 ::: project

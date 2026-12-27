@@ -1,2 +1,26 @@
 # many-languages.github.io
-Website for Many Languages 
+
+Website for ManyLanguages, <https://many-languages.com>, built with [Quarto](https://quarto.org).
+
+## Change something
+
+1. Edit the page's `.qmd` file, for example `about.qmd`.
+2. Run `quarto preview` to look at the result.
+3. Run `quarto render`. This writes the finished site to `docs/`.
+4. Commit the `.qmd` file together with the changes in `docs/`, and push.
+
+GitHub Pages publishes what is in `docs/`, so an edit without step 3 does not show up.
+
+## Common edits
+
+| To change | Edit |
+|----|----|
+| Menu and footer | `_quarto.yml` |
+| A person's photo or blurb | `about.qmd`, with the photo in `pic/people/`. The education leads are in `_omnia-ibrahim.qmd` and `_elen-le-foll.qmd` |
+| Education activities and resources | `education.qmd` |
+| Newsletter archive | `newsletter.qmd` |
+| Open a new call | Copy the text of `_call-template.qmd` into `calls.qmd` and fill in the dates and links |
+| Study process diagram | `_study-flow.qmd` |
+| Colours, fonts and layout | `theme.scss`, with the font files listed in `styles.css` |
+
+Comments in each file explain how its entries work.

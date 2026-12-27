@@ -1,5 +1,6 @@
 ---
 title: "Educational Initiatives"
+description: "Educational initiatives of ManyLanguages for students and researchers who want to do collaborative research in the language sciences."
 include-after-body: blurbs.html
 ---
 

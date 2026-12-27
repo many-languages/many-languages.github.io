@@ -1,5 +1,6 @@
 ---
 title: "People Policies"
+description: "Membership, leadership and committees in the ManyLanguages network."
 date: "2023-08-03"
 ---
 
@@ -23,21 +24,21 @@ All individuals are invited for membership in ManyLanguages. To be considered a 
 
 -   **Number of members**: The leadership team will consist of no less than **five** but no more than **nine** formal members.
 
--   **Chair**: One person will be appointed the chair of the leadership team. The chair will organize meetings, keep meeting notes, and relay information to the necessary personnel on project teams or committees. The chair position will be selected by the current leadership team every two years.
+-   **Director**: One person will be appointed the director of the leadership team. The director will organize meetings, keep meeting notes, and relay information to the necessary personnel on project teams or committees. The director position will be selected by the current leadership team every two years.
 
 -   **Position length**: Leadership members' terms are two years in length, with the possibility of renewal, given the current leadership and community approval. Leadership members may also resign their post at any time.
 
 -   **Selection**: These members will be selected by the current leadership team and input from the overall community. A call for new members will be broadcast to the network, and members can apply for open positions. These applications will be presented to the network for general ranking based on personal statements. Once network input has been received, each applicant will be reviewed by the current leadership committee (including the outgoing member), and individual(s) will be selected to fulfill the role with an eye toward research, geographic, and other forms of diversity.
 
--   **Role**: The leadership team will meet at least monthly to discuss current goals, issues, projects, or other topics as needed as set by the current chair. They are responsible for the day-to-day organisation and maintenance of the network including updates to policies, convening ad hoc committees, troubleshooting issues brought by members, membership portal maintenance, and more.
+-   **Role**: The leadership team will meet at least monthly to discuss current goals, issues, projects, or other topics as needed as set by the current director. They are responsible for the day-to-day organisation and maintenance of the network including updates to policies, convening ad hoc committees, troubleshooting issues brought by members, membership portal maintenance, and more.
 
--   Check out the current leadership on the [about](about.html) page.
+-   Check out the current leadership on the [about](about.qmd) page.
 
 ## Committees
 
 ### Project Monitoring
 
-The project monitoring (PM) committee will be composed of at least **one** person from each of the ManyLanguage projects. This person can be designated by the project lead team or appointed by the leadership team. The PM committee will meet monthly to discuss project status, timelines, goals, issues, and other discussions necessary to ensure timely and appropriately completed projects. The PM is generally responsible for relaying the project's progress and for adhering to policies for ManyLanguages projects. Other PM tasks may include:
+The project monitoring (PM) committee will be composed of at least **one** person from each of the ManyLanguages projects. This person can be designated by the project lead team or appointed by the leadership team. The PM committee will meet monthly to discuss project status, timelines, goals, issues, and other discussions necessary to ensure timely and appropriately completed projects. The PM is generally responsible for relaying the project's progress and for adhering to policies for ManyLanguages projects. Other PM tasks may include:
 
 -   All lead team duties should be defined at the beginning of the project with coordination by the PM (i.e., who will answer emails? Who is in charge of data? etc.). These duties may change throughout the project but a clear definition will help PM and lead team members with role ambiguity.
 

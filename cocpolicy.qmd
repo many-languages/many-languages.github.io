@@ -1,5 +1,6 @@
 ---
 title: "Code of Conduct"
+description: "The ManyLanguages code of conduct and how to report an incident."
 date: "2023-08-03"
 ---
 
@@ -7,7 +8,7 @@ date: "2023-08-03"
 
 Version 1.1
 
-**This is the current state of the code of conduct. We consider this document a living document. Please be aware that it is subject to changes as our government structure, our tools as well as our channels of communication evolve.**
+**This is the current state of the code of conduct. We consider this document a living document. Please be aware that it is subject to changes as our governance structure, our tools as well as our channels of communication evolve.**
 
 ManyLanguages is dedicated to providing a welcoming and supportive environment for all people, regardless of background or identity. As such, we do not tolerate behaviour that is disrespectful or that excludes or intimidates others. We do not tolerate discrimination or harassment based on characteristics that include, but are not limited to, sex, gender identity and expression, sexual orientation, disability, physical appearance, body size, citizenship, nationality, ethnic or social origin, pregnancy, familial status, veteran status, genetic information, religion or belief (or lack thereof), membership of a national minority, property, age, education, socio-economic status, technical choices, and experience level. 
 
@@ -99,7 +100,7 @@ When a report is sent to the Leadership Team, they will immediately reply to the
 
 If the incident involves physical danger, or involves a threat to anyone's safety (e.g., threats of violence), any member of the Leadership Team and/or the event host, organiser, or a designated incident response person ("the respondent") may -- and should -- act unilaterally to protect safety. This action can include contacting law enforcement (or other local personnel) and speaking on behalf of ManyLanguages. 
 
-If the act is ongoing, the respondent may act immediately, before reaching consensus, to diffuse the situation. In ongoing situations, the respondent may at their discretion employ any of the tools available to the Leadership Team, including bans and blocks. In situations where the respondent acts unilaterally, they must inform the Leadership Team members as soon as possible, and report their actions to the Review Group for review within 24 hours.
+If the act is ongoing, the respondent may act immediately, before reaching consensus, to defuse the situation. In ongoing situations, the respondent may at their discretion employ any of the tools available to the Leadership Team, including bans and blocks. In situations where the respondent acts unilaterally, they must inform the Leadership Team members as soon as possible, and report their actions to the Review Group for review within 24 hours.
 
 ### **Less-Urgent Situations**
 
@@ -117,7 +118,7 @@ Upon receiving a report of an incident, the Leadership Team will inform the Revi
 
 This information will be collected in writing, and whenever possible the Review Group's deliberations will be recorded and retained (i.e. email discussions, recorded voice conversations, etc.). 
 
-These records will be made available to the Leadership Team and ManyLanguages members, suitably redacted if necessary (e.g., to retain anonymity). 
+These records will be made available to the Leadership Team, suitably redacted if necessary (e.g., to retain anonymity). They will not be shared with anyone outside of the Leadership Team and the Review Group it establishes. 
 
 The Review Group should aim to have a resolution agreed upon within one week. In the event that a resolution cannot be determined at that time, the Review Group will respond to the reporter(s) with an update and projected timeline for resolution. 
 
@@ -153,7 +154,7 @@ In the event of any conflict of interest (a Leadership member, their family memb
 
 The Leadership members will take care to maintain the confidentiality of information they receive as members of the Code of Conduct enforcement team. This includes names and contact information of the reporters and the reportees (i.e., the people about whom a report has been made). 
 
-Information will be held on file so that repeated violations and small violations over a long period may be recorded, and used to inform appropriate action. This information will be stored securely for 10 years, and accessible only to those with a strict need to know. It will not be used for any other purpose or shared with anyone else. Future members of the Review Group may have access to this information. In some instances, information may be shared with the Leadership Team. 
+Information will be held on file so that repeated violations and small violations over a long period may be recorded, and used to inform appropriate action. This information will be stored securely for 10 years, and accessible only to those with a strict need to know. It will not be used for any other purpose or shared with anyone outside of the Leadership Team and the Review Group it establishes. Future members of the Leadership Team and the Review Group may have access to this information. 
 
 All Leadership Members commit to treating all members of the ManyLanguages community fairly and with respect at all times. Information they have access to as a result of being a member of the code of conduct enforcement team will not be used for making decisions outside of this role.
 

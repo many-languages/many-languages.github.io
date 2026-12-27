@@ -7,6 +7,13 @@ project:
 
 website:
   title: ""
+  site-url: https://many-languages.com
+  open-graph:
+    site-name: ManyLanguages
+    image: pic/social-card.png
+    image-alt: "ManyLanguages: a world map drawn with the petals of the logo"
+  twitter-card:
+    image: pic/social-card.png
   favicon: pic/favicon.png
   navbar:
     collapse-below: xl

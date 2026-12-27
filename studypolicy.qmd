@@ -1,11 +1,12 @@
 ---
 title: "Study Policies"
+description: "How ManyLanguages studies are submitted, selected, run and supported."
 date: "2023-08-03"
 ---
 
 ## Call for Studies
 
-We will advertise calls for studies on a yearly basis. The call for studies will be sent to the network for submissions, as coordinated by the study selection team. A form will be posted when the call for studies is open, but generally the submission guidelines will include a 10-15 page proposal structured as a small preregistration plan/manuscript. Projects that are small in scope (i.e., only a small number of network members will be recruited or interested) may be reviewed on a quarterly basis.
+We will advertise calls for studies on a yearly basis. The call for studies will be sent to the network for submissions, as coordinated by the study selection team. A form will be posted when the call for studies is open. Researchers first submit a two-page expression of interest, which the leadership team reviews. Selected researchers are then invited to submit a full proposal, structured as a small preregistration plan/manuscript. Full proposals have no word limit. Projects that are small in scope (i.e., only a small number of network members will be recruited or interested) may be reviewed on a quarterly basis.
 
 ## Study Selection
 
@@ -33,7 +34,7 @@ The study leadership team will ensure a good faith effort to complete the projec
 
 ### Collaboration Agreements
 
-All projects will have a collaboration agreement as outlined in our authorship policies.
+All projects will have a collaboration agreement as outlined in our [authorship policies](authorpolicy.qmd).
 
 ### Open Science Principles
 
@@ -45,13 +46,13 @@ All projects will have a collaboration agreement as outlined in our authorship p
 
 -   **CRediT**: All studies will provide CRediT taxonomy related information with a map of how each contribution was assigned to CRediT labels.
 
--   F**AIR Outputs**: All studies will provide all sharable outputs from the study. This information includes ethics review documents, materials, translations, data, code, analyses, manuscripts, and more. All outputs will include metadata and information on who created each output.
+-   **FAIR Outputs**: All studies will provide all sharable outputs from the study. This information includes ethics review documents, materials, translations, data, code, analyses, manuscripts, and more. All outputs will include metadata and information on who created each output.
 
 ## Study Support
 
 -   We recommend forming a study leadership team that is based on the skills required to adequately complete the project. The leadership team and study review committees will assist in filling those roles if no one from the study leadership team includes those skill sets. We recommend including members from the community (i.e., not all from one institution) to diversify idea viewpoints and networks.
 
--   A pre- and post-study completion review team will engage with the leadership team of the study. The roles of this team are outlined on the people policies page. They will ensure adherence to ManyLanguages policies and assist in sharing of materials, coordination of outputs, etc.
+-   A pre- and post-study completion review team will engage with the leadership team of the study. The roles of this team are outlined on the [people policies](peoplepolicy.qmd) page. They will ensure adherence to ManyLanguages policies and assist in sharing of materials, coordination of outputs, etc.
 
 -   We will provide templates and guidelines on how to engage and successfully complete a large-scale project.
 

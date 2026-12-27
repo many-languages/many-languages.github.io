@@ -1,5 +1,6 @@
 ---
 title: "Newsletter"
+description: "How to receive the ManyLanguages newsletter, and an archive of past issues."
 ---
 
 ::: mission

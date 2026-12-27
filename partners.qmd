@@ -1,5 +1,6 @@
 ---
 title: "Partnerships"
+description: "The partnership between ManyLanguages and the Psychological Science Accelerator."
 ---
 
 ## Psychological Science Accelerator
