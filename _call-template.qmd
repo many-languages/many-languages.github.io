@@ -18,11 +18,11 @@ ManyLanguages welcomes study proposals to experimentally test the generalizabili
 
 ManyLanguages is a globally distributed network of language science laboratories that coordinates data collection for democratically selected studies. Our mission is to facilitate the connection between language science researchers to diversify the languages, participants, researchers, and projects represented in the language sciences. We will facilitate the collection of evidence across the language sciences by supporting a distributed laboratory network that is ongoing, diverse, and inclusive. We embrace open science principles by sharing collected data, materials, translations, and other research outputs from the network. We strive to engage research across a broad spectrum of language sciences creating an inclusive and diverse environment for ideas, investigation, and participation.
 
-- Selected proposals will **receive access to your own online infrastructure** on the open source platform Canvas, curated and managed by ManyLanguages. Canvas allows you to organise relevant information in a consistent way and offers a consistent communication channel for all members of your project. Having such an infrastructure in place allows for efficient workflows and communication.
+- Selected proposals will **receive access to your own online infrastructure** on the open source platform Canvas, curated and managed by ManyLanguages. Canvas allows you to organize relevant information in a consistent way and offers a consistent communication channel for all members of your project. Having such an infrastructure in place allows for efficient workflows and communication.
 
-- ManyLanguages will **support the project on all steps along the way**. We **organise expert feedback** on different stages of supported projects. For example, a pre-study review committee will give feedback on project proposals which helps improve proposals at the initial stages of a project. A post-study review committee will help ensure that all results of the research activity (e.g. data, scripts, materials, meta-data) are transparently shared in a consistent and user-friendly way.
+- ManyLanguages will **support the project on all steps along the way**. We **organize expert feedback** on different stages of supported projects. For example, a pre-study review committee will give feedback on project proposals which helps improve proposals at the initial stages of a project. A post-study review committee will help ensure that all results of the research activity (e.g. data, scripts, materials, meta-data) are transparently shared in a consistent and user-friendly way.
 
-- You will receive support on **best practices** for big-team science projects, as well as support for necessary components of a study you may not have access to (i.e., specialised analysis expertise or programming). 
+- You will receive support on **best practices** for big-team science projects, as well as support for necessary components of a study you may not have access to (i.e., specialized analysis expertise or programming). 
 
 - Being part of ManyLanguages, project leads will have **access to a large community** of researchers across the globe covering different types of expertise. 
 
@@ -42,7 +42,7 @@ Expression of interest statements will be reviewed by the ManyLanguages leadersh
 
 After being invited to submit full proposals, researchers submit detailed proposals for consideration. Proposals for this round resemble a **preregistration for hypothesis testing research** (e.g., [Roettger, 2021](https://doi.org/10.1515/ling-2019-0048) for an overview with examples from the language sciences) which contain a theoretical introduction, research question, and hypothesis, a description of the planned sample and methods, and an analysis plan to test those hypotheses (see Submission Requirements).
 
-The proposals then undergo several rounds of review, overseen by the ManyLanguages Study Selection Committee. First, each proposal is screened for feasibility given the ManyLanguages current capacity and resources (initial feasibility and quality review), **with a special focus on considering scalability to a diverse set of sites and languages**. For instance, a proposal that requires dozens of collection sites with fMRI machines is likely to be rejected based on general infeasibility as well as lack of scalability (it excludes many labs without access to such expensive instruments). Simultaneously, the Study Selection Committee screens out submissions deemed low quality. Proposals that pass this screening are then sent out for peer review. Each proposal is reviewed by 5-10 reviewers, consisting of both ManyLanguages members and external experts. These reviewers are identified based on their ethical, methodological, and/or theoretical expertise related to a given proposal. All submissions are additionally rated quantitatively by members of the ManyLanguages network (Network rating). The Study Selection Committee then synthesises the reviewer and network feedback to select projects for ManyLanguages to pursue (Study selection decision). See Evaluation Criteria section for more details and anticipated timeline.
+The proposals then undergo several rounds of review, overseen by the ManyLanguages Study Selection Committee. First, each proposal is screened for feasibility given the ManyLanguages current capacity and resources (initial feasibility and quality review), **with a special focus on considering scalability to a diverse set of sites and languages**. For instance, a proposal that requires dozens of collection sites with fMRI machines is likely to be rejected based on general infeasibility as well as lack of scalability (it excludes many labs without access to such expensive instruments). Simultaneously, the Study Selection Committee screens out submissions deemed low quality. Proposals that pass this screening are then sent out for peer review. Each proposal is reviewed by 5-10 reviewers, consisting of both ManyLanguages members and external experts. These reviewers are identified based on their ethical, methodological, and/or theoretical expertise related to a given proposal. All submissions are additionally rated quantitatively by members of the ManyLanguages network (Network rating). The Study Selection Committee then synthesizes the reviewer and network feedback to select projects for ManyLanguages to pursue (Study selection decision). See Evaluation Criteria section for more details and anticipated timeline.
 
 # Submission Requirements for full proposals
 
@@ -96,7 +96,7 @@ These guidelines were adapted from <https://osf.io/pukzy>.
 
 We anticipate that XX studies will be selected and implemented through this call.  Appropriateness and feasibility are two of the key criteria for evaluation. Your full proposal should clearly state how your project aligns with the goals of the call and discuss why your research topic would specifically benefit from data collection across ManyLanguages (e.g., theoretical reasons to predict typological variation). 
 
-Upon submission of your full proposal, you will be asked to provide details about your project to categorise the submission and help the study selection committee assess its fit and feasibility. These items are listed below (see also the submission form link).
+Upon submission of your full proposal, you will be asked to provide details about your project to categorize the submission and help the study selection committee assess its fit and feasibility. These items are listed below (see also the submission form link).
 
 - What type of research are you proposing?
 
@@ -108,9 +108,9 @@ Upon submission of your full proposal, you will be asked to provide details abou
 
 - Target number of participants per data collection sites
 
-- Does your project require specialised equipment (e.g., eye-tracking, EEG) or proprietary experimental software (e.g., E-Prime) to be used at the data collection sites?
+- Does your project require specialized equipment (e.g., eye-tracking, EEG) or proprietary experimental software (e.g., E-Prime) to be used at the data collection sites?
 
-  - If yes: Please explain and justify the use of specialised equipment or proprietary software in your research. Can you provide all the collection sites with these resources? Do you only need a minority of sites to participate who already have these resources?
+  - If yes: Please explain and justify the use of specialized equipment or proprietary software in your research. Can you provide all the collection sites with these resources? Do you only need a minority of sites to participate who already have these resources?
 
 - Can experimental materials and analysis scripts for your project be easily shared and made publicly available?
 
@@ -124,7 +124,7 @@ Upon submission of your full proposal, you will be asked to provide details abou
 
   - If yes: Please explain and justify the potential risk to individuals who participate in your proposed study.
 
-In evaluating submissions, we will prioritise projects whose designs are most well suited for promoting generalizability. In particular, we will prioritise studies that seek cross-linguistic samples (as opposed to studies that wish to sample from one or a few languages). For this call, we further prioritise studies with very high statistical power, and studies that are more strongly grounded in previous research. All of these criteria are intended to maximise our chances of producing generalizable insights on phenomena-of-interest.
+In evaluating submissions, we will prioritize projects whose designs are most well suited for promoting generalizability. In particular, we will prioritize studies that seek cross-linguistic samples (as opposed to studies that wish to sample from one or a few languages). For this call, we further prioritize studies with very high statistical power, and studies that are more strongly grounded in previous research. All of these criteria are intended to maximize our chances of producing generalizable insights on phenomena-of-interest.
 
 # How To Submit (Both Expression of Interest and Full Proposals)
 

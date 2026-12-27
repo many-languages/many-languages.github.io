@@ -20,11 +20,8 @@ website:
     logo: "pic/manylang-dark.png"
     logo-alt: "ManyLanguages"
     right:
-      - text: About
-        menu:
-          - href: about.qmd
-            text: About ManyLanguages
-          - partners.qmd
+      - href: about.qmd
+        text: About
       - text: Studies
         menu:
           - href: projects.qmd

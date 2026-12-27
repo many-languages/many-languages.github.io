@@ -1,5 +1,5 @@
 /*-- scss:defaults --*/
-// ManyLanguages dark theme. The three accents are the petal colours of the logo.
+// ManyLanguages dark theme. The three accents are the petal colors of the logo.
 $indigo-petal: #635CCE;
 $teal-petal: #5CC9CE;
 $green-petal: #9CCE5C;
@@ -198,9 +198,10 @@ button.button { border: 0; font-family: inherit; line-height: 1.4; cursor: point
   > li { margin: 0; padding: 1.3rem 1.5rem; background: $raised; @include petal(1.6rem, bottom-left); }
 }
 
-/* Projects: one panel each, in the logo colours */
+/* Projects: one panel each, in the logo colors */
 .project { margin-top: 1.6rem; padding: 2.1rem clamp(1.3rem, 4vw, 2.6rem) 1.3rem; background: $raised; @include petal(2.6rem, bottom-right); }
 .project h1 { margin-top: 0 !important; color: $lilac; }
+.project .status { display: inline-block; padding: .3rem .95rem; font-size: .92rem; border: 1px solid $line; @include petal(.9rem, bottom-left); }
 .project ~ .project { border-radius: 2.6rem; border-bottom-left-radius: 0; h1 { color: $teal-petal; } }
 .project ~ .project ~ .project { border-radius: 2.6rem; border-top-right-radius: 0; h1 { color: $green-petal; } }
 

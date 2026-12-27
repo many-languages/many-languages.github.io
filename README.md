@@ -21,6 +21,6 @@ GitHub Pages publishes what is in `docs/`, so an edit without step 3 does not sh
 | Newsletter archive | `newsletter.qmd` |
 | Open a new call | Copy the text of `_call-template.qmd` into `calls.qmd` and fill in the dates and links |
 | Study process diagram | `_study-flow.qmd` |
-| Colours, fonts and layout | `theme.scss`, with the font files listed in `styles.css` |
+| Colors, fonts and layout | `theme.scss`, with the font files listed in `styles.css` |
 
 Comments in each file explain how its entries work.

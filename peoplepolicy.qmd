@@ -30,7 +30,7 @@ All individuals are invited for membership in ManyLanguages. To be considered a 
 
 -   **Selection**: These members will be selected by the current leadership team and input from the overall community. A call for new members will be broadcast to the network, and members can apply for open positions. These applications will be presented to the network for general ranking based on personal statements. Once network input has been received, each applicant will be reviewed by the current leadership committee (including the outgoing member), and individual(s) will be selected to fulfill the role with an eye toward research, geographic, and other forms of diversity.
 
--   **Role**: The leadership team will meet at least monthly to discuss current goals, issues, projects, or other topics as needed as set by the current director. They are responsible for the day-to-day organisation and maintenance of the network including updates to policies, convening ad hoc committees, troubleshooting issues brought by members, membership portal maintenance, and more.
+-   **Role**: The leadership team will meet at least monthly to discuss current goals, issues, projects, or other topics as needed as set by the current director. They are responsible for the day-to-day organization and maintenance of the network including updates to policies, convening ad hoc committees, troubleshooting issues brought by members, membership portal maintenance, and more.
 
 -   Check out the current leadership on the [about](about.qmd) page.
 
@@ -46,7 +46,7 @@ The project monitoring (PM) committee will be composed of at least **one** perso
 
 -   Taking meeting notes, coordinating who will complete required tasks, and following up on those tasks.
 
--   Organising and maintaining CRediT information.
+-   Organizing and maintaining CRediT information.
 
 ### Ad Hoc Committees
 
@@ -54,7 +54,7 @@ Ad hoc committees will be formed when a specific directive or need arises within
 
 -   Code of conduct violation review: This committee will be tasked with reviewing code of conduct violations and following guidelines presented in that policy.
 
--   Study selection: This committee will organise the call for studies, coordinate the receipt of submissions for studies, solicit and coordinate the review of studies, send out the studies for network voting, and organise the information provided by the reviewers and network. The study selection committee will provide recommendations on the studies to the leadership team for selection.
+-   Study selection: This committee will organize the call for studies, coordinate the receipt of submissions for studies, solicit and coordinate the review of studies, send out the studies for network voting, and organize the information provided by the reviewers and network. The study selection committee will provide recommendations on the studies to the leadership team for selection.
 
 -   Pre-study review: A study review team will be created before the study is launched to review all materials, policies, and other necessities that are in place before the network is notified of the study. They will ensure adherence to policies for studies (for example, posted preprint, preregistered plans, collaboration agreement, etc.). The pre-study review team will provide feedback and assistance in the potential ethics process.
 
