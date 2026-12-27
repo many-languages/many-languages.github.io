@@ -45,3 +45,21 @@ Placeholder for a short blurb about this activity.
 [Get in touch](mailto:many-languages@googlegroups.com?subject=ManyLanguages%20education){.button}
 :::
 ::::
+
+## Resources
+
+<!-- One list item per resource. Replace the title with a link, such as [Title](https://...), and the text below it. -->
+
+::: resources
+- **Placeholder for a resource title**
+
+  Placeholder for a short description of this resource.
+
+- **Placeholder for a resource title**
+
+  Placeholder for a short description of this resource.
+
+- **Placeholder for a resource title**
+
+  Placeholder for a short description of this resource.
+:::

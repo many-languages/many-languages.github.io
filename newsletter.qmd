@@ -1,0 +1,64 @@
+---
+title: "Newsletter"
+---
+
+::: mission
+To receive our newsletter, you need to sign up to Canvas. Our join page explains how to register.
+
+[Join Many Languages](join.qmd){.button}
+:::
+
+## Archive
+
+<!-- To link a newsletter, turn the month into a link and delete the placeholder line below it:
+     - **[December 2026](https://...)** -->
+
+::: months
+- **December 2026**
+
+  Placeholder for newsletter
+
+- **November 2026**
+
+  Placeholder for newsletter
+
+- **October 2026**
+
+  Placeholder for newsletter
+
+- **September 2026**
+
+  Placeholder for newsletter
+
+- **August 2026**
+
+  Placeholder for newsletter
+
+- **July 2026**
+
+  Placeholder for newsletter
+
+- **June 2026**
+
+  Placeholder for newsletter
+
+- **May 2026**
+
+  Placeholder for newsletter
+
+- **April 2026**
+
+  Placeholder for newsletter
+
+- **March 2026**
+
+  Placeholder for newsletter
+
+- **February 2026**
+
+  Placeholder for newsletter
+
+- **January 2026**
+
+  Placeholder for newsletter
+:::

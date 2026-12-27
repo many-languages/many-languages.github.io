@@ -9,6 +9,7 @@ website:
   title: ""
   favicon: pic/favicon.png
   navbar:
+    collapse-below: xl
     logo: "pic/manylang-dark.png"
     logo-alt: "ManyLanguages"
     right:
@@ -25,6 +26,8 @@ website:
             text: Call for Projects
       - href: education.qmd
         text: Education
+      - href: newsletter.qmd
+        text: Newsletter
       - text: Policies
         menu:
           - cocpolicy.qmd

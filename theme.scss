@@ -63,7 +63,7 @@ a:hover { color: $green-petal; }
 .navbar-brand { margin-left: 0 !important; padding-left: 0 !important; }
 .navbar-container.container-fluid > .navbar-brand-container { margin-inline-start: 0 !important; }
 .navbar-brand img, .navbar-logo { max-height: 38px !important; }
-.navbar .nav-link { padding: .55rem .9rem !important; border-radius: 1.2rem; }
+.navbar .nav-link { white-space: nowrap; padding: .55rem .9rem !important; border-radius: 1.2rem; }
 .navbar .nav-link:hover, .navbar .nav-link.show { color: $teal-petal; }
 .dropdown-menu { padding: .5rem; border-radius: 1rem; border-top-right-radius: 0; }
 .dropdown-item { padding: .5rem .9rem; border-radius: .7rem; }
@@ -151,7 +151,7 @@ button.button { border: 0; font-family: inherit; line-height: 1.4; cursor: point
 }
 
 /* Education */
-.mission { margin-bottom: 2.8rem; padding: clamp(1.6rem, 4vw, 2.6rem); font-size: 1.2rem; line-height: 1.55; color: #fff; background: $indigo-petal; @include petal(3rem, bottom-right); p { margin: 0; } }
+.mission { margin-bottom: 2.8rem; padding: clamp(1.6rem, 4vw, 2.6rem); font-size: 1.2rem; line-height: 1.55; color: #fff; background: $indigo-petal; @include petal(3rem, bottom-right); p { margin: 0; } p + p { margin-top: 1.4rem; } }
 .activities { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 230px), 1fr)); gap: 1rem; margin-top: 1.4rem; }
 .activity, .activities > section {
   display: flex; flex-direction: column; align-items: flex-start;
@@ -159,6 +159,19 @@ button.button { border: 0; font-family: inherit; line-height: 1.4; cursor: point
   h3 { margin: 0 0 .7rem !important; color: $teal-petal; }
   p { color: $soft; }
   p:last-child { margin: auto 0 0; }
+}
+
+.resources > ul, .months > ul {
+  list-style: none; padding: 0; margin-top: 1rem;
+  p { margin: 0; color: $soft; }
+  strong { font-family: $headings-font-family; font-weight: 500; font-size: 1.12rem; color: $ink; }
+}
+.resources > ul > li { margin: 0; padding: 1.1rem 0; border-bottom: 1px solid $line; }
+
+/* Newsletter archive */
+.months > ul {
+  display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 230px), 1fr)); gap: 1rem;
+  > li { margin: 0; padding: 1.3rem 1.5rem; background: $raised; @include petal(1.6rem, bottom-left); }
 }
 
 /* Projects: one panel each, in the logo colours */
@@ -225,7 +238,8 @@ body.home #title-block-header { display: none; }
 .nav-footer a { color: $ink; }
 body.home .nav-footer { margin-top: 0; }
 
-@media (max-width: 991px) {
+@media (max-width: 1199px) {
+  .navbar .navbar-brand-container { margin-right: auto !important; }
   .navbar .nav-link[href$="join.html"] { display: inline-block; margin: .5rem 0; }
 }
 @media (max-width: 1100px) {
