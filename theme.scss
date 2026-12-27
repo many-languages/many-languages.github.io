@@ -239,7 +239,8 @@ body.home #title-block-header { display: none; }
 body.home .nav-footer { margin-top: 0; }
 
 @media (max-width: 1199px) {
-  .navbar .navbar-brand-container { margin-right: auto !important; }
+  // Keep the logo beside the menu button
+  header .navbar .navbar-container > .navbar-brand-container { margin-right: auto !important; }
   .navbar .nav-link[href$="join.html"] { display: inline-block; margin: .5rem 0; }
 }
 @media (max-width: 1100px) {
