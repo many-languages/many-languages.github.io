@@ -1,0 +1,51 @@
+<script>
+// About page: show each person's blurb in a pop-up window behind a "Learn more" button.
+// Without JavaScript the blurbs simply stay on the page.
+document.querySelectorAll(".person").forEach((person, i) => {
+  const blurb = person.querySelector(".blurb");
+  const name = person.querySelector("strong");
+  const portrait = person.querySelector(".portrait");
+  if (!blurb || !name || !window.HTMLDialogElement) return;
+
+  const button = (label, cls) => {
+    const b = document.createElement("button");
+    b.type = "button";
+    b.className = cls;
+    b.textContent = label;
+    return b;
+  };
+
+  const dialog = document.createElement("dialog");
+  dialog.className = "person-dialog";
+  const title = document.createElement("h2");
+  title.id = "person-" + (i + 1);
+  title.textContent = name.textContent;
+  dialog.setAttribute("aria-labelledby", title.id);
+
+  const close = button("Close", "button dialog-close");
+  const head = document.createElement("div");
+  head.className = "dialog-head";
+  const names = document.createElement("div");
+  names.append(title);
+  const role = person.querySelector(".role");
+  if (role) names.append(role.cloneNode(true));
+  if (portrait) {
+    const picture = portrait.cloneNode();
+    picture.alt = "";
+    head.append(picture);
+  }
+  head.append(names);
+  dialog.append(head, blurb, close);
+
+  const open = button("Learn more", "button learn-more");
+  open.setAttribute("aria-haspopup", "dialog");
+  open.setAttribute("aria-label", "Learn more about " + name.textContent);
+  open.addEventListener("click", () => dialog.showModal());
+  close.addEventListener("click", () => dialog.close());
+  // A click on the dimmed area outside the window closes it
+  dialog.addEventListener("click", e => { if (e.target === dialog) dialog.close(); });
+
+  person.querySelector(".about-person").append(open);
+  document.body.append(dialog);
+});
+</script>

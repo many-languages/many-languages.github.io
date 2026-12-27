@@ -2,6 +2,7 @@
 title: "About ManyLanguages"
 aliases:
   - collabs.html
+include-after-body: blurbs.html
 ---
 
 ## **Core Values**
@@ -56,7 +57,8 @@ The current leadership team consists of:
 
 <!-- To add a person's photo, save it in pic/people/ and replace placeholder.svg in that person's entry.
      A square photo, about 480 by 480 pixels, works best.
-     Photos can be in colour: the site shows them in black and white. Replace the blurb line with their text. -->
+     Photos can be in colour: the site shows them in black and white. Replace the blurb line with their text.
+     Blurbs open in a pop-up window (see blurbs.html). -->
 
 :::: people
 ::: person
@@ -158,7 +160,7 @@ Placeholder for a short blurb.
 :::
 
 ::: person
-[![](pic/people/placeholder.svg){.portrait alt="Cong Zhang"}](https://congzhang-linguist.github.io/)
+[![](pic/people/cong-zhang.jpg){.portrait alt="Cong Zhang"}](https://congzhang-linguist.github.io/)
 
 :::: about-person
 **[Cong Zhang](https://congzhang-linguist.github.io/)**
