@@ -4,7 +4,7 @@ title: "Collaborations"
 
 # Psychological Science Accelerator
 
-The PSA supports ManyLanguages through their infrastructure and general guidance on projects and big team science. Check them out here: https://psysciacc.org/.
+The PSA supports ManyLanguages through their infrastructure and general guidance on projects and big team science. Check them out here: <https://psysciacc.org/>.
 
 # ManyNorms
 

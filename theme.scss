@@ -61,6 +61,7 @@ a:hover { color: $green-petal; }
 .navbar .navbar-container { padding-inline: max(5vw, 1.1rem) !important; max-width: none; }
 .navbar-brand-container { margin-left: 0 !important; padding-left: 0 !important; }
 .navbar-brand { margin-left: 0 !important; padding-left: 0 !important; }
+.navbar-container.container-fluid > .navbar-brand-container { margin-inline-start: 0 !important; }
 .navbar-brand img, .navbar-logo { max-height: 38px !important; }
 .navbar .nav-link { padding: .55rem .9rem !important; border-radius: 1.2rem; }
 .navbar .nav-link:hover, .navbar .nav-link.show { color: $teal-petal; }
@@ -87,7 +88,7 @@ a:hover { color: $green-petal; }
   margin-bottom: 1.1rem;
   background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 62 62'%3E%3Cpath fill='%23635CCE' d='M41 21v20H21a20 20 0 1 1 20-20Z'/%3E%3Cpath fill='%239CCE5C' d='M41 30v11h11a11 11 0 1 0-11-11Z'/%3E%3Cpath fill='%235CC9CE' d='M41 52V41H30a11 11 0 1 0 11 11Z'/%3E%3C/svg%3E") left center / contain no-repeat;
 }
-.quarto-title-meta-heading { color: $soft; text-transform: none; font-size: .85rem; }
+#title-block-header .quarto-title-meta-heading { color: $soft; text-transform: none; font-size: .9rem; opacity: 1; }
 main.content section > h1 { font-size: 1.9rem; margin-top: 3.2rem; }
 main.content section > h2 { font-size: 1.55rem; margin-top: 2.8rem; padding-bottom: 0; border-bottom: 0; }
 main.content section > h3 { font-size: 1.2rem; margin-top: 2rem; }
@@ -156,8 +157,8 @@ body.home #title-block-header { display: none; }
   min-height: min(43rem, 82vh);
   overflow: hidden;
   @include gutter;
-  > p { margin: 0; }
-  .world { position: absolute; width: 74vw; max-width: none; right: -6vw; top: 50%; transform: translateY(-50%); }
+  > p { display: contents; }
+  .world { position: absolute; width: 64vw; max-width: none; right: -2vw; top: 50%; transform: translateY(-50%); }
 }
 .hero-text {
   position: relative; max-width: 31rem;
@@ -196,9 +197,22 @@ body.home .nav-footer { margin-top: 0; }
 @media (max-width: 991px) {
   .navbar .nav-link[href$="join.html"] { display: inline-block; margin: .5rem 0; }
 }
+@media (max-width: 1100px) {
+  .hero { min-height: 0; padding-block: 0 3rem; .world { position: static; transform: none; width: 100%; margin: 2rem 0; } }
+  .study-list { grid-template-columns: minmax(0, 1fr); }
+  .study-list a { min-height: 9rem; padding: 2rem 2.4rem; border-radius: 4rem; border-bottom-right-radius: 0; }
+}
 @media (max-width: 860px) {
-  .hero { min-height: 0; padding-block: 0 3rem; .world { position: static; transform: none; width: 116vw; margin: 1.5rem -12vw 1rem; } }
-  .vision section, section.vision, .study-list { grid-template-columns: minmax(0, 1fr); }
-  .study-list a { min-height: 11rem; border-radius: 4rem; border-bottom-right-radius: 0; }
+  .vision section, section.vision { grid-template-columns: minmax(0, 1fr); }
+}
+@media (max-width: 600px) {
+  // Two-column tables become a list: role first, definition below it
+  main.content .table {
+    display: block;
+    thead { display: none; }
+    tbody, tr, td { display: block; width: auto; }
+    tr { border-bottom: 1px solid $line; padding-block: .8rem; }
+    td { border: 0; padding: 0; }
+  }
 }
 @media (prefers-reduced-motion: reduce) { .study-list a { transition: none; &:hover { transform: none; } } }
