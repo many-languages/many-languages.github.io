@@ -15,6 +15,10 @@ body-classes: home
 ManyLanguages is a globally distributed network of language science laboratories that coordinates data collection for democratically selected studies.
 
 [Join Many Languages](join.qmd){.button} [Projects](projects.qmd){.button .quiet}
+
+::: social
+[[]{.bi .bi-bluesky aria-hidden="true"} Bluesky](https://bsky.app/profile/manylanguagesc.bsky.social) [[]{.bi .bi-linkedin aria-hidden="true"} LinkedIn](https://www.linkedin.com/company/manylanguages/)
+:::
 :::
 :::
 

@@ -23,6 +23,8 @@ website:
             text: Projects
           - href: calls.qmd
             text: Call for Projects
+      - href: education.qmd
+        text: Education
       - text: Policies
         menu:
           - cocpolicy.qmd
@@ -40,6 +42,14 @@ website:
     left: |
       Contact us at [many-languages at googlegroups dot com](mailto:many-languages@googlegroups.com).
     right:
+      - href: https://bsky.app/profile/manylanguagesc.bsky.social
+        text: Bluesky
+        target: _blank
+        rel: noopener
+      - href: https://www.linkedin.com/company/manylanguages/
+        text: LinkedIn
+        target: _blank
+        rel: noopener
       - href: https://forms.gle/9mHjddrMFGzJzVLa8
         text: Feedback
         target: _blank

@@ -1,0 +1,13 @@
+::: person
+[![](pic/people/elen-le-foll.jpg){.portrait alt="Elen Le Foll"}](https://elenlefoll.eu/)
+
+:::: about-person
+**[Elen Le Foll](https://elenlefoll.eu/)**
+
+[Education Co-Lead]{.role}
+
+::: blurb
+[Elen Le Foll](https://elenlefoll.eu/) is a post-doctoral researcher and lecturer at the Department of Romance Studies at the University of Cologne, Germany. She applies corpus-linguistic methods to study register and sociolinguistic variation, learner language, and discourse. She co-organises [ReproducibiliTea in the HumaniTeas](https://ub.uni-koeln.de/en/courses-consultations/specials/reproducibilitea-in-the-humaniteas) and is passionate about teaching applied linguistics and research methods, as well as exploring new ways to make the language sciences more open, robust, and impactful.
+:::
+::::
+:::

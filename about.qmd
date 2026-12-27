@@ -58,7 +58,8 @@ The current leadership team consists of:
 <!-- To add a person's photo, save it in pic/people/ and replace placeholder.svg in that person's entry.
      A square photo, about 480 by 480 pixels, works best.
      Photos can be in colour: the site shows them in black and white. Replace the blurb line with their text.
-     Blurbs open in a pop-up window (see blurbs.html). -->
+     Blurbs open in a pop-up window (see blurbs.html).
+     The two education leads are in _omnia-ibrahim.qmd and _elen-le-foll.qmd, which education.qmd uses too. -->
 
 :::: people
 ::: person
@@ -89,33 +90,9 @@ Placeholder for a short blurb.
 ::::
 :::
 
-::: person
-[![](pic/people/omnia-ibrahim.jpg){.portrait alt="Omnia Ibrahim"}](https://www.linkedin.com/in/omnia-ibrahim/)
+{{< include _omnia-ibrahim.qmd >}}
 
-:::: about-person
-**[Omnia Ibrahim](https://www.linkedin.com/in/omnia-ibrahim/)**
-
-[Education Co-Lead]{.role}
-
-::: blurb
-[Omnia Ibrahim](https://www.linkedin.com/in/omnia-ibrahim/) is a Lecturer in Phonetics and Linguistics at the Faculty of Arts, Alexandria University, Egypt, where she is also the Executive Director of the Measurement and Assessment Unit. She holds a PhD in Computational Linguistics and Phonetics from the University of Zurich, Switzerland, and was previously a postdoctoral researcher at Saarland University, Germany. Her research focuses on computational phonetics, and speech technology, with particular interests in Arabic speech processing, forensic phonetics, and AI-driven speech applications. She is passionate about teaching, interdisciplinary collaboration, and making language sciences more accessible, and reproducible, through open science and community engagement.
-:::
-::::
-:::
-
-::: person
-[![](pic/people/elen-le-foll.jpg){.portrait alt="Elen Le Foll"}](https://elenlefoll.eu/)
-
-:::: about-person
-**[Elen Le Foll](https://elenlefoll.eu/)**
-
-[Education Co-Lead]{.role}
-
-::: blurb
-[Elen Le Foll](https://elenlefoll.eu/) is a post-doctoral researcher and lecturer at the Department of Romance Studies at the University of Cologne, Germany. She applies corpus-linguistic methods to study register and sociolinguistic variation, learner language, and discourse. She co-organises [ReproducibiliTea in the HumaniTeas](https://ub.uni-koeln.de/en/courses-consultations/specials/reproducibilitea-in-the-humaniteas) and is passionate about teaching applied linguistics and research methods, as well as exploring new ways to make the language sciences more open, robust, and impactful.
-:::
-::::
-:::
+{{< include _elen-le-foll.qmd >}}
 
 ::: person
 [![](pic/people/onur-ozsoy.jpg){.portrait alt="Onur Özsoy"}](https://onurozsoy.com/)

@@ -1,0 +1,13 @@
+::: person
+[![](pic/people/omnia-ibrahim.jpg){.portrait alt="Omnia Ibrahim"}](https://www.linkedin.com/in/omnia-ibrahim/)
+
+:::: about-person
+**[Omnia Ibrahim](https://www.linkedin.com/in/omnia-ibrahim/)**
+
+[Education Co-Lead]{.role}
+
+::: blurb
+[Omnia Ibrahim](https://www.linkedin.com/in/omnia-ibrahim/) is a Lecturer in Phonetics and Linguistics at the Faculty of Arts, Alexandria University, Egypt, where she is also the Executive Director of the Measurement and Assessment Unit. She holds a PhD in Computational Linguistics and Phonetics from the University of Zurich, Switzerland, and was previously a postdoctoral researcher at Saarland University, Germany. Her research focuses on computational phonetics, and speech technology, with particular interests in Arabic speech processing, forensic phonetics, and AI-driven speech applications. She is passionate about teaching, interdisciplinary collaboration, and making language sciences more accessible, and reproducible, through open science and community engagement.
+:::
+::::
+:::

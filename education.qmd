@@ -1,0 +1,47 @@
+---
+title: "Educational Initiatives"
+include-after-body: blurbs.html
+---
+
+::: mission
+The mission of this educational module is to provide students and researchers with the knowledge and practical skills they need to conduct high-quality collaborative research in the language sciences. We aim to create an inclusive and collaborative learning environment where people from different backgrounds can share knowledge, learn from each other, and promote open, transparent, and reproducible research.
+:::
+
+## Education Leads
+
+:::: people
+{{< include _omnia-ibrahim.qmd >}}
+
+{{< include _elen-le-foll.qmd >}}
+::::
+
+## Upcoming Activities
+
+<!-- One "activity" block per activity. Replace the title and the blurb, and copy a block to add another.
+     The button writes to the address after "mailto:". -->
+
+:::: activities
+::: activity
+### Placeholder for an activity title
+
+Placeholder for a short blurb about this activity.
+
+[Get in touch](mailto:many-languages@googlegroups.com?subject=ManyLanguages%20education){.button}
+:::
+
+::: activity
+### Placeholder for an activity title
+
+Placeholder for a short blurb about this activity.
+
+[Get in touch](mailto:many-languages@googlegroups.com?subject=ManyLanguages%20education){.button}
+:::
+
+::: activity
+### Placeholder for an activity title
+
+Placeholder for a short blurb about this activity.
+
+[Get in touch](mailto:many-languages@googlegroups.com?subject=ManyLanguages%20education){.button}
+:::
+::::
