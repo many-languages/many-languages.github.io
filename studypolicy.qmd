@@ -59,4 +59,4 @@ Please use this [form](https://forms.gle/9mHjddrMFGzJzVLa8) to give feedback to 
 
 ## Study Proposal and Completion
 
-![](pic/many_languages.png)
+{{< include _study-flow.qmd >}}

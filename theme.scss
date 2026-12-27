@@ -113,6 +113,29 @@ main.content .table {
 }
 main.content img:not(.world):not(.portrait) { background: #fff; padding: 1rem; border-radius: 1.2rem; border-bottom-left-radius: 0; }
 
+/* Study process diagram */
+.flow {
+  margin: 1.4rem 0 2rem;
+  svg { display: block; width: 100%; height: auto; overflow: visible; }
+  svg text { font-family: $headings-font-family; font-weight: 500; text-anchor: middle; }
+  svg .label { font-weight: 400; fill: $ink; }
+  svg .on-line { stroke: $ground; stroke-width: 12px; stroke-linejoin: round; paint-order: stroke; } // gap in the line behind the label
+  svg .label[text-anchor="start"] { text-anchor: start; }
+  .line { fill: none; stroke: $lilac; stroke-width: 2; }
+  .tip { fill: $lilac; }
+  .authors { path { fill: $green-petal; } text { fill: #17220a; } }
+  .committees { path { fill: $indigo-petal; } text { fill: #fff; } }
+  .team { path { fill: $teal-petal; } text { fill: #0a2022; } }
+  .flow-tall { display: none; }
+}
+.flow-key {
+  list-style: none; padding: 0; margin: 0 0 1.6rem; display: flex; flex-wrap: wrap; gap: .4rem 1.8rem;
+  li { display: flex; align-items: center; gap: .6rem; margin: 0 !important; }
+  li::before { content: ""; width: 1.1rem; height: 1.1rem; background: $green-petal; @include petal(.55rem, bottom-left); }
+  .committees::before { background: $indigo-petal; }
+  .team::before { background: $teal-petal; }
+}
+
 /* About: values and leadership as cards */
 .values, .people { display: grid; gap: 1rem; margin-top: 1.4rem; }
 .values { grid-template-columns: repeat(auto-fit, minmax(min(100%, 340px), 1fr)); }
@@ -255,6 +278,7 @@ body.home .nav-footer { margin-top: 0; }
   .person { flex-direction: row; gap: 1.2rem; > p { flex: none; width: 7.5rem; } .portrait { border-radius: 2.4rem; border-bottom-left-radius: 0; } }
   .learn-more { margin-top: 0; }
   .hero-text .button { padding-inline: 1.2rem; }
+  .flow { .flow-wide { display: none; } .flow-tall { display: block; } }
   // Two-column tables become a list: role first, definition below it
   main.content .table {
     display: block;

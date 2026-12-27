@@ -1,0 +1,77 @@
+```{=html}
+<!-- Study process diagram, used on three pages. Colours and fonts are in theme.scss.
+     It is drawn twice: in rows for wide screens and as one column for phones. Edit both. -->
+<div class="flow">
+<ul class="flow-key"><li class="authors">Submitting Authors</li><li class="committees">Many Languages Committees</li><li class="team">Lead Authors + ML Team</li></ul>
+<div role="img" aria-label="Study process. An expression of interest from the submitting authors goes to board review. If selected, the authors write a full proposal, which goes to study selection team review. Both reviews can instead ask the authors to revise and resubmit in future calls. Selected proposals continue through pre study completion review, pre registration, recruitment of collaborators, data collection, manuscript write up, post study completion review, collaborator review and submission.">
+<svg class="flow-wide" viewBox="0 0 838 636" aria-hidden="true">
+<defs><marker id="flow-tip-wide" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path class="tip" d="M0 0 10 5 0 10z"/></marker></defs>
+<path class="line" marker-end="url(#flow-tip-wide)" d="M155 54H213"/>
+<path class="line" marker-end="url(#flow-tip-wide)" d="M373 54H431"/>
+<path class="line" marker-end="url(#flow-tip-wide)" d="M591 54H649"/>
+<g class="authors"><path d="M24 2h102a24 24 0 0 1 24 24v56a24 24 0 0 1 -24 24h-126v-80a24 24 0 0 1 24 -24z"/><text font-size="17"><tspan x="75" y="49.6">Expression</tspan><tspan x="75" y="70.3">of Interest</tspan></text></g>
+<g class="committees"><path d="M242 2h102a24 24 0 0 1 24 24v56a24 24 0 0 1 -24 24h-126v-80a24 24 0 0 1 24 -24z"/><text font-size="17"><tspan x="293" y="49.6">Board</tspan><tspan x="293" y="70.3">Review</tspan></text></g>
+<g class="authors"><path d="M460 2h102a24 24 0 0 1 24 24v56a24 24 0 0 1 -24 24h-126v-80a24 24 0 0 1 24 -24z"/><text font-size="17"><tspan x="511" y="49.6">Full</tspan><tspan x="511" y="70.3">Proposal</tspan></text></g>
+<g class="committees"><path d="M678 2h102a24 24 0 0 1 24 24v56a24 24 0 0 1 -24 24h-126v-80a24 24 0 0 1 24 -24z"/><text font-size="17"><tspan x="729" y="49.6">Study Selection</tspan><tspan x="729" y="70.3">Team Review</tspan></text></g>
+<path class="line" marker-end="url(#flow-tip-wide)" d="M155 410H213"/>
+<path class="line" marker-end="url(#flow-tip-wide)" d="M373 410H431"/>
+<path class="line" marker-end="url(#flow-tip-wide)" d="M591 410H649"/>
+<g class="committees"><path d="M24 358h102a24 24 0 0 1 24 24v56a24 24 0 0 1 -24 24h-126v-80a24 24 0 0 1 24 -24z"/><text font-size="17"><tspan x="75" y="395.2">Pre Study</tspan><tspan x="75" y="415.9">Completion</tspan><tspan x="75" y="436.7">Review</tspan></text></g>
+<g class="team"><path d="M242 358h102a24 24 0 0 1 24 24v56a24 24 0 0 1 -24 24h-126v-80a24 24 0 0 1 24 -24z"/><text font-size="17"><tspan x="293" y="405.6">Pre</tspan><tspan x="293" y="426.3">Registration</tspan></text></g>
+<g class="team"><path d="M460 358h102a24 24 0 0 1 24 24v56a24 24 0 0 1 -24 24h-126v-80a24 24 0 0 1 24 -24z"/><text font-size="17"><tspan x="511" y="405.6">Recruitment</tspan><tspan x="511" y="426.3">Collaborators</tspan></text></g>
+<g class="team"><path d="M678 358h102a24 24 0 0 1 24 24v56a24 24 0 0 1 -24 24h-126v-80a24 24 0 0 1 24 -24z"/><text font-size="17"><tspan x="729" y="405.6">Data</tspan><tspan x="729" y="426.3">Collection</tspan></text></g>
+<path class="line" marker-end="url(#flow-tip-wide)" d="M155 580H213"/>
+<path class="line" marker-end="url(#flow-tip-wide)" d="M373 580H431"/>
+<path class="line" marker-end="url(#flow-tip-wide)" d="M591 580H649"/>
+<g class="team"><path d="M24 528h102a24 24 0 0 1 24 24v56a24 24 0 0 1 -24 24h-126v-80a24 24 0 0 1 24 -24z"/><text font-size="17"><tspan x="75" y="575.6">Manuscript</tspan><tspan x="75" y="596.3">Write Up</tspan></text></g>
+<g class="committees"><path d="M242 528h102a24 24 0 0 1 24 24v56a24 24 0 0 1 -24 24h-126v-80a24 24 0 0 1 24 -24z"/><text font-size="17"><tspan x="293" y="565.2">Post Study</tspan><tspan x="293" y="586.0">Completion</tspan><tspan x="293" y="606.7">Review</tspan></text></g>
+<g class="team"><path d="M460 528h102a24 24 0 0 1 24 24v56a24 24 0 0 1 -24 24h-126v-80a24 24 0 0 1 24 -24z"/><text font-size="17"><tspan x="511" y="575.6">Collaborator</tspan><tspan x="511" y="596.3">Review</tspan></text></g>
+<g class="team"><path d="M678 528h102a24 24 0 0 1 24 24v56a24 24 0 0 1 -24 24h-126v-80a24 24 0 0 1 24 -24z"/><text font-size="17"><tspan x="729" y="586.0">Submission</tspan></text></g>
+<text class="label" font-size="14" text-anchor="middle" x="402" y="44.0">Selected</text>
+<path class="line" marker-end="url(#flow-tip-wide)" d="M293 111V181"/>
+<text class="label" font-size="14" text-anchor="start" x="305.0" y="151.0">Revisions</text>
+<g class="authors"><path d="M242 186h102a24 24 0 0 1 24 24v56a24 24 0 0 1 -24 24h-126v-80a24 24 0 0 1 24 -24z"/><text font-size="17"><tspan x="293" y="223.2">Revise</tspan><tspan x="293" y="243.9">Resubmit</tspan><tspan x="293" y="264.7">Future Calls</tspan></text></g>
+<path class="line" marker-end="url(#flow-tip-wide)" d="M729 111V181"/>
+<text class="label" font-size="14" text-anchor="start" x="741.0" y="151.0">Revisions</text>
+<g class="authors"><path d="M678 186h102a24 24 0 0 1 24 24v56a24 24 0 0 1 -24 24h-126v-80a24 24 0 0 1 24 -24z"/><text font-size="17"><tspan x="729" y="223.2">Revise</tspan><tspan x="729" y="243.9">Resubmit</tspan><tspan x="729" y="264.7">Future Calls</tspan></text></g>
+<path class="line" marker-end="url(#flow-tip-wide)" d="M809 54H822a10 10 0 0 1 10 10V312a10 10 0 0 1 -10 10H85a10 10 0 0 0 -10 10V353"/>
+<text class="label on-line" font-size="14" text-anchor="middle" x="420" y="327.0">Selected Proposals</text>
+<path class="line" marker-end="url(#flow-tip-wide)" d="M729 467V485a10 10 0 0 1 -10 10H85a10 10 0 0 0 -10 10V523"/>
+</svg>
+<svg class="flow-tall" viewBox="0 0 342 1380" aria-hidden="true">
+<defs><marker id="flow-tip-tall" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path class="tip" d="M0 0 10 5 0 10z"/></marker></defs>
+<g class="authors"><path d="M20 2h132a20 20 0 0 1 20 20v36a20 20 0 0 1 -20 20h-152v-56a20 20 0 0 1 20 -20z"/><text font-size="16"><tspan x="86" y="35.8">Expression</tspan><tspan x="86" y="55.4">of Interest</tspan></text></g>
+<path class="line" marker-end="url(#flow-tip-tall)" d="M86 82V116"/>
+<g class="committees"><path d="M20 120h132a20 20 0 0 1 20 20v36a20 20 0 0 1 -20 20h-152v-56a20 20 0 0 1 20 -20z"/><text font-size="16"><tspan x="86" y="153.8">Board</tspan><tspan x="86" y="173.4">Review</tspan></text></g>
+<path class="line" marker-end="url(#flow-tip-tall)" d="M176 158H234"/>
+<text class="label" font-size="13" text-anchor="middle" x="205" y="149.0">Revisions</text>
+<g class="authors"><path d="M256 120h66a18 18 0 0 1 18 18v40a18 18 0 0 1 -18 18h-84v-58a18 18 0 0 1 18 -18z"/><text font-size="14"><tspan x="289" y="145.8">Revise</tspan><tspan x="289" y="162.9">Resubmit</tspan><tspan x="289" y="180.0">Future Calls</tspan></text></g>
+<path class="line" marker-end="url(#flow-tip-tall)" d="M86 200V234"/>
+<text class="label" font-size="14" text-anchor="start" x="98.0" y="222.0">Selected</text>
+<g class="authors"><path d="M20 238h132a20 20 0 0 1 20 20v36a20 20 0 0 1 -20 20h-152v-56a20 20 0 0 1 20 -20z"/><text font-size="16"><tspan x="86" y="271.8">Full</tspan><tspan x="86" y="291.4">Proposal</tspan></text></g>
+<path class="line" marker-end="url(#flow-tip-tall)" d="M86 318V352"/>
+<g class="committees"><path d="M20 356h132a20 20 0 0 1 20 20v36a20 20 0 0 1 -20 20h-152v-56a20 20 0 0 1 20 -20z"/><text font-size="16"><tspan x="86" y="389.8">Study Selection</tspan><tspan x="86" y="409.4">Team Review</tspan></text></g>
+<path class="line" marker-end="url(#flow-tip-tall)" d="M176 394H234"/>
+<text class="label" font-size="13" text-anchor="middle" x="205" y="385.0">Revisions</text>
+<g class="authors"><path d="M256 356h66a18 18 0 0 1 18 18v40a18 18 0 0 1 -18 18h-84v-58a18 18 0 0 1 18 -18z"/><text font-size="14"><tspan x="289" y="381.8">Revise</tspan><tspan x="289" y="398.9">Resubmit</tspan><tspan x="289" y="416.0">Future Calls</tspan></text></g>
+<path class="line" marker-end="url(#flow-tip-tall)" d="M86 436V470"/>
+<text class="label" font-size="14" text-anchor="start" x="98.0" y="458.0">Selected Proposals</text>
+<g class="committees"><path d="M20 474h132a20 20 0 0 1 20 20v36a20 20 0 0 1 -20 20h-152v-56a20 20 0 0 1 20 -20z"/><text font-size="16"><tspan x="86" y="498.1">Pre Study</tspan><tspan x="86" y="517.6">Completion</tspan><tspan x="86" y="537.1">Review</tspan></text></g>
+<path class="line" marker-end="url(#flow-tip-tall)" d="M86 554V588"/>
+<g class="team"><path d="M20 592h132a20 20 0 0 1 20 20v36a20 20 0 0 1 -20 20h-152v-56a20 20 0 0 1 20 -20z"/><text font-size="16"><tspan x="86" y="625.8">Pre</tspan><tspan x="86" y="645.4">Registration</tspan></text></g>
+<path class="line" marker-end="url(#flow-tip-tall)" d="M86 672V706"/>
+<g class="team"><path d="M20 710h132a20 20 0 0 1 20 20v36a20 20 0 0 1 -20 20h-152v-56a20 20 0 0 1 20 -20z"/><text font-size="16"><tspan x="86" y="743.8">Recruitment</tspan><tspan x="86" y="763.4">Collaborators</tspan></text></g>
+<path class="line" marker-end="url(#flow-tip-tall)" d="M86 790V824"/>
+<g class="team"><path d="M20 828h132a20 20 0 0 1 20 20v36a20 20 0 0 1 -20 20h-152v-56a20 20 0 0 1 20 -20z"/><text font-size="16"><tspan x="86" y="861.8">Data</tspan><tspan x="86" y="881.4">Collection</tspan></text></g>
+<path class="line" marker-end="url(#flow-tip-tall)" d="M86 908V942"/>
+<g class="team"><path d="M20 946h132a20 20 0 0 1 20 20v36a20 20 0 0 1 -20 20h-152v-56a20 20 0 0 1 20 -20z"/><text font-size="16"><tspan x="86" y="979.8">Manuscript</tspan><tspan x="86" y="999.4">Write Up</tspan></text></g>
+<path class="line" marker-end="url(#flow-tip-tall)" d="M86 1026V1060"/>
+<g class="committees"><path d="M20 1064h132a20 20 0 0 1 20 20v36a20 20 0 0 1 -20 20h-152v-56a20 20 0 0 1 20 -20z"/><text font-size="16"><tspan x="86" y="1088.1">Post Study</tspan><tspan x="86" y="1107.6">Completion</tspan><tspan x="86" y="1127.1">Review</tspan></text></g>
+<path class="line" marker-end="url(#flow-tip-tall)" d="M86 1144V1178"/>
+<g class="team"><path d="M20 1182h132a20 20 0 0 1 20 20v36a20 20 0 0 1 -20 20h-152v-56a20 20 0 0 1 20 -20z"/><text font-size="16"><tspan x="86" y="1215.8">Collaborator</tspan><tspan x="86" y="1235.4">Review</tspan></text></g>
+<path class="line" marker-end="url(#flow-tip-tall)" d="M86 1262V1296"/>
+<g class="team"><path d="M20 1300h132a20 20 0 0 1 20 20v36a20 20 0 0 1 -20 20h-152v-56a20 20 0 0 1 20 -20z"/><text font-size="16"><tspan x="86" y="1343.6">Submission</tspan></text></g>
+</svg>
+</div>
+</div>
+```
