@@ -1,18 +1,43 @@
 ---
 title: "About ManyLanguages"
+aliases:
+  - collabs.html
 ---
 
 ## **Core Values**
 
 ::: values
-- **Diversity and inclusion**: Language research is a diverse field that intersects with numerous branches of qualitative and quantitative science. We encourage scientists from all fields to participate in ManyLanguages and support diversity in the types of projects, languages, participants, and researchers in our community.
+::: value
+[]{.bi .bi-globe2 aria-hidden="true"}
 
-- **Transparency**: We engage in transparency on all policies, procedures, and projects. Each project will include a pre-registered plan. These plans may include a hypothesis, methods, and analysis for that specific research area. However, we encourage all types of projects, but they should include plans for the project to register and propose to collaborators. All policies are posted on our website for at-large review.
+**Diversity and inclusion**
 
-- **Openness**: We believe that the languages sciences can only benefit from open sharing of research. When appropriate, data, code, materials, preprints, etc. will be shared in an open and reusable format. We strive to make these research outputs FAIR (findable, accessible, interoperable, and reusable) by posting to open source platforms and organising information. Given ethical concerns, we will strive to create synthetic or otherwise suitably anonymous research outputs.
+Language research is a diverse field that intersects with numerous branches of qualitative and quantitative science. We encourage scientists from all fields to participate in ManyLanguages and support diversity in the types of projects, languages, participants, and researchers in our community.
+:::
 
-- **Responsiveness**: We expect a diversity of ideas and backgrounds within the ManyLanguages community. We will be responsive to criticism, challenges of beliefs, and other feedback within the guidelines of our code of conduct. Policies and procedures will be updated based on discussion and feedback from members.
+::: value
+[]{.bi .bi-eye aria-hidden="true"}
 
+**Transparency**
+
+We engage in transparency on all policies, procedures, and projects. Each project will include a pre-registered plan. These plans may include a hypothesis, methods, and analysis for that specific research area. However, we encourage all types of projects, but they should include plans for the project to register and propose to collaborators. All policies are posted on our website for at-large review.
+:::
+
+::: value
+[]{.bi .bi-unlock aria-hidden="true"}
+
+**Openness**
+
+We believe that the languages sciences can only benefit from open sharing of research. When appropriate, data, code, materials, preprints, etc. will be shared in an open and reusable format. We strive to make these research outputs FAIR (findable, accessible, interoperable, and reusable) by posting to open source platforms and organising information. Given ethical concerns, we will strive to create synthetic or otherwise suitably anonymous research outputs.
+:::
+
+::: value
+[]{.bi .bi-chat-dots aria-hidden="true"}
+
+**Responsiveness**
+
+We expect a diversity of ideas and backgrounds within the ManyLanguages community. We will be responsive to criticism, challenges of beliefs, and other feedback within the guidelines of our code of conduct. Policies and procedures will be updated based on discussion and feedback from members.
+:::
 :::
 
 ## What ManyLanguages offers the community
@@ -29,22 +54,107 @@ Please use this [form](https://forms.gle/9mHjddrMFGzJzVLa8) to give feedback to 
 
 The current leadership team consists of:
 
-::: people
-- [Timo B. Roettger (Director)](https://timo-b-roettger.github.io/)
+<!-- To add a person's photo, save it in pic/people/ and replace placeholder.svg in that person's entry.
+     Photos can be in colour: the site shows them in black and white. Replace the blurb line with their text. -->
 
-- [Erin M. Buchanan (Deputy Director, Infrastructure Lead)](https://www.aggieerin.com/)
+:::: people
+::: person
+![](pic/people/placeholder.svg){.portrait alt=""}
 
-- [Omnia Ibrahim (Education Co-Lead)](https://www.linkedin.com/in/omnia-ibrahim/)
+**[Timo B. Roettger](https://timo-b-roettger.github.io/)**
 
-- [Elen Le Foll (Education Co-Lead)](https://elenlefoll.eu/)
+[Director]{.role}
 
-- [Onur Özsoy (Funding Coordinator)](https://onurozsoy.com/)
-
-- [Indranil Dutta (Outreach Co-Lead)](https://duttalab.github.io/indranil.html)
-
-- [Matthew Faytak (Outreach Co-Lead)](https://mfaytak.github.io/)
-
-- [Cong Zhang (Community Manager)](https://congzhang-linguist.github.io/)
-
-- [Simona Amenta (Project Coordinator)](https://en.unimib.it/simona-amenta)
+[Placeholder for a short blurb.]{.blurb}
 :::
+
+::: person
+![](pic/people/placeholder.svg){.portrait alt=""}
+
+**[Erin M. Buchanan](https://www.aggieerin.com/)**
+
+[Deputy Director, Infrastructure Lead]{.role}
+
+[Placeholder for a short blurb.]{.blurb}
+:::
+
+::: person
+![](pic/people/placeholder.svg){.portrait alt=""}
+
+**[Omnia Ibrahim](https://www.linkedin.com/in/omnia-ibrahim/)**
+
+[Education Co-Lead]{.role}
+
+[Placeholder for a short blurb.]{.blurb}
+:::
+
+::: person
+![](pic/people/placeholder.svg){.portrait alt=""}
+
+**[Elen Le Foll](https://elenlefoll.eu/)**
+
+[Education Co-Lead]{.role}
+
+[Placeholder for a short blurb.]{.blurb}
+:::
+
+::: person
+![](pic/people/placeholder.svg){.portrait alt=""}
+
+**[Onur Özsoy](https://onurozsoy.com/)**
+
+[Funding Coordinator]{.role}
+
+[Placeholder for a short blurb.]{.blurb}
+:::
+
+::: person
+![](pic/people/placeholder.svg){.portrait alt=""}
+
+**[Indranil Dutta](https://duttalab.github.io/indranil.html)**
+
+[Outreach Co-Lead]{.role}
+
+[Placeholder for a short blurb.]{.blurb}
+:::
+
+::: person
+![](pic/people/placeholder.svg){.portrait alt=""}
+
+**[Matthew Faytak](https://mfaytak.github.io/)**
+
+[Outreach Co-Lead]{.role}
+
+[Placeholder for a short blurb.]{.blurb}
+:::
+
+::: person
+![](pic/people/placeholder.svg){.portrait alt=""}
+
+**[Cong Zhang](https://congzhang-linguist.github.io/)**
+
+[Community Manager]{.role}
+
+[Placeholder for a short blurb.]{.blurb}
+:::
+
+::: person
+![](pic/people/placeholder.svg){.portrait alt=""}
+
+**[Simona Amenta](https://en.unimib.it/simona-amenta)**
+
+[Project Coordinator]{.role}
+
+[Placeholder for a short blurb.]{.blurb}
+:::
+::::
+
+## Collaborations
+
+### Psychological Science Accelerator
+
+The PSA supports ManyLanguages through their infrastructure and general guidance on projects and big team science. Check them out here: <https://psysciacc.org/>.
+
+### ManyNorms
+
+ManyNorms is a community of researchers interested in lexical and normed databases: how to run studies, how to identify published databases, how to compare them, and more. If you are interested in joining us, please email [many-languages at googlegroups dot com](mailto:many-languages@googlegroups.com) with ManyNorms in the title. We will add you to our slack community and inform you about upcoming meetings. For an example of a type of project we might work on, check out: [a database and comparison of familiarity norms](https://osf.io/7wmzq/overview).

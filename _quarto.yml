@@ -3,10 +3,11 @@ project:
   output-dir: docs
   resources:
     - fonts
+    - pic/logo-mark.png
 
 website:
   title: ""
-  favicon: pic/favicon.svg
+  favicon: pic/favicon.png
   navbar:
     logo: "pic/manylang-dark.png"
     logo-alt: "ManyLanguages"
@@ -15,7 +16,6 @@ website:
         menu:
           - href: about.qmd
             text: About ManyLanguages
-          - collabs.qmd
           - partners.qmd
       - text: Studies
         menu:

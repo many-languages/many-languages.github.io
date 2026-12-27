@@ -86,7 +86,7 @@ a:hover { color: $green-petal; }
   width: 3.4rem;
   height: 3rem;
   margin-bottom: 1.1rem;
-  background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 62 62'%3E%3Cpath fill='%23635CCE' d='M41 21v20H21a20 20 0 1 1 20-20Z'/%3E%3Cpath fill='%239CCE5C' d='M41 30v11h11a11 11 0 1 0-11-11Z'/%3E%3Cpath fill='%235CC9CE' d='M41 52V41H30a11 11 0 1 0 11 11Z'/%3E%3C/svg%3E") left center / contain no-repeat;
+  background: left center / contain no-repeat; // image set in styles.css
 }
 #title-block-header .quarto-title-meta-heading { color: $soft; text-transform: none; font-size: .9rem; opacity: 1; }
 main.content section > h1 { font-size: 1.9rem; margin-top: 3.2rem; }
@@ -111,27 +111,31 @@ main.content .table {
   td, th { padding: .8rem 1rem .8rem 0; vertical-align: top; }
   td:first-child { font-weight: 600; }
 }
-main.content img:not(.world) { background: #fff; padding: 1rem; border-radius: 1.2rem; border-bottom-left-radius: 0; }
+main.content img:not(.world):not(.portrait) { background: #fff; padding: 1rem; border-radius: 1.2rem; border-bottom-left-radius: 0; }
 
-/* About: values as a grid, leadership as a list of links */
-.values > ul {
-  list-style: none; padding: 0; margin-top: 1.4rem;
-  display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 340px), 1fr)); gap: 1rem;
-  > li { background: $raised; padding: 1.7rem 1.7rem .9rem; margin: 0; @include petal(2rem, bottom-right); }
-  > li:nth-child(2) { border-radius: 2rem; border-bottom-left-radius: 0; }
-  > li:nth-child(3) { border-radius: 2rem; border-top-right-radius: 0; }
-  > li:nth-child(4) { border-radius: 2rem; border-top-left-radius: 0; }
+/* About: values and leadership as cards */
+.values, .people { display: grid; gap: 1rem; margin-top: 1.4rem; }
+.values { grid-template-columns: repeat(auto-fit, minmax(min(100%, 340px), 1fr)); }
+.value {
+  background: $raised; padding: 1.7rem 1.7rem .7rem; @include petal(2rem, bottom-right);
+  .bi { display: block; font-size: 2.1rem; line-height: 1; color: $green-petal; }
   strong { font-family: $headings-font-family; font-weight: 500; font-size: 1.2rem; color: $green-petal; }
-  li:nth-child(2) strong { color: $teal-petal; }
-  li:nth-child(3) strong { color: $lilac; }
+  p { margin-bottom: .7rem; }
+  &:nth-child(2) { border-radius: 2rem; border-bottom-left-radius: 0; .bi, strong { color: $teal-petal; } }
+  &:nth-child(3) { border-radius: 2rem; border-top-right-radius: 0; .bi, strong { color: $lilac; } }
+  &:nth-child(4) { border-radius: 2rem; border-top-left-radius: 0; }
 }
-.people > ul {
-  list-style: none; padding: 0;
-  display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 340px), 1fr)); column-gap: 2rem;
-  li { margin: 0; border-bottom: 1px solid $line; }
+.people { grid-template-columns: repeat(auto-fill, minmax(min(100%, 230px), 1fr)); gap: 2rem 1.4rem; }
+.person {
+  position: relative;
   p { margin: 0; }
-  a { display: block; padding: .95rem 0; color: $ink; text-decoration: none; }
-  a:hover { color: $green-petal; }
+  .portrait { display: block; width: 100%; aspect-ratio: 1; object-fit: cover; filter: grayscale(1); margin-bottom: .9rem; @include petal(5rem, bottom-left); }
+  strong { font-family: $headings-font-family; font-weight: 500; font-size: 1.15rem; }
+  a { color: $ink; text-decoration: none; }
+  a::after { content: ""; position: absolute; inset: 0; } // the whole card opens the person's website
+  &:hover a { color: $green-petal; text-decoration: underline; }
+  .role { color: $teal-petal; }
+  .blurb { display: block; margin-top: .4rem; color: $soft; }
 }
 
 /* Projects: one panel each, in the logo colours */
@@ -206,6 +210,11 @@ body.home .nav-footer { margin-top: 0; }
   .vision section, section.vision { grid-template-columns: minmax(0, 1fr); }
 }
 @media (max-width: 600px) {
+  .person {
+    display: grid; grid-template-columns: 6.5rem minmax(0, 1fr); column-gap: 1.1rem; grid-template-rows: auto auto 1fr;
+    p:first-child { grid-row: 1 / span 3; }
+    .portrait { margin: 0; border-radius: 2.4rem; border-bottom-left-radius: 0; }
+  }
   // Two-column tables become a list: role first, definition below it
   main.content .table {
     display: block;
