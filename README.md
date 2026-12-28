@@ -16,6 +16,8 @@ GitHub Pages publishes what is in `docs/`, so an edit without step 3 does not sh
 | To change | Edit |
 |----|----|
 | Menu and footer | `_quarto.yml` |
+| Text of the landing page | `index.qmd` for English. For translations and new languages, see [TRANSLATING.md](TRANSLATING.md) |
+| Layout of the landing page | `_home.qmd`, shared by all languages |
 | A person's photo or blurb | `about.qmd`, with the photo in `pic/people/`. The education leads are in `_omnia-ibrahim.qmd` and `_elen-le-foll.qmd` |
 | Education activities and resources | `education.qmd` |
 | Newsletter archive | `newsletter.qmd` |

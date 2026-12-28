@@ -1,342 +1,399 @@
 {
- "date": "2026-12-27",
+ "date": "2026-12-28",
  "members": 684,
  "shown": 332,
  "stated": 48,
  "byEmail": 284,
+ "europe": 197,
  "places": [
   {
    "name": "Albania",
+   "code": "AL",
    "lat": 41.18210449218749,
    "lon": 20.00418241980948,
    "members": 1
   },
   {
    "name": "Armenia",
+   "code": "AM",
    "lat": 40.0874755859375,
    "lon": 44.83659404263533,
    "members": 1
   },
   {
    "name": "Australia",
+   "code": "AU",
    "lat": -24.93398437500001,
    "lon": 133.0765057408716,
    "members": 4
   },
   {
    "name": "Austria",
+   "code": "AT",
    "lat": 47.700732421875,
    "lon": 14.75207219647054,
    "members": 5
   },
   {
    "name": "Belgium",
+   "code": "BE",
    "lat": 50.50341796875,
    "lon": 4.797571030140901,
    "members": 5
   },
   {
    "name": "Botswana",
+   "code": "BW",
    "lat": -22.33676757812501,
    "lon": 24.47868581662712,
    "members": 1
   },
   {
    "name": "Brazil",
+   "code": "BR",
    "lat": -14.22392578125001,
    "lon": -49.72302196623852,
    "members": 2
   },
   {
    "name": "Bulgaria",
+   "code": "BG",
    "lat": 42.73317871093749,
    "lon": 25.15911977781472,
    "members": 1
   },
   {
    "name": "Canada",
+   "code": "CA",
    "lat": 56.8257568359375,
    "lon": -110.4265470224197,
    "members": 10
   },
   {
    "name": "Chile",
+   "code": "CL",
    "lat": -35.68442382812501,
    "lon": -71.50230520323588,
    "members": 5
   },
   {
    "name": "Colombia",
+   "code": "CO",
    "lat": 4.108740234374991,
    "lon": -72.5870088744902,
    "members": 1
   },
   {
    "name": "Croatia",
+   "code": "HR",
    "lat": 44.7362060546875,
    "lon": 15.33991926201096,
    "members": 2
   },
   {
    "name": "Cyprus",
+   "code": "CY",
    "lat": 34.8798828125,
    "lon": 32.97760822782539,
    "members": 2
   },
   {
    "name": "Czechia",
+   "code": "CZ",
    "lat": 49.809033203125,
    "lon": 15.51464568311552,
    "members": 8
   },
   {
    "name": "Denmark",
+   "code": "DK",
    "lat": 56.2638671875,
    "lon": 9.263784568944848,
    "members": 2
   },
   {
    "name": "Estonia",
+   "code": "EE",
    "lat": 58.6171875,
    "lon": 25.50183289204686,
    "members": 1
   },
   {
    "name": "Finland",
+   "code": "FI",
    "lat": 64.9337158203125,
    "lon": 27.43949523925782,
    "members": 4
   },
   {
    "name": "France",
+   "code": "FR",
    "lat": 46.72011718749999,
    "lon": 2.194466693440518,
    "members": 11
   },
   {
    "name": "Georgia",
+   "code": "GE",
    "lat": 42.29604492187499,
    "lon": 43.63688195373298,
    "members": 3
   },
   {
    "name": "Germany",
+   "code": "DE",
    "lat": 51.07590332031249,
    "lon": 10.47518219255658,
    "members": 22
   },
   {
    "name": "Greece",
+   "code": "GR",
    "lat": 39.08447265625,
    "lon": 21.80692413821303,
    "members": 5
   },
   {
    "name": "Hong Kong",
+   "code": "HK",
    "lat": 22.4327880859375,
    "lon": 114.1159573823202,
    "members": 3
   },
   {
    "name": "India",
+   "code": "IN",
    "lat": 21.78393554687503,
    "lon": 80.23129405113531,
    "members": 9
   },
   {
    "name": "Indonesia",
+   "code": "ID",
    "lat": 0.09565429687499005,
    "lon": 113.3519446455047,
    "members": 5
   },
   {
    "name": "Iran",
+   "code": "IR",
    "lat": 32.4396240234375,
    "lon": 54.05767666872498,
    "members": 2
   },
   {
    "name": "Iraq",
+   "code": "IQ",
    "lat": 33.2020263671875,
    "lon": 42.48600327739805,
    "members": 1
   },
   {
    "name": "Ireland",
+   "code": "IE",
    "lat": 53.42922363281249,
    "lon": -8.113534507268577,
    "members": 1
   },
   {
    "name": "Italy",
+   "code": "IT",
    "lat": 42.52080078125,
    "lon": 12.67004375296186,
    "members": 11
   },
   {
    "name": "Japan",
+   "code": "JP",
    "lat": 43.48769531249999,
    "lon": 143.330634143648,
    "members": 6
   },
   {
    "name": "Kazakhstan",
+   "code": "KZ",
    "lat": 47.98391113281249,
    "lon": 66.32328938802084,
    "members": 1
   },
   {
    "name": "Kuwait",
+   "code": "KW",
    "lat": 29.311474609375,
    "lon": 47.40448793525239,
    "members": 1
   },
   {
    "name": "Lithuania",
+   "code": "LT",
    "lat": 55.1499755859375,
    "lon": 24.16490362245749,
    "members": 1
   },
   {
    "name": "Malaysia",
+   "code": "MY",
    "lat": 4.012597656249994,
    "lon": 102.100459103468,
    "members": 3
   },
   {
    "name": "Netherlands",
+   "code": "NL",
    "lat": 52.089453125,
    "lon": 5.491288382746094,
    "members": 17
   },
   {
    "name": "New Zealand",
+   "code": "NZ",
    "lat": -38.00805664062501,
    "lon": 176.6101520802019,
    "members": 4
   },
   {
    "name": "Nigeria",
+   "code": "NG",
    "lat": 9.072607421874991,
    "lon": 7.903491376376457,
    "members": 1
   },
   {
    "name": "North Macedonia",
+   "code": "MK",
    "lat": 41.59018554687499,
    "lon": 21.73322216748787,
    "members": 1
   },
   {
    "name": "Norway",
+   "code": "NO",
    "lat": 60.47,
    "lon": 8.47,
    "members": 2
   },
   {
    "name": "Oman",
+   "code": "OM",
    "lat": 20.855615234375,
    "lon": 56.99241871640824,
    "members": 1
   },
   {
    "name": "Peru",
+   "code": "PE",
    "lat": -9.211181640625007,
    "lon": -75.7954684671538,
    "members": 2
   },
   {
    "name": "Poland",
+   "code": "PL",
    "lat": 51.93142089843749,
    "lon": 19.15776942689235,
    "members": 10
   },
   {
    "name": "Portugal",
+   "code": "PT",
    "lat": 39.59365234374999,
    "lon": -8.30439407579037,
    "members": 6
   },
   {
    "name": "Romania",
+   "code": "RO",
    "lat": 45.95668945312499,
    "lon": 24.25187856790929,
    "members": 3
   },
   {
    "name": "Russia",
+   "code": "RU",
    "lat": 59.46494140625,
    "lon": 88.38590037891798,
    "members": 4
   },
   {
    "name": "Saudi Arabia",
+   "code": "SA",
    "lat": 24.222705078125,
    "lon": 44.6733995625442,
    "members": 4
   },
   {
    "name": "Serbia",
+   "code": "RS",
    "lat": 44.2071533203125,
    "lon": 21.00489694959574,
    "members": 5
   },
   {
    "name": "Singapore",
+   "code": "SG",
    "lat": 1.348339843749997,
    "lon": 103.8230403118181,
    "members": 1
   },
   {
    "name": "Slovakia",
+   "code": "SK",
    "lat": 48.68137207031249,
    "lon": 19.63901225103263,
    "members": 1
   },
   {
    "name": "Slovenia",
+   "code": "SI",
    "lat": 46.148876953125,
    "lon": 14.61274403506508,
    "members": 2
   },
   {
    "name": "South Korea",
+   "code": "KR",
    "lat": 36.4501953125,
    "lon": 127.9955420707472,
    "members": 1
   },
   {
    "name": "Spain",
+   "code": "ES",
    "lat": 39.90651855468749,
    "lon": -3.487145017712778,
    "members": 6
   },
   {
    "name": "Switzerland",
+   "code": "CH",
    "lat": 46.79384765624999,
    "lon": 8.423423056845918,
    "members": 4
   },
   {
    "name": "Thailand",
+   "code": "TH",
    "lat": 13.022900390625,
    "lon": 101.680164629515,
    "members": 3
   },
   {
    "name": "Turkey",
+   "code": "TR",
    "lat": 38.9476806640625,
    "lon": 35.4989260199868,
    "members": 20
   },
   {
    "name": "United Kingdom",
+   "code": "GB",
    "lat": 54.35036621093749,
    "lon": -1.957648071853715,
    "members": 34
   },
   {
    "name": "United States",
+   "code": "US",
    "lat": 37.25534667968749,
    "lon": -99.68730570488363,
    "members": 60

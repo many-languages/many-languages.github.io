@@ -1,0 +1,54 @@
+---
+# How to edit this page: see TRANSLATING.md
+lang: fr
+title: "ManyLanguages"
+# For search engines and link previews
+description: |
+  ManyLanguages est un réseau mondial de laboratoires en sciences du langage qui coordonne la collecte de données pour des études choisies démocratiquement.
+
+page-layout: full
+toc: false
+title-block-style: none
+body-classes: home
+
+text:
+  # Shown under the list of languages. Remove the first sentence once a fluent speaker has checked the page.
+  note: |
+    Cette traduction est une ébauche. Les autres pages sont en anglais.
+
+  # Top of the page
+  lead: |
+    ManyLanguages est un réseau mondial de laboratoires en sciences du langage qui coordonne la collecte de données pour des études choisies démocratiquement.
+  join_button: |
+    Rejoindre ManyLanguages
+  projects_title: |
+    Projets
+
+  # Vision
+  vision_title: |
+    Notre vision
+  vision: |
+    Notre mission est de faciliter les liens entre les chercheuses et chercheurs en sciences du langage afin de diversifier les langues, les participants, les équipes de recherche et les projets représentés dans ce domaine. Nous faciliterons la collecte de données probantes dans l’ensemble des sciences du langage en soutenant un réseau distribué de laboratoires, pérenne, diversifié et inclusif. Nous adhérons aux principes de la science ouverte en partageant les données recueillies, le matériel, les traductions et les autres productions de recherche du réseau. Nous nous efforçons de mobiliser la recherche dans tout l’éventail des sciences du langage et de créer un environnement inclusif et diversifié, propice aux idées, à la recherche et à la participation.
+  contact: |
+    Écrivez-nous à [many-languages at googlegroups dot com](mailto:many-languages@googlegroups.com).
+
+  # Member map. The words in {braces} are filled in with the current numbers: keep them as they are.
+  map_title: |
+    Où se trouvent nos membres
+  map_note: |
+    Plus le pétale est grand, plus les membres sont nombreux. La carte montre {shown} de nos {members} membres : {stated} nous ont indiqué leur pays et {by_email} sont placés selon le pays de leur adresse électronique.
+  map_updated: |
+    Dernière mise à jour : {date}.
+  map_members: |
+    Membres : {n}
+  map_europe: |
+    Europe et pays voisins : {europe} membres
+  map_list: |
+    Membres par pays
+  map_label: |
+    Carte du monde de {shown} membres dans {places} pays et régions. La liste complète se trouve sous la carte.
+  map_quiz: |
+    Vous n’êtes pas encore sur la carte ? Remplissez le questionnaire « Member information » du cours ManyLanguages sur [Canvas](https://canvas.psysciacc.org). Vous pouvez aussi consulter les [chiffres actuels](https://shiny.thedoomlab.com/psadata/ManyLanguagesMap/).
+---
+
+{{< include /_home.qmd >}}

@@ -1,54 +1,50 @@
 ---
+lang: en
 title: "ManyLanguages"
-description: "ManyLanguages is a globally distributed network of language science laboratories that coordinates data collection for democratically selected studies."
+# For search engines and link previews
+description: |
+  ManyLanguages is a globally distributed network of language science laboratories that coordinates data collection for democratically selected studies.
+
 page-layout: full
 toc: false
 title-block-style: none
 body-classes: home
+
+text:
+
+  # Top of the page
+  lead: |
+    ManyLanguages is a globally distributed network of language science laboratories that coordinates data collection for democratically selected studies.
+  join_button: |
+    Join Many Languages
+  projects_title: |
+    Projects
+
+  # Vision
+  vision_title: |
+    Vision Statement
+  vision: |
+    Our mission is to facilitate the connection between language science researchers to diversify the languages, participants, researchers, and projects represented in the language sciences. We will facilitate the collection of evidence across the language sciences by supporting a distributed laboratory network that is ongoing, diverse, and inclusive. We embrace open science principles by sharing collected data, materials, translations, and other research outputs from the network. We strive to engage research across a broad spectrum of language sciences creating an inclusive and diverse environment for ideas, investigation, and participation.
+  contact: |
+    Contact us at [many-languages at googlegroups dot com](mailto:many-languages@googlegroups.com).
+
+  # Member map. The words in {braces} are filled in with the current numbers: keep them as they are.
+  map_title: |
+    Where our members are
+  map_note: |
+    The larger the petal, the more members. The map shows {shown} of our {members} members: {stated} told us their country, and {by_email} are placed by the country of their email address.
+  map_updated: |
+    Last updated {date}.
+  map_members: |
+    Members: {n}
+  map_europe: |
+    Europe and its neighbors: {europe} members
+  map_list: |
+    Members by country
+  map_label: |
+    World map of {shown} members in {places} countries and regions. The full list is below the map.
+  map_quiz: |
+    Not on the map yet? Complete the Member information quiz in the ManyLanguages course on [Canvas](https://canvas.psysciacc.org). You can also see the [live member numbers](https://shiny.thedoomlab.com/psadata/ManyLanguagesMap/).
 ---
 
-::: hero
-![](pic/petal-world.svg){.world alt=""}
-
-::: hero-text
-# ManyLanguages {.unlisted}
-
-ManyLanguages is a globally distributed network of language science laboratories that coordinates data collection for democratically selected studies.
-
-[Join Many Languages](join.qmd){.button} [Projects](projects.qmd){.button .quiet}
-
-::: social
-[[]{.bi .bi-bluesky aria-hidden="true"} Bluesky](https://bsky.app/profile/manylanguagesc.bsky.social) [[]{.bi .bi-linkedin aria-hidden="true"} LinkedIn](https://www.linkedin.com/company/manylanguages/)
-:::
-:::
-:::
-
-::: {.band .vision}
-## Vision Statement
-
-::: vision-text
-Our mission is to facilitate the connection between language science researchers to diversify the languages, participants, researchers, and projects represented in the language sciences. We will facilitate the collection of evidence across the language sciences by supporting a distributed laboratory network that is ongoing, diverse, and inclusive. We embrace open science principles by sharing collected data, materials, translations, and other research outputs from the network. We strive to engage research across a broad spectrum of language sciences creating an inclusive and diverse environment for ideas, investigation, and participation.
-
-Contact us at [many-languages at googlegroups dot com](mailto:many-languages@googlegroups.com).
-:::
-:::
-
-::: {.band .studies}
-## Projects
-
-::: study-list
-[ML1: ManyTones](projects.qmd#ml1-manytones)
-
-[ML2: CLAPS - A Crosslinguistic Approach to Passive Semantics](projects.qmd#ml2-claps---a-crosslinguistic-approach-to-passive-semantics)
-
-[ML3: Many Uses](projects.qmd#ml3-many-uses)
-:::
-:::
-
-::: {.band .map}
-## Where our members are
-
-{{< include _member-map.qmd >}}
-
-Not on the map yet? Complete the Member information quiz in the ManyLanguages course on [Canvas](https://canvas.psysciacc.org). You can also see the [live member numbers](https://shiny.thedoomlab.com/psadata/ManyLanguagesMap/).
-:::
+{{< include /_home.qmd >}}

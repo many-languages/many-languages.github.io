@@ -1,0 +1,50 @@
+<!-- The layout of the landing page, shared by all languages.
+     The text is in index.qmd (English) and in es/index.qmd, de/index.qmd and so on. See TRANSLATING.md. -->
+
+::: hero
+![](/pic/petal-world.svg){.world alt=""}
+
+::: hero-text
+{{< languages >}}
+
+# ManyLanguages {.unlisted}
+
+{{< text lead >}}
+
+[{{< text join_button >}}](/join.qmd){.button} [{{< text projects_title >}}](/projects.qmd){.button .quiet}
+
+::: social
+[[]{.bi .bi-bluesky aria-hidden="true"} Bluesky](https://bsky.app/profile/manylanguagesc.bsky.social) [[]{.bi .bi-linkedin aria-hidden="true"} LinkedIn](https://www.linkedin.com/company/manylanguages/)
+:::
+:::
+:::
+
+::: {.band .vision}
+## {{< text vision_title >}} {#vision-statement}
+
+::: vision-text
+{{< text vision >}}
+
+{{< text contact >}}
+:::
+:::
+
+::: {.band .studies}
+## {{< text projects_title >}} {#projects}
+
+::: study-list
+[ML1: ManyTones](/projects.qmd#ml1-manytones)
+
+[ML2: CLAPS - A Crosslinguistic Approach to Passive Semantics](/projects.qmd#ml2-claps---a-crosslinguistic-approach-to-passive-semantics)
+
+[ML3: Many Uses](/projects.qmd#ml3-many-uses)
+:::
+:::
+
+::: {.band .map}
+## {{< text map_title >}} {#where-our-members-are}
+
+{{< member-map >}}
+
+{{< text map_quiz >}}
+:::

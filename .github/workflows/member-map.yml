@@ -36,14 +36,17 @@ jobs:
       - name: Read the current numbers and redraw the map
         run: quarto run tools/member-map.ts
 
-      - name: Render the homepage
-        run: quarto render index.qmd
+      - name: Render the landing page in every language
+        run: |
+          for page in index.qmd $(git ls-files "*/index.qmd"); do
+            quarto render "$page"
+          done
 
       - name: Save
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add tools/members.json _member-map.qmd docs
+          git add tools/members.json _member-map.html docs
           git diff --cached --quiet || git commit -m "Refresh the member map"
           git push
 

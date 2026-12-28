@@ -1,5 +1,47 @@
 [
   {
+    "objectID": "zh/index.html#vision-statement",
+    "href": "zh/index.html#vision-statement",
+    "title": "ManyLanguages",
+    "section": "我们的愿景",
+    "text": "我们的愿景\n\n我们的使命是促进语言科学研究者之间的联系，使语言科学所涵盖的语言、参与者、研究者和项目更加多样化。我们支持一个持续、多元、包容的分布式实验室网络，以此推动整个语言科学领域的证据收集。我们秉持开放科学的原则，共享该网络收集的数据、材料、译文及其他研究成果。我们努力吸纳语言科学各个领域的研究，为思想交流、学术探索和广泛参与营造包容、多元的环境。\n联系我们：many-languages at googlegroups dot com。"
+  },
+  {
+    "objectID": "zh/index.html#projects",
+    "href": "zh/index.html#projects",
+    "title": "ManyLanguages",
+    "section": "项目",
+    "text": "项目\n\nML1: ManyTones\nML2: CLAPS - A Crosslinguistic Approach to Passive Semantics\nML3: Many Uses"
+  },
+  {
+    "objectID": "zh/index.html#where-our-members-are",
+    "href": "zh/index.html#where-our-members-are",
+    "title": "ManyLanguages",
+    "section": "我们的成员在哪里",
+    "text": "我们的成员在哪里\n\n\n\n\n\n\n60United States\nCanada\nIndia\nJapan\nChile\nIndonesia\nAustralia\nNew Zealand\nRussia\nSaudi Arabia\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n34\n22\n20\n17\n11\n11\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n欧洲及邻近地区：197 名成员\n\n\n\n花瓣越大，成员越多。地图显示了我们 684 名成员中的 332 名：其中 48 名告知了所在国家或地区，284 名根据其电子邮件地址所属的国家或地区标注。 最近更新：2026-12-28。\n\n各国家和地区的成员人数\n\nAlbania 1\nArmenia 1\nAustralia 4\nAustria 5\nBelgium 5\nBotswana 1\nBrazil 2\nBulgaria 1\nCanada 10\nChile 5\nColombia 1\nCroatia 2\nCyprus 2\nCzechia 8\nDenmark 2\nEstonia 1\nFinland 4\nFrance 11\nGeorgia 3\nGermany 22\nGreece 5\nHong Kong 3\nIndia 9\nIndonesia 5\nIran 2\nIraq 1\nIreland 1\nItaly 11\nJapan 6\nKazakhstan 1\nKuwait 1\nLithuania 1\nMalaysia 3\nNetherlands 17\nNew Zealand 4\nNigeria 1\nNorth Macedonia 1\nNorway 2\nOman 1\nPeru 2\nPoland 10\nPortugal 6\nRomania 3\nRussia 4\nSaudi Arabia 4\nSerbia 5\nSingapore 1\nSlovakia 1\nSlovenia 2\nSouth Korea 1\nSpain 6\nSwitzerland 4\nThailand 3\nTurkey 20\nUnited Kingdom 34\nUnited States 60\n\n\n\n\n地图上还没有您？请在 Canvas 的 ManyLanguages 课程中完成“Member information”测验。您也可以查看最新成员人数。"
+  },
+  {
+    "objectID": "projects.html",
+    "href": "projects.html",
+    "title": "Projects",
+    "section": "",
+    "text": "ML1: ManyTones\nStatus: Registered Report under review\nVariations in onset fundamental frequency (f0) of vowels have been systematically found to be influenced by the laryngeal states of adjacent consonants — the onset f0 of a vowel is higher following a voiceless compared to a voiced obstruent. This phenomenon, the consonant-related f0 perturbation (CF0), has been considered to be a key source of tonogenesis. Previous findings on phonetic explanations of tonal development include listeners’ ability to detect small CF0 perturbations, use of f0 perturbations as cues for laryngeal contrasts, and the emergence of f0 perturbations as primary cues when other consonantal cues diminish. Despite extensive acoustic and perceptual studies, the understanding of CF0 perception remains limited. This project aims to investigate the perception of minimal perceptible f0 perturbations, both in magnitude and timing, over many languages, and to gain insights on dynamic pitch perception in speech. Additionally, we propose to explore the effects of language background and musical training on CF0 perception. In this proposal, we detail the plans for developing and deploying an online framework for large-scale CF0 perception data that can be made use of by speech laboratories across the globe so as to enrich our knowledge of CF0 informed by many languages.\n\nEmail to reach the team: manytones@many-languages.com\nWebsite\n\n\n\nML2: CLAPS - A Crosslinguistic Approach to Passive Semantics\nStatus: Registered Report under review\nPassives (e.g., The man was pushed by the woman) have long served as key testing ground for debates between the representation and acquisition of syntax, as well as typological debates surrounding putative linguistic universals. Several recent articles have proposed that, across languages, the passive is associated with the semantic property of affectedness (i.e., “[B] (mapped onto the surface [passive] subject) is in a state or circumstance characterized by [A] (mapped onto the by-object or an understood argument) having acted upon it”. Preliminary support for this claim comes from grammatical-acceptability judgments studies of Balinese, English, Hebrew, Indonesian and Mandarin which found that independently-obtained verb-by-verb ratings of semantic affectedness predict verbs’ acceptability in passive constructions, but not (or, at least, to a significantly lesser extent) active constructions (e.g., The woman pushed the man) or pseudo-passive topicalizization/focus constructions (e.g., The man, the woman pushed). The CLAPS project investigates whether this finding generalizes to a wider sample of typologically-distinct languages, and thus provides important new evidence regarding the claim that this semantic property of the passive constitutes a typological universal.\n\nEmail to reach the team: ben.ambridge at manchester dot ac dot uk\n\n\n\nML3: Many Uses\nStatus: Registered Report under review\nNorms are essential for quantifying relations between words. These relations are often assessed via associative and semantic norms, but these measures may overlook how interactive properties also shape a word’s meaning. Recently, Maxwell et al. (2024) explored this possibility by developing a set of affordance norms for concrete nouns, which measured perceived actor-object interactions. Using an open-ended response format, the authors computed three affordance measures for 2825 concrete English nouns: Affordance strength (AFS), affordance proportion (AFP), and affordances set size (AFSS). These measures correlated with embodied ratings (e.g., body-object interaction (BOI) and sensorimotor strength) but showed low overlap with associative/semantic measures. This suggests that affordance measures capture unique information relative to associative/semantic norms. Our proposed study will build upon this work in two ways. First, we will expand Maxwell et al.’s English norms, providing greater overlap with previously normed datasets. Second, we will extend data collection to six additional languages. Across all languages, we will test for correlations between affordance embodied measures (Aim 1), affordance and associative/semantic measures (Aim 2), and test whether AFSS can predict semantic priming effects (Aim 3). Finally, we will explore whether affordance norms are consistent across our target languages (Aim 4).\n\nEmail to reach the team: nicholas.maxwell at msutexas dot edu"
+  },
+  {
+    "objectID": "newsletter.html",
+    "href": "newsletter.html",
+    "title": "Newsletter",
+    "section": "",
+    "text": "To receive our newsletter, you need to sign up to Canvas. Our join page explains how to register.\nJoin Many Languages"
+  },
+  {
+    "objectID": "newsletter.html#archive",
+    "href": "newsletter.html#archive",
+    "title": "Newsletter",
+    "section": "Archive",
+    "text": "Archive\n\n\n\nDecember 2026\nPlaceholder for newsletter\nNovember 2026\nPlaceholder for newsletter\nOctober 2026\nPlaceholder for newsletter\nSeptember 2026\nPlaceholder for newsletter\nAugust 2026\nPlaceholder for newsletter\nJuly 2026\nPlaceholder for newsletter\nJune 2026\nPlaceholder for newsletter\nMay 2026\nPlaceholder for newsletter\nApril 2026\nPlaceholder for newsletter\nMarch 2026\nPlaceholder for newsletter\nFebruary 2026\nPlaceholder for newsletter\nJanuary 2026\nPlaceholder for newsletter"
+  },
+  {
     "objectID": "index.html#vision-statement",
     "href": "index.html#vision-statement",
     "title": "ManyLanguages",
@@ -18,7 +60,84 @@
     "href": "index.html#where-our-members-are",
     "title": "ManyLanguages",
     "section": "Where our members are",
-    "text": "Where our members are\n\n\n\n\n\n\n60United States\nCanada\nIndia\nJapan\nChile\nIndonesia\nAustralia\nNew Zealand\nRussia\nSaudi Arabia\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n34\n22\n20\n17\n11\n11\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nEurope and its neighbors: 197 members\n\n\n\nThe larger the petal, the more members. The map shows 332 of our 684 members: 48 told us their country, and 284 are placed by the country of their email address. Last updated December 27, 2026.\n\nMembers by country\n\nAlbania 1\nArmenia 1\nAustralia 4\nAustria 5\nBelgium 5\nBotswana 1\nBrazil 2\nBulgaria 1\nCanada 10\nChile 5\nColombia 1\nCroatia 2\nCyprus 2\nCzechia 8\nDenmark 2\nEstonia 1\nFinland 4\nFrance 11\nGeorgia 3\nGermany 22\nGreece 5\nHong Kong 3\nIndia 9\nIndonesia 5\nIran 2\nIraq 1\nIreland 1\nItaly 11\nJapan 6\nKazakhstan 1\nKuwait 1\nLithuania 1\nMalaysia 3\nNetherlands 17\nNew Zealand 4\nNigeria 1\nNorth Macedonia 1\nNorway 2\nOman 1\nPeru 2\nPoland 10\nPortugal 6\nRomania 3\nRussia 4\nSaudi Arabia 4\nSerbia 5\nSingapore 1\nSlovakia 1\nSlovenia 2\nSouth Korea 1\nSpain 6\nSwitzerland 4\nThailand 3\nTurkey 20\nUnited Kingdom 34\nUnited States 60\n\n\n\nNot on the map yet? Complete the Member information quiz in the ManyLanguages course on Canvas. You can also see the live member numbers."
+    "text": "Where our members are\n\n\n\n\n\n\n60United States\nCanada\nIndia\nJapan\nChile\nIndonesia\nAustralia\nNew Zealand\nRussia\nSaudi Arabia\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n34\n22\n20\n17\n11\n11\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nEurope and its neighbors: 197 members\n\n\n\nThe larger the petal, the more members. The map shows 332 of our 684 members: 48 told us their country, and 284 are placed by the country of their email address. Last updated 2026-12-28.\n\nMembers by country\n\nAlbania 1\nArmenia 1\nAustralia 4\nAustria 5\nBelgium 5\nBotswana 1\nBrazil 2\nBulgaria 1\nCanada 10\nChile 5\nColombia 1\nCroatia 2\nCyprus 2\nCzechia 8\nDenmark 2\nEstonia 1\nFinland 4\nFrance 11\nGeorgia 3\nGermany 22\nGreece 5\nHong Kong 3\nIndia 9\nIndonesia 5\nIran 2\nIraq 1\nIreland 1\nItaly 11\nJapan 6\nKazakhstan 1\nKuwait 1\nLithuania 1\nMalaysia 3\nNetherlands 17\nNew Zealand 4\nNigeria 1\nNorth Macedonia 1\nNorway 2\nOman 1\nPeru 2\nPoland 10\nPortugal 6\nRomania 3\nRussia 4\nSaudi Arabia 4\nSerbia 5\nSingapore 1\nSlovakia 1\nSlovenia 2\nSouth Korea 1\nSpain 6\nSwitzerland 4\nThailand 3\nTurkey 20\nUnited Kingdom 34\nUnited States 60\n\n\n\n\nNot on the map yet? Complete the Member information quiz in the ManyLanguages course on Canvas. You can also see the live member numbers."
+  },
+  {
+    "objectID": "es/index.html#vision-statement",
+    "href": "es/index.html#vision-statement",
+    "title": "ManyLanguages",
+    "section": "Nuestra visión",
+    "text": "Nuestra visión\n\nNuestra misión es facilitar la conexión entre quienes investigan en ciencias del lenguaje para diversificar las lenguas, los participantes, los equipos de investigación y los proyectos representados en este campo. Facilitaremos la obtención de evidencia en todas las ciencias del lenguaje mediante el apoyo a una red distribuida de laboratorios que sea permanente, diversa e inclusiva. Adoptamos los principios de la ciencia abierta y compartimos los datos recogidos, los materiales, las traducciones y otros resultados de investigación de la red. Aspiramos a implicar a la investigación de todo el espectro de las ciencias del lenguaje y a crear un entorno inclusivo y diverso para las ideas, la investigación y la participación.\nEscríbenos a many-languages at googlegroups dot com."
+  },
+  {
+    "objectID": "es/index.html#projects",
+    "href": "es/index.html#projects",
+    "title": "ManyLanguages",
+    "section": "Proyectos",
+    "text": "Proyectos\n\nML1: ManyTones\nML2: CLAPS - A Crosslinguistic Approach to Passive Semantics\nML3: Many Uses"
+  },
+  {
+    "objectID": "es/index.html#where-our-members-are",
+    "href": "es/index.html#where-our-members-are",
+    "title": "ManyLanguages",
+    "section": "Dónde están nuestros miembros",
+    "text": "Dónde están nuestros miembros\n\n\n\n\n\n\n60United States\nCanada\nIndia\nJapan\nChile\nIndonesia\nAustralia\nNew Zealand\nRussia\nSaudi Arabia\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n34\n22\n20\n17\n11\n11\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nEuropa y países vecinos: 197 miembros\n\n\n\nCuanto más grande es el pétalo, más miembros hay. El mapa muestra 332 de nuestros 684 miembros: 48 nos indicaron su país y 284 se sitúan según el país de su dirección de correo electrónico. Última actualización: 2026-12-28.\n\nMiembros por país\n\nAlbania 1\nArmenia 1\nAustralia 4\nAustria 5\nBelgium 5\nBotswana 1\nBrazil 2\nBulgaria 1\nCanada 10\nChile 5\nColombia 1\nCroatia 2\nCyprus 2\nCzechia 8\nDenmark 2\nEstonia 1\nFinland 4\nFrance 11\nGeorgia 3\nGermany 22\nGreece 5\nHong Kong 3\nIndia 9\nIndonesia 5\nIran 2\nIraq 1\nIreland 1\nItaly 11\nJapan 6\nKazakhstan 1\nKuwait 1\nLithuania 1\nMalaysia 3\nNetherlands 17\nNew Zealand 4\nNigeria 1\nNorth Macedonia 1\nNorway 2\nOman 1\nPeru 2\nPoland 10\nPortugal 6\nRomania 3\nRussia 4\nSaudi Arabia 4\nSerbia 5\nSingapore 1\nSlovakia 1\nSlovenia 2\nSouth Korea 1\nSpain 6\nSwitzerland 4\nThailand 3\nTurkey 20\nUnited Kingdom 34\nUnited States 60\n\n\n\n\n¿Aún no apareces en el mapa? Completa el cuestionario «Member information» del curso de ManyLanguages en Canvas. También puedes consultar las cifras actuales de miembros."
+  },
+  {
+    "objectID": "de/index.html#vision-statement",
+    "href": "de/index.html#vision-statement",
+    "title": "ManyLanguages",
+    "section": "Unsere Vision",
+    "text": "Unsere Vision\n\nUnsere Aufgabe ist es, Forschende aus den Sprachwissenschaften miteinander zu verbinden und so die Vielfalt der Sprachen, Teilnehmenden, Forschenden und Projekte zu erhöhen, die in den Sprachwissenschaften vertreten sind. Wir erleichtern das Sammeln von Evidenz in allen Bereichen der Sprachwissenschaften, indem wir ein dauerhaftes, vielfältiges und inklusives Netzwerk verteilter Labore unterstützen. Wir bekennen uns zu den Prinzipien offener Wissenschaft und teilen erhobene Daten, Materialien, Übersetzungen und andere Forschungsergebnisse des Netzwerks. Wir möchten Forschung aus dem gesamten Spektrum der Sprachwissenschaften einbeziehen und ein inklusives und vielfältiges Umfeld für Ideen, Forschung und Beteiligung schaffen.\nSchreiben Sie uns an many-languages at googlegroups dot com."
+  },
+  {
+    "objectID": "de/index.html#projects",
+    "href": "de/index.html#projects",
+    "title": "ManyLanguages",
+    "section": "Projekte",
+    "text": "Projekte\n\nML1: ManyTones\nML2: CLAPS - A Crosslinguistic Approach to Passive Semantics\nML3: Many Uses"
+  },
+  {
+    "objectID": "de/index.html#where-our-members-are",
+    "href": "de/index.html#where-our-members-are",
+    "title": "ManyLanguages",
+    "section": "Wo unsere Mitglieder sind",
+    "text": "Wo unsere Mitglieder sind\n\n\n\n\n\n\n60United States\nCanada\nIndia\nJapan\nChile\nIndonesia\nAustralia\nNew Zealand\nRussia\nSaudi Arabia\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n34\n22\n20\n17\n11\n11\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nEuropa und Nachbarländer: 197 Mitglieder\n\n\n\nJe größer das Blütenblatt, desto mehr Mitglieder. Die Karte zeigt 332 unserer 684 Mitglieder: 48 haben uns ihr Land mitgeteilt, 284 sind nach dem Land ihrer E-Mail-Adresse eingeordnet. Zuletzt aktualisiert: 2026-12-28.\n\nMitglieder nach Land\n\nAlbania 1\nArmenia 1\nAustralia 4\nAustria 5\nBelgium 5\nBotswana 1\nBrazil 2\nBulgaria 1\nCanada 10\nChile 5\nColombia 1\nCroatia 2\nCyprus 2\nCzechia 8\nDenmark 2\nEstonia 1\nFinland 4\nFrance 11\nGeorgia 3\nGermany 22\nGreece 5\nHong Kong 3\nIndia 9\nIndonesia 5\nIran 2\nIraq 1\nIreland 1\nItaly 11\nJapan 6\nKazakhstan 1\nKuwait 1\nLithuania 1\nMalaysia 3\nNetherlands 17\nNew Zealand 4\nNigeria 1\nNorth Macedonia 1\nNorway 2\nOman 1\nPeru 2\nPoland 10\nPortugal 6\nRomania 3\nRussia 4\nSaudi Arabia 4\nSerbia 5\nSingapore 1\nSlovakia 1\nSlovenia 2\nSouth Korea 1\nSpain 6\nSwitzerland 4\nThailand 3\nTurkey 20\nUnited Kingdom 34\nUnited States 60\n\n\n\n\nNoch nicht auf der Karte? Füllen Sie das Quiz „Member information“ im ManyLanguages-Kurs auf Canvas aus. Hier finden Sie auch die aktuellen Mitgliederzahlen."
+  },
+  {
+    "objectID": "calls.html",
+    "href": "calls.html",
+    "title": "Call for Projects",
+    "section": "",
+    "text": "We do not have an active call at the moment. If you want to check out our previous calls for ideas on what things look like, please use the following:\n\nSecond Call for Studies, March 2025 (Google Docs)\n\nOur study policies explain how studies are submitted and selected."
+  },
+  {
+    "objectID": "calls.html#call-for-studies",
+    "href": "calls.html#call-for-studies",
+    "title": "Call for Projects",
+    "section": "",
+    "text": "We do not have an active call at the moment. If you want to check out our previous calls for ideas on what things look like, please use the following:\n\nSecond Call for Studies, March 2025 (Google Docs)\n\nOur study policies explain how studies are submitted and selected."
+  },
+  {
+    "objectID": "ar/index.html#vision-statement",
+    "href": "ar/index.html#vision-statement",
+    "title": "ManyLanguages",
+    "section": "رؤيتنا",
+    "text": "رؤيتنا\n\nمهمتنا هي تيسير التواصل بين الباحثين في علوم اللغة من أجل تنويع اللغات والمشاركين والباحثين والمشاريع الممثَّلة في هذه العلوم. وسنيسّر جمع الأدلة في مختلف مجالات علوم اللغة من خلال دعم شبكة موزّعة من المختبرات تتسم بالاستمرارية والتنوع والشمول. ونتبنى مبادئ العلم المفتوح بمشاركة ما تجمعه الشبكة من بيانات ومواد وترجمات وغيرها من مخرجات البحث. ونسعى إلى إشراك الأبحاث من مختلف أطياف علوم اللغة، وإلى تهيئة بيئة شاملة ومتنوعة للأفكار والبحث والمشاركة.\nراسلونا على many-languages at googlegroups dot com."
+  },
+  {
+    "objectID": "ar/index.html#projects",
+    "href": "ar/index.html#projects",
+    "title": "ManyLanguages",
+    "section": "المشاريع",
+    "text": "المشاريع\n\nML1: ManyTones\nML2: CLAPS - A Crosslinguistic Approach to Passive Semantics\nML3: Many Uses"
+  },
+  {
+    "objectID": "ar/index.html#where-our-members-are",
+    "href": "ar/index.html#where-our-members-are",
+    "title": "ManyLanguages",
+    "section": "أين يوجد أعضاؤنا",
+    "text": "أين يوجد أعضاؤنا\n\n\n\n\n\n\n60United States\nCanada\nIndia\nJapan\nChile\nIndonesia\nAustralia\nNew Zealand\nRussia\nSaudi Arabia\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n34\n22\n20\n17\n11\n11\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nأوروبا وجوارها، عدد الأعضاء: 197\n\n\n\nكلما كبرت البتلة زاد عدد الأعضاء. تعرض الخريطة 332 من أصل 684 من أعضائنا: 48 منهم أخبرونا ببلدهم، و284 وُضعوا بحسب بلد عنوان بريدهم الإلكتروني. آخر تحديث: 2026-12-28.\n\nالأعضاء بحسب البلد\n\nAlbania 1\nArmenia 1\nAustralia 4\nAustria 5\nBelgium 5\nBotswana 1\nBrazil 2\nBulgaria 1\nCanada 10\nChile 5\nColombia 1\nCroatia 2\nCyprus 2\nCzechia 8\nDenmark 2\nEstonia 1\nFinland 4\nFrance 11\nGeorgia 3\nGermany 22\nGreece 5\nHong Kong 3\nIndia 9\nIndonesia 5\nIran 2\nIraq 1\nIreland 1\nItaly 11\nJapan 6\nKazakhstan 1\nKuwait 1\nLithuania 1\nMalaysia 3\nNetherlands 17\nNew Zealand 4\nNigeria 1\nNorth Macedonia 1\nNorway 2\nOman 1\nPeru 2\nPoland 10\nPortugal 6\nRomania 3\nRussia 4\nSaudi Arabia 4\nSerbia 5\nSingapore 1\nSlovakia 1\nSlovenia 2\nSouth Korea 1\nSpain 6\nSwitzerland 4\nThailand 3\nTurkey 20\nUnited Kingdom 34\nUnited States 60\n\n\n\n\nلم تظهر على الخريطة بعد؟ أكمل اختبار «Member information» في مقرر ManyLanguages على Canvas. ويمكنك أيضًا الاطلاع على أعداد الأعضاء الحالية."
   },
   {
     "objectID": "about.html",
@@ -56,48 +175,6 @@
     "text": "Collaborations\n\nPsychological Science Accelerator\nManyLanguages has formed a partnership with the Psychological Science Accelerator (PSA) in support of big team science. The PSA is a leading organization in big team science for psychology, and most of the policies for ManyLanguages are based on the PSA’s successes and lessons learned. The PSA supports ManyLanguages through their infrastructure and general guidance on projects and big team science. Our partnership consists of:\n\nWe use the infrastructure provided by the PSA by hosting membership and study organization through Canvas.\nThe PSA and ManyLanguages agree to exchange ideas and support to improve open science, big team science, and principles and practices.\nWe support the PSA by providing members options for other big team science studies, if they desire to join a ManyLanguages project.\nWe support the PSA by advertising paid opportunities for data collection, translation, and service.\nWe support the PSA by applying for funding opportunities to cover the cost of infrastructure upgrades, conference support, and other needs.\n\n\n\nManyNorms\nManyNorms is a community of researchers interested in lexical and normed databases: how to run studies, how to identify published databases, how to compare them, and more. If you are interested in joining us, please email many-languages at googlegroups dot com with ManyNorms in the title. We will add you to our slack community and inform you about upcoming meetings. For an example of a type of project we might work on, check out: a database and comparison of familiarity norms."
   },
   {
-    "objectID": "calls.html",
-    "href": "calls.html",
-    "title": "Call for Projects",
-    "section": "",
-    "text": "We do not have an active call at the moment. If you want to check out our previous calls for ideas on what things look like, please use the following:\n\nSecond Call for Studies, March 2025 (Google Docs)\n\nOur study policies explain how studies are submitted and selected."
-  },
-  {
-    "objectID": "calls.html#call-for-studies",
-    "href": "calls.html#call-for-studies",
-    "title": "Call for Projects",
-    "section": "",
-    "text": "We do not have an active call at the moment. If you want to check out our previous calls for ideas on what things look like, please use the following:\n\nSecond Call for Studies, March 2025 (Google Docs)\n\nOur study policies explain how studies are submitted and selected."
-  },
-  {
-    "objectID": "join.html",
-    "href": "join.html",
-    "title": "Join Many Languages",
-    "section": "",
-    "text": "To register for our membership website, please visit https://member.psysciacc.org/. You can register for the Psychological Science Accelerator and/or ManyLanguages, as we use the same Canvas system to communicate with members and track studies."
-  },
-  {
-    "objectID": "join.html#registration-steps",
-    "href": "join.html#registration-steps",
-    "title": "Join Many Languages",
-    "section": "Registration Steps",
-    "text": "Registration Steps\nWhen you register, the following will happen:\n\nYou will get an email from the PSA webmaster thanking you for registering.\nYou will get an email from psa.canvas to register for Canvas.\nYou will get an email from psa.canvas to accept your invitation to the “course”.\nIf you miss one of these emails or it goes to spam, you can go directly to https://canvas.psysciacc.org/, click forgot password, and use that system to set up the password for your first time logging in. Please note: it takes a few days to put you into the canvas system. An actual person has to enter this data, it’s not automatic.\nEmail many-languages at googlegroups dot com if you have questions."
-  },
-  {
-    "objectID": "join.html#canvas-information",
-    "href": "join.html#canvas-information",
-    "title": "Join Many Languages",
-    "section": "Canvas Information",
-    "text": "Canvas Information\n\nCanvas is a learning management system. If you think about research projects, they often have tasks much like a class. So, we use this system to assign you tasks (quizzes/assignments), keep track of your progress (gradebook), and send you updates/information about the study (announcements). We also use this system to submit studies and vote on policies.\nYou can learn more from the Canvas Student Guide.\n\n\n\nTutorial Videos for Canvas:\n\nHow to Register\n\n\n\nChange Password\n\n\n\nNotifications and Settings\n\n\n\nProject Overview and Submitting “Assignments”\n\n\n\nCanvas Groups"
-  },
-  {
-    "objectID": "projects.html",
-    "href": "projects.html",
-    "title": "Projects",
-    "section": "",
-    "text": "ML1: ManyTones\nStatus: Registered Report under review\nVariations in onset fundamental frequency (f0) of vowels have been systematically found to be influenced by the laryngeal states of adjacent consonants — the onset f0 of a vowel is higher following a voiceless compared to a voiced obstruent. This phenomenon, the consonant-related f0 perturbation (CF0), has been considered to be a key source of tonogenesis. Previous findings on phonetic explanations of tonal development include listeners’ ability to detect small CF0 perturbations, use of f0 perturbations as cues for laryngeal contrasts, and the emergence of f0 perturbations as primary cues when other consonantal cues diminish. Despite extensive acoustic and perceptual studies, the understanding of CF0 perception remains limited. This project aims to investigate the perception of minimal perceptible f0 perturbations, both in magnitude and timing, over many languages, and to gain insights on dynamic pitch perception in speech. Additionally, we propose to explore the effects of language background and musical training on CF0 perception. In this proposal, we detail the plans for developing and deploying an online framework for large-scale CF0 perception data that can be made use of by speech laboratories across the globe so as to enrich our knowledge of CF0 informed by many languages.\n\nEmail to reach the team: manytones@many-languages.com\nWebsite\n\n\n\nML2: CLAPS - A Crosslinguistic Approach to Passive Semantics\nStatus: Registered Report under review\nPassives (e.g., The man was pushed by the woman) have long served as key testing ground for debates between the representation and acquisition of syntax, as well as typological debates surrounding putative linguistic universals. Several recent articles have proposed that, across languages, the passive is associated with the semantic property of affectedness (i.e., “[B] (mapped onto the surface [passive] subject) is in a state or circumstance characterized by [A] (mapped onto the by-object or an understood argument) having acted upon it”. Preliminary support for this claim comes from grammatical-acceptability judgments studies of Balinese, English, Hebrew, Indonesian and Mandarin which found that independently-obtained verb-by-verb ratings of semantic affectedness predict verbs’ acceptability in passive constructions, but not (or, at least, to a significantly lesser extent) active constructions (e.g., The woman pushed the man) or pseudo-passive topicalizization/focus constructions (e.g., The man, the woman pushed). The CLAPS project investigates whether this finding generalizes to a wider sample of typologically-distinct languages, and thus provides important new evidence regarding the claim that this semantic property of the passive constitutes a typological universal.\n\nEmail to reach the team: ben.ambridge at manchester dot ac dot uk\n\n\n\nML3: Many Uses\nStatus: Registered Report under review\nNorms are essential for quantifying relations between words. These relations are often assessed via associative and semantic norms, but these measures may overlook how interactive properties also shape a word’s meaning. Recently, Maxwell et al. (2024) explored this possibility by developing a set of affordance norms for concrete nouns, which measured perceived actor-object interactions. Using an open-ended response format, the authors computed three affordance measures for 2825 concrete English nouns: Affordance strength (AFS), affordance proportion (AFP), and affordances set size (AFSS). These measures correlated with embodied ratings (e.g., body-object interaction (BOI) and sensorimotor strength) but showed low overlap with associative/semantic measures. This suggests that affordance measures capture unique information relative to associative/semantic norms. Our proposed study will build upon this work in two ways. First, we will expand Maxwell et al.’s English norms, providing greater overlap with previously normed datasets. Second, we will extend data collection to six additional languages. Across all languages, we will test for correlations between affordance embodied measures (Aim 1), affordance and associative/semantic measures (Aim 2), and test whether AFSS can predict semantic priming effects (Aim 3). Finally, we will explore whether affordance norms are consistent across our target languages (Aim 4).\n\nEmail to reach the team: nicholas.maxwell at msutexas dot edu"
-  },
-  {
     "objectID": "authorpolicy.html",
     "href": "authorpolicy.html",
     "title": "Authorship Policies",
@@ -126,109 +203,18 @@
     "text": "Consortium Authorship\nWhen possible, we believe that each person should be listed explicitly on the manuscript due to tenure, promotion, and cultural policies that disincentivise consortium publications. If lead team authors wish to publish in a journal that has restrictive author policies, the collaboration team should be notified of this policy as soon as possible, so they may decide on their desired level of contribution."
   },
   {
-    "objectID": "newsletter.html",
-    "href": "newsletter.html",
-    "title": "Newsletter",
-    "section": "",
-    "text": "To receive our newsletter, you need to sign up to Canvas. Our join page explains how to register.\nJoin Many Languages"
-  },
-  {
-    "objectID": "newsletter.html#archive",
-    "href": "newsletter.html#archive",
-    "title": "Newsletter",
-    "section": "Archive",
-    "text": "Archive\n\n\n\nDecember 2026\nPlaceholder for newsletter\nNovember 2026\nPlaceholder for newsletter\nOctober 2026\nPlaceholder for newsletter\nSeptember 2026\nPlaceholder for newsletter\nAugust 2026\nPlaceholder for newsletter\nJuly 2026\nPlaceholder for newsletter\nJune 2026\nPlaceholder for newsletter\nMay 2026\nPlaceholder for newsletter\nApril 2026\nPlaceholder for newsletter\nMarch 2026\nPlaceholder for newsletter\nFebruary 2026\nPlaceholder for newsletter\nJanuary 2026\nPlaceholder for newsletter"
-  },
-  {
-    "objectID": "studypolicy.html",
-    "href": "studypolicy.html",
-    "title": "Study Policies",
-    "section": "",
-    "text": "We will advertise calls for studies on a yearly basis. The call for studies will be sent to the network for submissions, as coordinated by the study selection team. A form will be posted when the call for studies is open. Researchers first submit a two-page expression of interest, which the leadership team reviews. Selected researchers are then invited to submit a full proposal, structured as a small preregistration plan/manuscript. Full proposals have no word limit. Projects that are small in scope (i.e., only a small number of network members will be recruited or interested) may be reviewed on a quarterly basis."
-  },
-  {
-    "objectID": "studypolicy.html#call-for-studies",
-    "href": "studypolicy.html#call-for-studies",
-    "title": "Study Policies",
-    "section": "",
-    "text": "We will advertise calls for studies on a yearly basis. The call for studies will be sent to the network for submissions, as coordinated by the study selection team. A form will be posted when the call for studies is open. Researchers first submit a two-page expression of interest, which the leadership team reviews. Selected researchers are then invited to submit a full proposal, structured as a small preregistration plan/manuscript. Full proposals have no word limit. Projects that are small in scope (i.e., only a small number of network members will be recruited or interested) may be reviewed on a quarterly basis."
-  },
-  {
-    "objectID": "studypolicy.html#study-selection",
-    "href": "studypolicy.html#study-selection",
-    "title": "Study Policies",
-    "section": "Study Selection",
-    "text": "Study Selection\nStudy selection will be based on a few factors:\n\nScale of the project: We expect projects to vary in desired size and scale. We will do our best to examine the feasibility of having several large-scale and several smaller-scale studies.\nDiversity of topic: Projects will vary in topic to promote diversity in linguistics. Therefore, we may decline a study for being too close in topic to another recently started project. We will also investigate avenues to combine related projects (if feasible).\nFeasibility: Given our network capabilities, we will determine the feasibility of specific studies, and we may decline studies that are deemed unfeasible with discussion of the study selection team.\nProposal quality: Proposals will be assessed for quality, in the preparation of the proposal, and clarity of the methods. We will receive feedback about methodological and theoretical rigor (i.e., it appears the study is sound versus disagreements in literature/interpretation).\n\nStudies will be given an 1) acceptance, 2) accept with minor revisions, 3) revise and resubmit, 4) decline with encouragement to revise and resubmit in the next round. While we likely cannot run every project, we believe that all submitters should receive feedback and encouragement to complete their project. We reserve the right to reject studies that are inappropriate in content."
-  },
-  {
-    "objectID": "studypolicy.html#study-requirements",
-    "href": "studypolicy.html#study-requirements",
-    "title": "Study Policies",
-    "section": "Study Requirements",
-    "text": "Study Requirements\n\nStudy Leadership Team\nThe study leadership team will consist of proposing authors, a designated project monitor, and others who have the necessary skill sets for the project requirements. For example, a team may include a translation coordinator, ethics coordinator, or other specialized skill sets (see below).  Particular attention should be paid to how the scope of the project can be extended to typologically different languages and different cultures which might require involving typologists and experts on particular languages/language families. This team will be responsible for the project, communicating with the team members and leadership team, manuscript production and submission, and coordinating with relevant committees. The study leadership team should meet at least monthly (and likely more) to ensure adequate progress toward completion.\n\n\nGood Faith Effort\nThe study leadership team will ensure a good faith effort to complete the project as intended. Network members will likely donate their time and resources, and we want to provide them with the incentives promised (i.e., usually authorship). If the study leadership team no longer wishes to complete the project, they will appoint personnel to take over the project and update the collaboration agreement. If the team wishes to stop the project before network members have been recruited, the team may withdraw from the study selection process.\n\n\nCollaboration Agreements\nAll projects will have a collaboration agreement as outlined in our authorship policies.\n\n\nOpen Science Principles\n\nPreregistration: All studies will include a pre-registered plan of the general study to share with collaborators and register. Experimental studies will include methods, potential analyses, and other facets determined before the start of the study. Exploratory studies may define the scope and goals of the project as an open-ended registration. Language science is a broad field, and these plans will look different for each proposed project (these are just examples)\nPreprint: A preprint of the main manuscript with pre-registered plans will be posted before the study starts. We also suggest registered report formats and submissions.\nDeviation Guide: All studies will include a guide that indicates deviations from the pre-registered plan when appropriate (i.e., exploratory studies may not need this component). This information can be hard to track, and we suggest maintaining a time-log documenting any deviation or exploratory path as soon as it is decided alongside the reasoning for said deviation.\nCRediT: All studies will provide CRediT taxonomy related information with a map of how each contribution was assigned to CRediT labels.\nFAIR Outputs: All studies will provide all sharable outputs from the study. This information includes ethics review documents, materials, translations, data, code, analyses, manuscripts, and more. All outputs will include metadata and information on who created each output."
-  },
-  {
-    "objectID": "studypolicy.html#study-support",
-    "href": "studypolicy.html#study-support",
-    "title": "Study Policies",
-    "section": "Study Support",
-    "text": "Study Support\n\nWe recommend forming a study leadership team that is based on the skills required to adequately complete the project. The leadership team and study review committees will assist in filling those roles if no one from the study leadership team includes those skill sets. We recommend including members from the community (i.e., not all from one institution) to diversify idea viewpoints and networks.\nA pre- and post-study completion review team will engage with the leadership team of the study. The roles of this team are outlined on the people policies page. They will ensure adherence to ManyLanguages policies and assist in sharing of materials, coordination of outputs, etc.\nWe will provide templates and guidelines on how to engage and successfully complete a large-scale project.\n\nPlease use this form to give feedback to the community about our policies, website, or any other thoughts."
-  },
-  {
-    "objectID": "studypolicy.html#study-proposal-and-completion",
-    "href": "studypolicy.html#study-proposal-and-completion",
-    "title": "Study Policies",
-    "section": "Study Proposal and Completion",
-    "text": "Study Proposal and Completion\n\n\nSubmitting AuthorsMany Languages CommitteesLead Authors + ML Team\n\n\n\n\n\n\nExpressionof Interest\nLeadershipTeam Review\nFullProposal\nStudy SelectionTeam Review\n\n\n\nPre StudyCompletionReview\nPreRegistration\nRecruitmentCollaborators\nDataCollection\n\n\n\nManuscriptWrite Up\nPost StudyCompletionReview\nCollaboratorReview\nSubmission\nSelected\n\nRevisions\nReviseResubmitFuture Calls\n\nRevisions\nReviseResubmitFuture Calls\n\nSelected Proposals\n\n\n\n\nExpressionof Interest\n\nLeadershipTeam Review\n\nRevisions\nReviseResubmitFuture Calls\n\nSelected\nFullProposal\n\nStudy SelectionTeam Review\n\nRevisions\nReviseResubmitFuture Calls\n\nSelected Proposals\nPre StudyCompletionReview\n\nPreRegistration\n\nRecruitmentCollaborators\n\nDataCollection\n\nManuscriptWrite Up\n\nPost StudyCompletionReview\n\nCollaboratorReview\n\nSubmission"
-  },
-  {
-    "objectID": "peoplepolicy.html",
-    "href": "peoplepolicy.html",
-    "title": "People Policies",
-    "section": "",
-    "text": "All individuals are invited for membership in ManyLanguages. To be considered a member you must:\n\nFollow the Code of Conduct.\nActively engage in the membership portal. This process includes:\n\nLogging into the membership portal once the invitation has been received.\nMaintaining an active email as your login for the portal. Accounts with emails that bounce will be removed.\nFill out the membership survey to assist in the formation of ad hoc committees. This survey will be used to help diversify those who are solicited to help with tasks.\n\nYou are not required to participate in any specific projects or leadership roles to be considered a member. Membership can be as simple as the desire to keep up with the community - however, this requires you log into the portal to receive updates."
-  },
-  {
-    "objectID": "peoplepolicy.html#membership",
-    "href": "peoplepolicy.html#membership",
-    "title": "People Policies",
-    "section": "",
-    "text": "All individuals are invited for membership in ManyLanguages. To be considered a member you must:\n\nFollow the Code of Conduct.\nActively engage in the membership portal. This process includes:\n\nLogging into the membership portal once the invitation has been received.\nMaintaining an active email as your login for the portal. Accounts with emails that bounce will be removed.\nFill out the membership survey to assist in the formation of ad hoc committees. This survey will be used to help diversify those who are solicited to help with tasks.\n\nYou are not required to participate in any specific projects or leadership roles to be considered a member. Membership can be as simple as the desire to keep up with the community - however, this requires you log into the portal to receive updates."
-  },
-  {
-    "objectID": "peoplepolicy.html#leadership",
-    "href": "peoplepolicy.html#leadership",
-    "title": "People Policies",
-    "section": "Leadership",
-    "text": "Leadership\n\nNumber of members: The leadership team will consist of no less than five but no more than nine formal members.\nDirector: One person will be appointed the director of the leadership team. The director will organize meetings, keep meeting notes, and relay information to the necessary personnel on project teams or committees. The director position will be selected by the current leadership team every two years.\nPosition length: Leadership members’ terms are two years in length, with the possibility of renewal, given the current leadership and community approval. Leadership members may also resign their post at any time.\nSelection: These members will be selected by the current leadership team and input from the overall community. A call for new members will be broadcast to the network, and members can apply for open positions. These applications will be presented to the network for general ranking based on personal statements. Once network input has been received, each applicant will be reviewed by the current leadership committee (including the outgoing member), and individual(s) will be selected to fulfill the role with an eye toward research, geographic, and other forms of diversity.\nRole: The leadership team will meet at least monthly to discuss current goals, issues, projects, or other topics as needed as set by the current director. They are responsible for the day-to-day organization and maintenance of the network including updates to policies, convening ad hoc committees, troubleshooting issues brought by members, membership portal maintenance, and more.\nCheck out the current leadership on the about page."
-  },
-  {
-    "objectID": "peoplepolicy.html#committees",
-    "href": "peoplepolicy.html#committees",
-    "title": "People Policies",
-    "section": "Committees",
-    "text": "Committees\n\nProject Monitoring\nThe project monitoring (PM) committee will be composed of at least one person from each of the ManyLanguages projects. This person can be designated by the project lead team or appointed by the leadership team. The PM committee will meet monthly to discuss project status, timelines, goals, issues, and other discussions necessary to ensure timely and appropriately completed projects. The PM is generally responsible for relaying the project’s progress and for adhering to policies for ManyLanguages projects. Other PM tasks may include:\n\nAll lead team duties should be defined at the beginning of the project with coordination by the PM (i.e., who will answer emails? Who is in charge of data? etc.). These duties may change throughout the project but a clear definition will help PM and lead team members with role ambiguity.\nCoordinating and attending meetings for the project they are working with.\nTaking meeting notes, coordinating who will complete required tasks, and following up on those tasks.\nOrganizing and maintaining CRediT information.\n\n\n\nAd Hoc Committees\nAd hoc committees will be formed when a specific directive or need arises within the community. Ad hoc committees are filled by first polling the membership for interest in joining the committee. If this process does not fill the number of persons necessary for that committee, the leadership team will reach out to individuals based on the membership survey to help find members for the roles. Specific ad hoc committees we expect include:\n\nCode of conduct violation review: This committee will be tasked with reviewing code of conduct violations and following guidelines presented in that policy.\nStudy selection: This committee will organize the call for studies, coordinate the receipt of submissions for studies, solicit and coordinate the review of studies, send out the studies for network voting, and organize the information provided by the reviewers and network. The study selection committee will provide recommendations on the studies to the leadership team for selection.\nPre-study review: A study review team will be created before the study is launched to review all materials, policies, and other necessities that are in place before the network is notified of the study. They will ensure adherence to policies for studies (for example, posted preprint, preregistered plans, collaboration agreement, etc.). The pre-study review team will provide feedback and assistance in the potential ethics process.\nPost-study review: When a study is completed (i.e., a manuscript will be sent for publication), a post-study review team will be created. This team will coordinate the posting of FAIR materials, data, and other outputs into the ManyLanguages format on our GitHub page. A team member will provide code/analysis-check to ensure reproducibility when appropriate. Given that individual studies may result in multiple manuscripts, this process will be repeated for each manuscript.\n\nPlease use this form to give feedback to the community about our policies, website, or any other thoughts."
-  },
-  {
-    "objectID": "peoplepolicy.html#study-proposal-and-completion",
-    "href": "peoplepolicy.html#study-proposal-and-completion",
-    "title": "People Policies",
-    "section": "Study Proposal and Completion",
-    "text": "Study Proposal and Completion\n\n\nSubmitting AuthorsMany Languages CommitteesLead Authors + ML Team\n\n\n\n\n\n\nExpressionof Interest\nLeadershipTeam Review\nFullProposal\nStudy SelectionTeam Review\n\n\n\nPre StudyCompletionReview\nPreRegistration\nRecruitmentCollaborators\nDataCollection\n\n\n\nManuscriptWrite Up\nPost StudyCompletionReview\nCollaboratorReview\nSubmission\nSelected\n\nRevisions\nReviseResubmitFuture Calls\n\nRevisions\nReviseResubmitFuture Calls\n\nSelected Proposals\n\n\n\n\nExpressionof Interest\n\nLeadershipTeam Review\n\nRevisions\nReviseResubmitFuture Calls\n\nSelected\nFullProposal\n\nStudy SelectionTeam Review\n\nRevisions\nReviseResubmitFuture Calls\n\nSelected Proposals\nPre StudyCompletionReview\n\nPreRegistration\n\nRecruitmentCollaborators\n\nDataCollection\n\nManuscriptWrite Up\n\nPost StudyCompletionReview\n\nCollaboratorReview\n\nSubmission"
-  },
-  {
     "objectID": "cocpolicy.html",
     "href": "cocpolicy.html",
     "title": "Code of Conduct",
     "section": "",
-    "text": "Version 1.1\nThis is the current state of the code of conduct. We consider this document a living document. Please be aware that it is subject to changes as our governance structure, our tools as well as our channels of communication evolve.\nManyLanguages is dedicated to providing a welcoming and supportive environment for all people, regardless of background or identity. As such, we do not tolerate behavior that is disrespectful or that excludes or intimidates others. We do not tolerate discrimination or harassment based on characteristics that include, but are not limited to, sex, gender identity and expression, sexual orientation, disability, physical appearance, body size, citizenship, nationality, ethnic or social origin, pregnancy, familial status, veteran status, genetic information, religion or belief (or lack thereof), membership of a national minority, property, age, education, socio-economic status, technical choices, and experience level. \n\n\nPlease use the following form to report an incident of a code of conduct violation. You may choose to remain anonymous or give your information.\nPlease use this form to report an incident.\n\n\n\nAll individuals involved in our membership, projects, and communications are expected to show respect and courtesy to others. All interactions should be professional regardless of platform (i.e., either online or in-person). \nTo foster a positive and professional environment we encourage the following kinds of behaviors in all ManyLanguages events and communications:\n\nUse welcoming and inclusive language \nBe respectful of different viewpoints and experiences \nGracefully accept constructive criticism \nFocus on what is best for the community \nShow courtesy and respect toward other community members \n\n\n\n\nExamples of unacceptable behavior by participants at any ManyLanguages event/platform include (a non-exhaustive list): \n\nWritten or verbal comments which have the effect of excluding people on the basis of membership of any specific group \nCausing someone to fear for their safety, such as through stalking, following, or intimidation \nViolent threats or language directed against another person \nThe display of sexual or violent images \nUnwelcome sexual attention \nNon-consensual or unwelcome physical contact \nSustained disruption of talks, events or communications \nInsults or put downs \nSexist, racist, homophobic, transphobic, ableist, or exclusionary jokes \nExcessive swearing \nIncitement to violence, suicide, or self-harm \nContinuing to initiate interaction (including photography or recording) with someone after being asked to stop \nPublication of private communication without consent \n\n\n\n\nParticipants who are asked to stop any inappropriate behavior are expected to comply immediately. This applies to all ManyLanguages events and platforms, either online or in-person. If a participant engages in behavior that violates this Code of Conduct, the Leadership Team may warn the offender, ask them to leave the event or platform (without refund, if applicable), or engage the Leadership Team to investigate the Code of Conduct violation and impose appropriate sanctions if necessary."
+    "text": "Version 1.2\nThis is the current state of the code of conduct. We consider this document a living document. Please be aware that it is subject to changes as our governance structure, our tools as well as our channels of communication evolve.\nManyLanguages is dedicated to providing a welcoming and supportive environment for all people, regardless of background or identity. As such, we do not tolerate behavior that is disrespectful or that excludes or intimidates others. We do not tolerate discrimination or harassment based on characteristics that include, but are not limited to, sex, gender identity and expression, sexual orientation, disability, physical appearance, body size, citizenship, nationality, ethnic or social origin, pregnancy, familial status, veteran status, genetic information, religion or belief (or lack thereof), membership of a national minority, property, age, education, socio-economic status, technical choices, and experience level. \n\n\nPlease use the following form to report an incident of a code of conduct violation. You may choose to remain anonymous or give your information.\nPlease use this form to report an incident.\n\n\n\nAll individuals involved in our membership, projects, and communications are expected to show respect and courtesy to others. All interactions should be professional regardless of platform (i.e., either online or in-person). \nTo foster a positive and professional environment we encourage the following kinds of behaviors in all ManyLanguages events and communications:\n\nUse welcoming and inclusive language \nBe respectful of different viewpoints and experiences \nGracefully accept constructive criticism \nFocus on what is best for the community \nShow courtesy and respect toward other community members \n\n\n\n\nExamples of unacceptable behavior by participants at any ManyLanguages event/platform include (a non-exhaustive list): \n\nWritten or verbal comments which have the effect of excluding people on the basis of membership of any specific group \nCausing someone to fear for their safety, such as through stalking, following, or intimidation \nViolent threats or language directed against another person \nThe display of sexual or violent images \nUnwelcome sexual attention \nNon-consensual or unwelcome physical contact \nSustained disruption of talks, events or communications \nInsults or put downs \nSexist, racist, homophobic, transphobic, ableist, or exclusionary jokes \nExcessive swearing \nIncitement to violence, suicide, or self-harm \nContinuing to initiate interaction (including photography or recording) with someone after being asked to stop \nPublication of private communication without consent \n\n\n\n\nParticipants who are asked to stop any inappropriate behavior are expected to comply immediately. This applies to all ManyLanguages events and platforms, either online or in-person. If a participant engages in behavior that violates this Code of Conduct, the Leadership Team may warn the offender, ask them to leave the event or platform (without refund, if applicable), or engage the Leadership Team to investigate the Code of Conduct violation and impose appropriate sanctions if necessary."
   },
   {
     "objectID": "cocpolicy.html#code-of-conduct-for-manylanguages",
     "href": "cocpolicy.html#code-of-conduct-for-manylanguages",
     "title": "Code of Conduct",
     "section": "",
-    "text": "Version 1.1\nThis is the current state of the code of conduct. We consider this document a living document. Please be aware that it is subject to changes as our governance structure, our tools as well as our channels of communication evolve.\nManyLanguages is dedicated to providing a welcoming and supportive environment for all people, regardless of background or identity. As such, we do not tolerate behavior that is disrespectful or that excludes or intimidates others. We do not tolerate discrimination or harassment based on characteristics that include, but are not limited to, sex, gender identity and expression, sexual orientation, disability, physical appearance, body size, citizenship, nationality, ethnic or social origin, pregnancy, familial status, veteran status, genetic information, religion or belief (or lack thereof), membership of a national minority, property, age, education, socio-economic status, technical choices, and experience level. \n\n\nPlease use the following form to report an incident of a code of conduct violation. You may choose to remain anonymous or give your information.\nPlease use this form to report an incident.\n\n\n\nAll individuals involved in our membership, projects, and communications are expected to show respect and courtesy to others. All interactions should be professional regardless of platform (i.e., either online or in-person). \nTo foster a positive and professional environment we encourage the following kinds of behaviors in all ManyLanguages events and communications:\n\nUse welcoming and inclusive language \nBe respectful of different viewpoints and experiences \nGracefully accept constructive criticism \nFocus on what is best for the community \nShow courtesy and respect toward other community members \n\n\n\n\nExamples of unacceptable behavior by participants at any ManyLanguages event/platform include (a non-exhaustive list): \n\nWritten or verbal comments which have the effect of excluding people on the basis of membership of any specific group \nCausing someone to fear for their safety, such as through stalking, following, or intimidation \nViolent threats or language directed against another person \nThe display of sexual or violent images \nUnwelcome sexual attention \nNon-consensual or unwelcome physical contact \nSustained disruption of talks, events or communications \nInsults or put downs \nSexist, racist, homophobic, transphobic, ableist, or exclusionary jokes \nExcessive swearing \nIncitement to violence, suicide, or self-harm \nContinuing to initiate interaction (including photography or recording) with someone after being asked to stop \nPublication of private communication without consent \n\n\n\n\nParticipants who are asked to stop any inappropriate behavior are expected to comply immediately. This applies to all ManyLanguages events and platforms, either online or in-person. If a participant engages in behavior that violates this Code of Conduct, the Leadership Team may warn the offender, ask them to leave the event or platform (without refund, if applicable), or engage the Leadership Team to investigate the Code of Conduct violation and impose appropriate sanctions if necessary."
+    "text": "Version 1.2\nThis is the current state of the code of conduct. We consider this document a living document. Please be aware that it is subject to changes as our governance structure, our tools as well as our channels of communication evolve.\nManyLanguages is dedicated to providing a welcoming and supportive environment for all people, regardless of background or identity. As such, we do not tolerate behavior that is disrespectful or that excludes or intimidates others. We do not tolerate discrimination or harassment based on characteristics that include, but are not limited to, sex, gender identity and expression, sexual orientation, disability, physical appearance, body size, citizenship, nationality, ethnic or social origin, pregnancy, familial status, veteran status, genetic information, religion or belief (or lack thereof), membership of a national minority, property, age, education, socio-economic status, technical choices, and experience level. \n\n\nPlease use the following form to report an incident of a code of conduct violation. You may choose to remain anonymous or give your information.\nPlease use this form to report an incident.\n\n\n\nAll individuals involved in our membership, projects, and communications are expected to show respect and courtesy to others. All interactions should be professional regardless of platform (i.e., either online or in-person). \nTo foster a positive and professional environment we encourage the following kinds of behaviors in all ManyLanguages events and communications:\n\nUse welcoming and inclusive language \nBe respectful of different viewpoints and experiences \nGracefully accept constructive criticism \nFocus on what is best for the community \nShow courtesy and respect toward other community members \n\n\n\n\nExamples of unacceptable behavior by participants at any ManyLanguages event/platform include (a non-exhaustive list): \n\nWritten or verbal comments which have the effect of excluding people on the basis of membership of any specific group \nCausing someone to fear for their safety, such as through stalking, following, or intimidation \nViolent threats or language directed against another person \nThe display of sexual or violent images \nUnwelcome sexual attention \nNon-consensual or unwelcome physical contact \nSustained disruption of talks, events or communications \nInsults or put downs \nSexist, racist, homophobic, transphobic, ableist, or exclusionary jokes \nExcessive swearing \nIncitement to violence, suicide, or self-harm \nContinuing to initiate interaction (including photography or recording) with someone after being asked to stop \nPublication of private communication without consent \n\n\n\n\nParticipants who are asked to stop any inappropriate behavior are expected to comply immediately. This applies to all ManyLanguages events and platforms, either online or in-person. If a participant engages in behavior that violates this Code of Conduct, the Leadership Team may warn the offender, ask them to leave the event or platform (without refund, if applicable), or engage the Leadership Team to investigate the Code of Conduct violation and impose appropriate sanctions if necessary."
   },
   {
     "objectID": "cocpolicy.html#incident-reporting-guidelines",
@@ -278,5 +264,124 @@
     "title": "Educational Initiatives",
     "section": "Resources",
     "text": "Resources\n\n\n\nPlaceholder for a resource title\nPlaceholder for a short description of this resource.\nPlaceholder for a resource title\nPlaceholder for a short description of this resource.\nPlaceholder for a resource title\nPlaceholder for a short description of this resource."
+  },
+  {
+    "objectID": "fr/index.html#vision-statement",
+    "href": "fr/index.html#vision-statement",
+    "title": "ManyLanguages",
+    "section": "Notre vision",
+    "text": "Notre vision\n\nNotre mission est de faciliter les liens entre les chercheuses et chercheurs en sciences du langage afin de diversifier les langues, les participants, les équipes de recherche et les projets représentés dans ce domaine. Nous faciliterons la collecte de données probantes dans l’ensemble des sciences du langage en soutenant un réseau distribué de laboratoires, pérenne, diversifié et inclusif. Nous adhérons aux principes de la science ouverte en partageant les données recueillies, le matériel, les traductions et les autres productions de recherche du réseau. Nous nous efforçons de mobiliser la recherche dans tout l’éventail des sciences du langage et de créer un environnement inclusif et diversifié, propice aux idées, à la recherche et à la participation.\nÉcrivez-nous à many-languages at googlegroups dot com."
+  },
+  {
+    "objectID": "fr/index.html#projects",
+    "href": "fr/index.html#projects",
+    "title": "ManyLanguages",
+    "section": "Projets",
+    "text": "Projets\n\nML1: ManyTones\nML2: CLAPS - A Crosslinguistic Approach to Passive Semantics\nML3: Many Uses"
+  },
+  {
+    "objectID": "fr/index.html#where-our-members-are",
+    "href": "fr/index.html#where-our-members-are",
+    "title": "ManyLanguages",
+    "section": "Où se trouvent nos membres",
+    "text": "Où se trouvent nos membres\n\n\n\n\n\n\n60United States\nCanada\nIndia\nJapan\nChile\nIndonesia\nAustralia\nNew Zealand\nRussia\nSaudi Arabia\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n34\n22\n20\n17\n11\n11\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nEurope et pays voisins : 197 membres\n\n\n\nPlus le pétale est grand, plus les membres sont nombreux. La carte montre 332 de nos 684 membres : 48 nous ont indiqué leur pays et 284 sont placés selon le pays de leur adresse électronique. Dernière mise à jour : 2026-12-28.\n\nMembres par pays\n\nAlbania 1\nArmenia 1\nAustralia 4\nAustria 5\nBelgium 5\nBotswana 1\nBrazil 2\nBulgaria 1\nCanada 10\nChile 5\nColombia 1\nCroatia 2\nCyprus 2\nCzechia 8\nDenmark 2\nEstonia 1\nFinland 4\nFrance 11\nGeorgia 3\nGermany 22\nGreece 5\nHong Kong 3\nIndia 9\nIndonesia 5\nIran 2\nIraq 1\nIreland 1\nItaly 11\nJapan 6\nKazakhstan 1\nKuwait 1\nLithuania 1\nMalaysia 3\nNetherlands 17\nNew Zealand 4\nNigeria 1\nNorth Macedonia 1\nNorway 2\nOman 1\nPeru 2\nPoland 10\nPortugal 6\nRomania 3\nRussia 4\nSaudi Arabia 4\nSerbia 5\nSingapore 1\nSlovakia 1\nSlovenia 2\nSouth Korea 1\nSpain 6\nSwitzerland 4\nThailand 3\nTurkey 20\nUnited Kingdom 34\nUnited States 60\n\n\n\n\nVous n’êtes pas encore sur la carte ? Remplissez le questionnaire « Member information » du cours ManyLanguages sur Canvas. Vous pouvez aussi consulter les chiffres actuels."
+  },
+  {
+    "objectID": "join.html",
+    "href": "join.html",
+    "title": "Join Many Languages",
+    "section": "",
+    "text": "To register for our membership website, please visit https://member.psysciacc.org/. You can register for the Psychological Science Accelerator and/or ManyLanguages, as we use the same Canvas system to communicate with members and track studies."
+  },
+  {
+    "objectID": "join.html#registration-steps",
+    "href": "join.html#registration-steps",
+    "title": "Join Many Languages",
+    "section": "Registration Steps",
+    "text": "Registration Steps\nWhen you register, the following will happen:\n\nYou will get an email from the PSA webmaster thanking you for registering.\nYou will get an email from psa.canvas to register for Canvas.\nYou will get an email from psa.canvas to accept your invitation to the “course”.\nIf you miss one of these emails or it goes to spam, you can go directly to https://canvas.psysciacc.org/, click forgot password, and use that system to set up the password for your first time logging in. Please note: it takes a few days to put you into the canvas system. An actual person has to enter this data, it’s not automatic.\nEmail many-languages at googlegroups dot com if you have questions."
+  },
+  {
+    "objectID": "join.html#canvas-information",
+    "href": "join.html#canvas-information",
+    "title": "Join Many Languages",
+    "section": "Canvas Information",
+    "text": "Canvas Information\n\nCanvas is a learning management system. If you think about research projects, they often have tasks much like a class. So, we use this system to assign you tasks (quizzes/assignments), keep track of your progress (gradebook), and send you updates/information about the study (announcements). We also use this system to submit studies and vote on policies.\nYou can learn more from the Canvas Student Guide.\n\n\n\nTutorial Videos for Canvas:\n\nHow to Register\n\n\n\nChange Password\n\n\n\nNotifications and Settings\n\n\n\nProject Overview and Submitting “Assignments”\n\n\n\nCanvas Groups"
+  },
+  {
+    "objectID": "peoplepolicy.html",
+    "href": "peoplepolicy.html",
+    "title": "People Policies",
+    "section": "",
+    "text": "All individuals are invited for membership in ManyLanguages. To be considered a member you must:\n\nFollow the Code of Conduct.\nActively engage in the membership portal. This process includes:\n\nLogging into the membership portal once the invitation has been received.\nMaintaining an active email as your login for the portal. Accounts with emails that bounce will be removed.\nFill out the membership survey to assist in the formation of ad hoc committees. This survey will be used to help diversify those who are solicited to help with tasks.\n\nYou are not required to participate in any specific projects or leadership roles to be considered a member. Membership can be as simple as the desire to keep up with the community - however, this requires you log into the portal to receive updates."
+  },
+  {
+    "objectID": "peoplepolicy.html#membership",
+    "href": "peoplepolicy.html#membership",
+    "title": "People Policies",
+    "section": "",
+    "text": "All individuals are invited for membership in ManyLanguages. To be considered a member you must:\n\nFollow the Code of Conduct.\nActively engage in the membership portal. This process includes:\n\nLogging into the membership portal once the invitation has been received.\nMaintaining an active email as your login for the portal. Accounts with emails that bounce will be removed.\nFill out the membership survey to assist in the formation of ad hoc committees. This survey will be used to help diversify those who are solicited to help with tasks.\n\nYou are not required to participate in any specific projects or leadership roles to be considered a member. Membership can be as simple as the desire to keep up with the community - however, this requires you log into the portal to receive updates."
+  },
+  {
+    "objectID": "peoplepolicy.html#leadership",
+    "href": "peoplepolicy.html#leadership",
+    "title": "People Policies",
+    "section": "Leadership",
+    "text": "Leadership\n\nNumber of members: The leadership team will consist of no less than five but no more than nine formal members.\nDirector: One person will be appointed the director of the leadership team. The director will organize meetings, keep meeting notes, and relay information to the necessary personnel on project teams or committees. The director position will be selected by the current leadership team every two years.\nPosition length: Leadership members’ terms are two years in length, with the possibility of renewal, given the current leadership and community approval. Leadership members may also resign their post at any time.\nSelection: These members will be selected by the current leadership team and input from the overall community. A call for new members will be broadcast to the network, and members can apply for open positions. These applications will be presented to the network for general ranking based on personal statements. Once network input has been received, each applicant will be reviewed by the current leadership committee (including the outgoing member), and individual(s) will be selected to fulfill the role with an eye toward research, geographic, and other forms of diversity.\nRole: The leadership team will meet at least monthly to discuss current goals, issues, projects, or other topics as needed as set by the current director. They are responsible for the day-to-day organization and maintenance of the network including updates to policies, convening ad hoc committees, troubleshooting issues brought by members, membership portal maintenance, and more.\nCheck out the current leadership on the about page."
+  },
+  {
+    "objectID": "peoplepolicy.html#committees",
+    "href": "peoplepolicy.html#committees",
+    "title": "People Policies",
+    "section": "Committees",
+    "text": "Committees\n\nProject Monitoring\nThe project monitoring (PM) committee will be composed of at least one person from each of the ManyLanguages projects. This person can be designated by the project lead team or appointed by the leadership team. The PM committee will meet monthly to discuss project status, timelines, goals, issues, and other discussions necessary to ensure timely and appropriately completed projects. The PM is generally responsible for relaying the project’s progress and for adhering to policies for ManyLanguages projects. Other PM tasks may include:\n\nAll lead team duties should be defined at the beginning of the project with coordination by the PM (i.e., who will answer emails? Who is in charge of data? etc.). These duties may change throughout the project but a clear definition will help PM and lead team members with role ambiguity.\nCoordinating and attending meetings for the project they are working with.\nTaking meeting notes, coordinating who will complete required tasks, and following up on those tasks.\nOrganizing and maintaining CRediT information.\n\n\n\nAd Hoc Committees\nAd hoc committees will be formed when a specific directive or need arises within the community. Ad hoc committees are filled by first polling the membership for interest in joining the committee. If this process does not fill the number of persons necessary for that committee, the leadership team will reach out to individuals based on the membership survey to help find members for the roles. Specific ad hoc committees we expect include:\n\nCode of conduct violation review: This committee will be tasked with reviewing code of conduct violations and following guidelines presented in that policy.\nStudy selection: This committee will organize the call for studies, coordinate the receipt of submissions for studies, solicit and coordinate the review of studies, send out the studies for network voting, and organize the information provided by the reviewers and network. The study selection committee will provide recommendations on the studies to the leadership team for selection.\nPre-study review: A study review team will be created before the study is launched to review all materials, policies, and other necessities that are in place before the network is notified of the study. They will ensure adherence to policies for studies (for example, posted preprint, preregistered plans, collaboration agreement, etc.). The pre-study review team will provide feedback and assistance in the potential ethics process.\nPost-study review: When a study is completed (i.e., a manuscript will be sent for publication), a post-study review team will be created. This team will coordinate the posting of FAIR materials, data, and other outputs into the ManyLanguages format on our GitHub page. A team member will provide code/analysis-check to ensure reproducibility when appropriate. Given that individual studies may result in multiple manuscripts, this process will be repeated for each manuscript.\n\nPlease use this form to give feedback to the community about our policies, website, or any other thoughts."
+  },
+  {
+    "objectID": "peoplepolicy.html#study-proposal-and-completion",
+    "href": "peoplepolicy.html#study-proposal-and-completion",
+    "title": "People Policies",
+    "section": "Study Proposal and Completion",
+    "text": "Study Proposal and Completion\n\n\nSubmitting AuthorsMany Languages CommitteesLead Authors + ML Team\n\n\n\n\n\n\nExpressionof Interest\nLeadershipTeam Review\nFullProposal\nStudy SelectionTeam Review\n\n\n\nPre StudyCompletionReview\nPreRegistration\nRecruitmentCollaborators\nDataCollection\n\n\n\nManuscriptWrite Up\nPost StudyCompletionReview\nCollaboratorReview\nSubmission\nSelected\n\nRevisions\nReviseResubmitFuture Calls\n\nRevisions\nReviseResubmitFuture Calls\n\nSelected Proposals\n\n\n\n\nExpressionof Interest\n\nLeadershipTeam Review\n\nRevisions\nReviseResubmitFuture Calls\n\nSelected\nFullProposal\n\nStudy SelectionTeam Review\n\nRevisions\nReviseResubmitFuture Calls\n\nSelected Proposals\nPre StudyCompletionReview\n\nPreRegistration\n\nRecruitmentCollaborators\n\nDataCollection\n\nManuscriptWrite Up\n\nPost StudyCompletionReview\n\nCollaboratorReview\n\nSubmission"
+  },
+  {
+    "objectID": "studypolicy.html",
+    "href": "studypolicy.html",
+    "title": "Study Policies",
+    "section": "",
+    "text": "We will advertise calls for studies on a yearly basis. The call for studies will be sent to the network for submissions, as coordinated by the study selection team. A form will be posted when the call for studies is open. Researchers first submit a two-page expression of interest, which the leadership team reviews. Selected researchers are then invited to submit a full proposal, structured as a small preregistration plan/manuscript. Full proposals have no word limit. Projects that are small in scope (i.e., only a small number of network members will be recruited or interested) may be reviewed on a quarterly basis."
+  },
+  {
+    "objectID": "studypolicy.html#call-for-studies",
+    "href": "studypolicy.html#call-for-studies",
+    "title": "Study Policies",
+    "section": "",
+    "text": "We will advertise calls for studies on a yearly basis. The call for studies will be sent to the network for submissions, as coordinated by the study selection team. A form will be posted when the call for studies is open. Researchers first submit a two-page expression of interest, which the leadership team reviews. Selected researchers are then invited to submit a full proposal, structured as a small preregistration plan/manuscript. Full proposals have no word limit. Projects that are small in scope (i.e., only a small number of network members will be recruited or interested) may be reviewed on a quarterly basis."
+  },
+  {
+    "objectID": "studypolicy.html#study-selection",
+    "href": "studypolicy.html#study-selection",
+    "title": "Study Policies",
+    "section": "Study Selection",
+    "text": "Study Selection\nStudy selection will be based on a few factors:\n\nScale of the project: We expect projects to vary in desired size and scale. We will do our best to examine the feasibility of having several large-scale and several smaller-scale studies.\nDiversity of topic: Projects will vary in topic to promote diversity in linguistics. Therefore, we may decline a study for being too close in topic to another recently started project. We will also investigate avenues to combine related projects (if feasible).\nFeasibility: Given our network capabilities, we will determine the feasibility of specific studies, and we may decline studies that are deemed unfeasible with discussion of the study selection team.\nProposal quality: Proposals will be assessed for quality, in the preparation of the proposal, and clarity of the methods. We will receive feedback about methodological and theoretical rigor (i.e., it appears the study is sound versus disagreements in literature/interpretation).\n\nStudies will be given an 1) acceptance, 2) accept with minor revisions, 3) revise and resubmit, 4) decline with encouragement to revise and resubmit in the next round. While we likely cannot run every project, we believe that all submitters should receive feedback and encouragement to complete their project. We reserve the right to reject studies that are inappropriate in content."
+  },
+  {
+    "objectID": "studypolicy.html#study-requirements",
+    "href": "studypolicy.html#study-requirements",
+    "title": "Study Policies",
+    "section": "Study Requirements",
+    "text": "Study Requirements\n\nStudy Leadership Team\nThe study leadership team will consist of proposing authors, a designated project monitor, and others who have the necessary skill sets for the project requirements. For example, a team may include a translation coordinator, ethics coordinator, or other specialized skill sets (see below).  Particular attention should be paid to how the scope of the project can be extended to typologically different languages and different cultures which might require involving typologists and experts on particular languages/language families. This team will be responsible for the project, communicating with the team members and leadership team, manuscript production and submission, and coordinating with relevant committees. The study leadership team should meet at least monthly (and likely more) to ensure adequate progress toward completion.\n\n\nGood Faith Effort\nThe study leadership team will ensure a good faith effort to complete the project as intended. Network members will likely donate their time and resources, and we want to provide them with the incentives promised (i.e., usually authorship). If the study leadership team no longer wishes to complete the project, they will appoint personnel to take over the project and update the collaboration agreement. If the team wishes to stop the project before network members have been recruited, the team may withdraw from the study selection process.\n\n\nCollaboration Agreements\nAll projects will have a collaboration agreement as outlined in our authorship policies.\n\n\nOpen Science Principles\n\nPreregistration: All studies will include a pre-registered plan of the general study to share with collaborators and register. Experimental studies will include methods, potential analyses, and other facets determined before the start of the study. Exploratory studies may define the scope and goals of the project as an open-ended registration. Language science is a broad field, and these plans will look different for each proposed project (these are just examples)\nPreprint: A preprint of the main manuscript with pre-registered plans will be posted before the study starts. We also suggest registered report formats and submissions.\nDeviation Guide: All studies will include a guide that indicates deviations from the pre-registered plan when appropriate (i.e., exploratory studies may not need this component). This information can be hard to track, and we suggest maintaining a time-log documenting any deviation or exploratory path as soon as it is decided alongside the reasoning for said deviation.\nCRediT: All studies will provide CRediT taxonomy related information with a map of how each contribution was assigned to CRediT labels.\nFAIR Outputs: All studies will provide all sharable outputs from the study. This information includes ethics review documents, materials, translations, data, code, analyses, manuscripts, and more. All outputs will include metadata and information on who created each output."
+  },
+  {
+    "objectID": "studypolicy.html#study-support",
+    "href": "studypolicy.html#study-support",
+    "title": "Study Policies",
+    "section": "Study Support",
+    "text": "Study Support\n\nWe recommend forming a study leadership team that is based on the skills required to adequately complete the project. The leadership team and study review committees will assist in filling those roles if no one from the study leadership team includes those skill sets. We recommend including members from the community (i.e., not all from one institution) to diversify idea viewpoints and networks.\nA pre- and post-study completion review team will engage with the leadership team of the study. The roles of this team are outlined on the people policies page. They will ensure adherence to ManyLanguages policies and assist in sharing of materials, coordination of outputs, etc.\nWe will provide templates and guidelines on how to engage and successfully complete a large-scale project.\n\nPlease use this form to give feedback to the community about our policies, website, or any other thoughts."
+  },
+  {
+    "objectID": "studypolicy.html#study-proposal-and-completion",
+    "href": "studypolicy.html#study-proposal-and-completion",
+    "title": "Study Policies",
+    "section": "Study Proposal and Completion",
+    "text": "Study Proposal and Completion\n\n\nSubmitting AuthorsMany Languages CommitteesLead Authors + ML Team\n\n\n\n\n\n\nExpressionof Interest\nLeadershipTeam Review\nFullProposal\nStudy SelectionTeam Review\n\n\n\nPre StudyCompletionReview\nPreRegistration\nRecruitmentCollaborators\nDataCollection\n\n\n\nManuscriptWrite Up\nPost StudyCompletionReview\nCollaboratorReview\nSubmission\nSelected\n\nRevisions\nReviseResubmitFuture Calls\n\nRevisions\nReviseResubmitFuture Calls\n\nSelected Proposals\n\n\n\n\nExpressionof Interest\n\nLeadershipTeam Review\n\nRevisions\nReviseResubmitFuture Calls\n\nSelected\nFullProposal\n\nStudy SelectionTeam Review\n\nRevisions\nReviseResubmitFuture Calls\n\nSelected Proposals\nPre StudyCompletionReview\n\nPreRegistration\n\nRecruitmentCollaborators\n\nDataCollection\n\nManuscriptWrite Up\n\nPost StudyCompletionReview\n\nCollaboratorReview\n\nSubmission"
   }
 ]

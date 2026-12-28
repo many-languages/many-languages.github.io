@@ -223,7 +223,7 @@ body.home #title-block-header { display: none; }
   overflow: hidden;
   @include gutter;
   > p { display: contents; }
-  .world { position: absolute; width: 64vw; max-width: none; right: -2vw; top: 50%; transform: translateY(-50%); }
+  .world { position: absolute; width: 64vw; max-width: none; inset-inline-end: -2vw; top: 50%; transform: translateY(-50%); }
 }
 .hero-text {
   position: relative; max-width: 31rem;
@@ -256,6 +256,20 @@ body.home #title-block-header { display: none; }
   p:nth-child(3) a { color: #17220a; background: $green-petal; }
   a:hover { transform: translateY(-6px); }
 }
+
+/* Languages of the landing page */
+.languages {
+  display: flex; align-items: baseline; gap: .8rem; margin-bottom: 1.6rem;
+  .bi { color: $teal-petal; font-size: 1.15rem; }
+  ul { display: flex; flex-wrap: wrap; gap: .1rem 1.1rem; list-style: none; margin: 0; padding: 0; }
+  li { margin: 0 !important; }
+  a { display: block; padding-block: .3rem; color: $soft; font-size: 1rem; text-decoration: none; }
+  a:hover { color: $green-petal; text-decoration: underline; }
+  a[aria-current] { color: $ink; font-weight: 600; box-shadow: inset 0 -2px $teal-petal; }
+}
+.hero-text .language-note p { margin: -.6rem 0 1.6rem; color: $soft; font-size: .95rem; }
+[dir="rtl"] :is(h1, h2, h3, p, a) { letter-spacing: 0; } // spacing would pull joined letters apart
+[dir="rtl"] :is(#quarto-header, .nav-footer) { direction: ltr; } // the menu and footer are in English
 
 /* Member map, drawn by tools/member-map.ts. Both maps have the same scale of petals. */
 .map { padding-top: 0; }

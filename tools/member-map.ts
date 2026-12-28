@@ -4,13 +4,14 @@
 //   quarto run tools/member-map.ts
 //
 // It reads the public totals per country from the ManyLanguages dashboard,
-// saves them in tools/members.json and redraws _member-map.qmd.
+// saves them in tools/members.json and redraws _member-map.html.
+// The text around the map is translated: see TRANSLATING.md and tools/translate.lua.
 // Add --offline to redraw from tools/members.json without contacting the dashboard.
 
 const DASHBOARD = "https://shiny.thedoomlab.com/psadata/ManyLanguagesMap/";
 const DATA = "tools/members.json";
 const LAND = "tools/member-map-land.json";
-const OUTPUT = "_member-map.qmd";
+const OUTPUT = "_member-map.html";
 
 // The dashboard lists some places under two names. They are added together.
 const SAME_PLACE: Record<string, string> = {
@@ -24,10 +25,23 @@ const EUROPE = { south: 34, north: 71, west: -12, east: 46 };
 // Named on the world map, if they have members. Everything else has a pop-up label.
 const LABEL_FROM = 4;
 
-interface Place { name: string; lat: number; lon: number; members: number }
-interface Data { date: string; members: number; shown: number; stated: number; byEmail: number; places: Place[] }
+interface Place { name: string; code?: string; lat: number; lon: number; members: number }
+interface Data { date: string; members: number; shown: number; stated: number; byEmail: number; europe: number; places: Place[] }
 interface Land { center: [number, number]; scale: number; x: number; y: number; width: number; land: string }
 interface Petal extends Place { x: number; y: number; r: number }
+
+const inEurope = (p: Place) => p.lat > EUROPE.south && p.lat < EUROPE.north && p.lon > EUROPE.west && p.lon < EUROPE.east;
+
+// Country codes let the browser show the names in the language of the page.
+const CODES: Record<string, string> = { Turkey: "TR" };
+for (const style of ["long", "short"] as const) {
+  const names = new Intl.DisplayNames(["en"], { type: "region", style, fallback: "none" });
+  const letters = [..."ABCDEFGHIJKLMNOPQRSTUVWXYZ"];
+  for (const a of letters) for (const b of letters) {
+    const name = names.of(a + b);
+    if (name && new Intl.Locale("und", { region: a + b }).region === a + b) CODES[name] ??= a + b;
+  }
+}
 
 // The dashboard is an R Shiny app. It sends its data over a WebSocket once
 // the browser has said which outputs are visible.
@@ -81,7 +95,7 @@ function parse(values: Record<string, any>): Data {
   labels.forEach((label, i) => {
     const [, country, members] = label.replace(/<[^>]*>/g, "").match(/Country:\s*(.+?)\s*Members:\s*(\d+)/)!;
     const name = SAME_PLACE[country] ?? country;
-    const place = places.get(name) ?? { name, lat: markers.args[0][i], lon: markers.args[1][i], members: 0 };
+    const place = places.get(name) ?? { name, code: CODES[name], lat: markers.args[0][i], lon: markers.args[1][i], members: 0 };
     place.members += Number(members);
     places.set(name, place);
   });
@@ -92,7 +106,8 @@ function parse(values: Record<string, any>): Data {
   const sum = list.reduce((n, p) => n + p.members, 0);
   if (!sum) throw new Error("The dashboard shows no members.");
   if (sum !== shown) throw new Error(`The countries add up to ${sum} members, but the dashboard says ${shown}.`);
-  return { date: new Date().toISOString().slice(0, 10), members, shown, stated, byEmail, places: list };
+  return { date: new Date().toISOString().slice(0, 10), members, shown, stated, byEmail,
+    europe: list.filter(inEurope).reduce((n, p) => n + p.members, 0), places: list };
 }
 
 const rad = Math.PI / 180;
@@ -137,25 +152,24 @@ function spread(petals: Petal[], width: number, height: number): Petal[] {
 
 const escape = (s: string) => s.replace(/[&<>"]/g, (c) => `&#${c.charCodeAt(0)};`);
 const n1 = (n: number) => +n.toFixed(1);
-const count = (n: number) => n === 1 ? "1 member" : `${n} members`;
+const code = (p: Place) => p.code ? ` data-region="${p.code}"` : "";
 
 // The name goes to the right of the petal, or to the left if something is in the way there.
 function drawName(p: Petal, all: Petal[], width: number): string {
   const start = p.x + p.r + 6, end = start + p.name.length * 8.5;
   const blocked = end > width || all.some((q) => q !== p && q.x + q.r > start && q.x - q.r < end && Math.abs(q.y - p.y) < q.r + 8);
-  return `<text class="name" x="${n1(blocked ? -p.r - 6 : p.r + 6)}" y="5"${blocked ? ' text-anchor="end"' : ""}>${escape(p.name)}</text>`;
+  return `<text class="name"${code(p)} x="${n1(blocked ? -p.r - 6 : p.r + 6)}" y="5"${blocked ? ' text-anchor="end"' : ""}>${escape(p.name)}</text>`;
 }
 
 function drawPetal(p: Petal, name = ""): string {
   const r = n1(p.r), size = n1(Math.min(p.r * 0.8, 20));
   const number = p.members > 10 ? `<text class="number${p.members < 20 ? " small" : ""}" y="${n1(size * 0.35)}" font-size="${size}">${p.members}</text>` : "";
-  return `<g transform="translate(${n1(p.x)} ${n1(p.y)})" data-label="${escape(p.name)}" data-count="${count(p.members)}">` +
+  return `<g transform="translate(${n1(p.x)} ${n1(p.y)})" data-label="${escape(p.name)}"${code(p)} data-count="${p.members}">` +
     `<g class="petal"><circle class="hit" r="${Math.max(r, 14)}"/><path d="M0 ${r}H-${r}V0A${r} ${r} 0 1 1 0 ${r}Z"/>${number}</g>${name}</g>`;
 }
 
 function draw(data: Data, base: { height: number; world: Land; europe: Land }): string {
   const { world, europe, height } = base;
-  const inEurope = (p: Place) => p.lat > EUROPE.south && p.lat < EUROPE.north && p.lon > EUROPE.west && p.lon < EUROPE.east;
   const place = (project: typeof equalEarth, land: Land) => (p: Place): Petal => {
     const [x, y] = project(p.lon, p.lat, land);
     return { ...p, x, y, r: UNIT * Math.sqrt(p.members) };
@@ -169,47 +183,56 @@ function draw(data: Data, base: { height: number; world: Land; europe: Land }): 
   const [left, top] = equalEarth(EUROPE.west, EUROPE.north, world);
   const [right, bottom] = equalEarth(EUROPE.east, EUROPE.south, world);
   const frame = `<path class="frame" d="M${n1(left)} ${n1(bottom)}V${n1(top + 14)}a14 14 0 0 1 14 -14H${n1(right - 14)}a14 14 0 0 1 14 14V${n1(bottom - 14)}a14 14 0 0 1 -14 14Z"/>`;
-  const date = new Date(data.date + "T12:00:00Z").toLocaleDateString("en-US", { dateStyle: "long", timeZone: "UTC" });
-  const nearSum = near.reduce((n, p) => n + p.members, 0);
-  const top3 = [...data.places].sort((a, b) => b.members - a.members).slice(0, 3).map((p) => `${p.name} (${p.members})`);
 
   return `<!-- Made by tools/member-map.ts. Do not edit by hand: run "quarto run tools/member-map.ts" to refresh it. -->
-
-\`\`\`{=html}
-<div class="member-map">
+<div class="member-map" dir="ltr" data-members="[[map_members]]">
 <figure class="member-world">
-<svg viewBox="0 0 ${world.width} ${height}" role="img" aria-label="World map of ${data.shown} members in ${data.places.length} countries and regions. The most members are in ${escape(top3.join(", "))}. The full list is below the map.">
+<svg viewBox="0 0 ${world.width} ${height}" role="img" aria-label="[[map_label]]">
 <path class="land" d="${world.land}"/>
 ${frame}
 ${petals.world.sort(big).map((p) => drawPetal(p, p.members >= LABEL_FROM ? drawName(p, petals.world, world.width) : "")).join("\n")}
 </svg>
 </figure>
 <figure class="member-europe">
-<svg viewBox="0 0 ${europe.width} ${height}" role="img" aria-label="Enlarged map of Europe and its neighbors with ${nearSum} members.">
+<svg viewBox="0 0 ${europe.width} ${height}" role="img" aria-label="[[map_europe]]">
 <path class="land" d="${europe.land}"/>
 ${petals.europe.sort(big).map((p) => drawPetal(p)).join("\n")}
 </svg>
-<figcaption>Europe and its neighbors: ${count(nearSum)}</figcaption>
+<figcaption>[[map_europe]]</figcaption>
 </figure>
 <div class="member-tip" hidden></div>
 </div>
-<p class="member-note">The larger the petal, the more members. The map shows ${data.shown} of our ${data.members} members: ${data.stated} told us their country, and ${data.byEmail} are placed by the country of their email address. Last updated ${date}.</p>
+<p class="member-note">[[map_note]] [[map_updated]]</p>
 <details class="member-list">
-<summary>Members by country</summary>
+<summary>[[map_list]]</summary>
 <ul>
-${data.places.map((p) => `<li><span>${escape(p.name)}</span> <span>${p.members}</span></li>`).join("\n")}
+${data.places.map((p) => `<li><span${code(p)}>${escape(p.name)}</span> <span>${p.members}</span></li>`).join("\n")}
 </ul>
 </details>
 <script>
 (() => {
   const map = document.querySelector(".member-map"), tip = map.querySelector(".member-tip");
+  // Names of countries and the date in the language of the page
+  const lang = document.documentElement.lang || "en";
+  if (!lang.startsWith("en")) {
+    const names = new Intl.DisplayNames([lang], { type: "region", style: "short" });
+    document.querySelectorAll(".map [data-region]").forEach((place) => {
+      const name = names.of(place.dataset.region);
+      if (place.dataset.label) place.dataset.label = name; else place.textContent = name;
+    });
+    const list = document.querySelector(".member-list ul"), order = new Intl.Collator(lang);
+    list.append(...[...list.children].sort((a, b) => order.compare(a.firstChild.textContent, b.firstChild.textContent)));
+  }
+  document.querySelectorAll(".member-note time").forEach((time) => {
+    time.textContent = new Date(time.dateTime + "T12:00:00Z").toLocaleDateString(lang === "en" ? "en-US" : lang + "-u-nu-latn", { dateStyle: "long", timeZone: "UTC" });
+  });
   const hide = () => { tip.hidden = true; };
   const show = (event) => {
     const petal = event.target.closest("[data-label]");
     if (!petal) return hide();
     const name = document.createElement("strong");
     name.textContent = petal.dataset.label;
-    tip.replaceChildren(name, petal.dataset.count);
+    tip.replaceChildren(name, map.dataset.members.replace("{n}", petal.dataset.count));
     tip.hidden = false;
     const box = map.getBoundingClientRect(), at = petal.querySelector("path").getBoundingClientRect();
     const middle = at.left + at.width / 2 - box.left, half = tip.offsetWidth / 2;
@@ -222,7 +245,6 @@ ${data.places.map((p) => `<li><span>${escape(p.name)}</span> <span>${p.members}<
   document.addEventListener("pointerdown", (event) => { if (!map.contains(event.target)) hide(); });
 })();
 </script>
-\`\`\`
 `;
 }
 

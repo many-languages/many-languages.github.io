@@ -1,12 +1,12 @@
 ---
 title: "Code of Conduct"
 description: "The ManyLanguages code of conduct and how to report an incident."
-date: "2023-08-03"
+date: "2026-12-28"
 ---
 
 ## **Code of conduct for ManyLanguages**
 
-Version 1.1
+Version 1.2
 
 **This is the current state of the code of conduct. We consider this document a living document. Please be aware that it is subject to changes as our governance structure, our tools as well as our channels of communication evolve.**
 

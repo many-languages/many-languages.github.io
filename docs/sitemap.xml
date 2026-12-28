@@ -1,47 +1,67 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
-    <loc>https://many-languages.com/index.html</loc>
-    <lastmod>2026-12-27T15:52:10.807Z</lastmod>
-  </url>
-  <url>
-    <loc>https://many-languages.com/about.html</loc>
-    <lastmod>2026-12-27T15:40:54.499Z</lastmod>
-  </url>
-  <url>
-    <loc>https://many-languages.com/calls.html</loc>
-    <lastmod>2026-12-27T15:32:19.523Z</lastmod>
-  </url>
-  <url>
-    <loc>https://many-languages.com/join.html</loc>
-    <lastmod>2026-12-27T15:32:19.523Z</lastmod>
+    <loc>https://many-languages.com/zh/index.html</loc>
+    <lastmod>2026-12-28T20:29:00.650Z</lastmod>
   </url>
   <url>
     <loc>https://many-languages.com/projects.html</loc>
     <lastmod>2026-12-27T15:40:54.499Z</lastmod>
   </url>
   <url>
-    <loc>https://many-languages.com/authorpolicy.html</loc>
-    <lastmod>2026-12-27T15:40:54.441Z</lastmod>
-  </url>
-  <url>
     <loc>https://many-languages.com/newsletter.html</loc>
     <lastmod>2026-12-27T15:32:19.524Z</lastmod>
   </url>
   <url>
-    <loc>https://many-languages.com/studypolicy.html</loc>
-    <lastmod>2026-12-27T15:40:54.463Z</lastmod>
+    <loc>https://many-languages.com/index.html</loc>
+    <lastmod>2026-12-28T20:29:00.649Z</lastmod>
   </url>
   <url>
-    <loc>https://many-languages.com/peoplepolicy.html</loc>
-    <lastmod>2026-12-27T15:40:54.461Z</lastmod>
+    <loc>https://many-languages.com/es/index.html</loc>
+    <lastmod>2026-12-28T20:29:00.650Z</lastmod>
+  </url>
+  <url>
+    <loc>https://many-languages.com/de/index.html</loc>
+    <lastmod>2026-12-28T20:30:41.893Z</lastmod>
+  </url>
+  <url>
+    <loc>https://many-languages.com/calls.html</loc>
+    <lastmod>2026-12-27T15:32:19.523Z</lastmod>
+  </url>
+  <url>
+    <loc>https://many-languages.com/ar/index.html</loc>
+    <lastmod>2026-12-28T20:29:00.650Z</lastmod>
+  </url>
+  <url>
+    <loc>https://many-languages.com/about.html</loc>
+    <lastmod>2026-12-27T15:40:54.499Z</lastmod>
+  </url>
+  <url>
+    <loc>https://many-languages.com/authorpolicy.html</loc>
+    <lastmod>2026-12-28T20:29:00.601Z</lastmod>
   </url>
   <url>
     <loc>https://many-languages.com/cocpolicy.html</loc>
-    <lastmod>2026-12-27T15:41:50.001Z</lastmod>
+    <lastmod>2026-12-28T20:29:00.603Z</lastmod>
   </url>
   <url>
     <loc>https://many-languages.com/education.html</loc>
     <lastmod>2026-12-27T15:32:19.523Z</lastmod>
+  </url>
+  <url>
+    <loc>https://many-languages.com/fr/index.html</loc>
+    <lastmod>2026-12-28T20:29:00.650Z</lastmod>
+  </url>
+  <url>
+    <loc>https://many-languages.com/join.html</loc>
+    <lastmod>2026-12-27T15:32:19.523Z</lastmod>
+  </url>
+  <url>
+    <loc>https://many-languages.com/peoplepolicy.html</loc>
+    <lastmod>2026-12-28T20:29:00.602Z</lastmod>
+  </url>
+  <url>
+    <loc>https://many-languages.com/studypolicy.html</loc>
+    <lastmod>2026-12-28T20:29:00.602Z</lastmod>
   </url>
 </urlset>

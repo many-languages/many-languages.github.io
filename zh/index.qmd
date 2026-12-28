@@ -1,0 +1,54 @@
+---
+# How to edit this page: see TRANSLATING.md
+lang: zh
+title: "ManyLanguages"
+# For search engines and link previews
+description: |
+  ManyLanguages 是一个分布于全球的语言科学实验室网络，为通过民主方式选出的研究项目协调数据收集工作。
+
+page-layout: full
+toc: false
+title-block-style: none
+body-classes: home
+
+text:
+  # Shown under the list of languages. Remove the first sentence once a fluent speaker has checked the page.
+  note: |
+    本译文为草稿。其他页面为英文。
+
+  # Top of the page
+  lead: |
+    ManyLanguages 是一个分布于全球的语言科学实验室网络，为通过民主方式选出的研究项目协调数据收集工作。
+  join_button: |
+    加入 ManyLanguages
+  projects_title: |
+    项目
+
+  # Vision
+  vision_title: |
+    我们的愿景
+  vision: |
+    我们的使命是促进语言科学研究者之间的联系，使语言科学所涵盖的语言、参与者、研究者和项目更加多样化。我们支持一个持续、多元、包容的分布式实验室网络，以此推动整个语言科学领域的证据收集。我们秉持开放科学的原则，共享该网络收集的数据、材料、译文及其他研究成果。我们努力吸纳语言科学各个领域的研究，为思想交流、学术探索和广泛参与营造包容、多元的环境。
+  contact: |
+    联系我们：[many-languages at googlegroups dot com](mailto:many-languages@googlegroups.com)。
+
+  # Member map. The words in {braces} are filled in with the current numbers: keep them as they are.
+  map_title: |
+    我们的成员在哪里
+  map_note: |
+    花瓣越大，成员越多。地图显示了我们 {members} 名成员中的 {shown} 名：其中 {stated} 名告知了所在国家或地区，{by_email} 名根据其电子邮件地址所属的国家或地区标注。
+  map_updated: |
+    最近更新：{date}。
+  map_members: |
+    成员：{n}
+  map_europe: |
+    欧洲及邻近地区：{europe} 名成员
+  map_list: |
+    各国家和地区的成员人数
+  map_label: |
+    世界地图，显示 {places} 个国家和地区的 {shown} 名成员。完整列表见地图下方。
+  map_quiz: |
+    地图上还没有您？请在 [Canvas](https://canvas.psysciacc.org) 的 ManyLanguages 课程中完成“Member information”测验。您也可以查看[最新成员人数](https://shiny.thedoomlab.com/psadata/ManyLanguagesMap/)。
+---
+
+{{< include /_home.qmd >}}

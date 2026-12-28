@@ -1,0 +1,55 @@
+---
+# How to edit this page: see TRANSLATING.md
+lang: ar
+dir: rtl
+title: "ManyLanguages"
+# For search engines and link previews
+description: |
+  ManyLanguages شبكة عالمية من مختبرات علوم اللغة تنسّق جمع البيانات لدراسات تُختار بطريقة ديمقراطية.
+
+page-layout: full
+toc: false
+title-block-style: none
+body-classes: home
+
+text:
+  # Shown under the list of languages. Remove the first sentence once a fluent speaker has checked the page.
+  note: |
+    هذه الترجمة مسودة. الصفحات الأخرى باللغة الإنجليزية.
+
+  # Top of the page
+  lead: |
+    ManyLanguages شبكة عالمية من مختبرات علوم اللغة تنسّق جمع البيانات لدراسات تُختار بطريقة ديمقراطية.
+  join_button: |
+    انضم إلى ManyLanguages
+  projects_title: |
+    المشاريع
+
+  # Vision
+  vision_title: |
+    رؤيتنا
+  vision: |
+    مهمتنا هي تيسير التواصل بين الباحثين في علوم اللغة من أجل تنويع اللغات والمشاركين والباحثين والمشاريع الممثَّلة في هذه العلوم. وسنيسّر جمع الأدلة في مختلف مجالات علوم اللغة من خلال دعم شبكة موزّعة من المختبرات تتسم بالاستمرارية والتنوع والشمول. ونتبنى مبادئ العلم المفتوح بمشاركة ما تجمعه الشبكة من بيانات ومواد وترجمات وغيرها من مخرجات البحث. ونسعى إلى إشراك الأبحاث من مختلف أطياف علوم اللغة، وإلى تهيئة بيئة شاملة ومتنوعة للأفكار والبحث والمشاركة.
+  contact: |
+    راسلونا على [many-languages at googlegroups dot com](mailto:many-languages@googlegroups.com).
+
+  # Member map. The words in {braces} are filled in with the current numbers: keep them as they are.
+  map_title: |
+    أين يوجد أعضاؤنا
+  map_note: |
+    كلما كبرت البتلة زاد عدد الأعضاء. تعرض الخريطة {shown} من أصل {members} من أعضائنا: {stated} منهم أخبرونا ببلدهم، و{by_email} وُضعوا بحسب بلد عنوان بريدهم الإلكتروني.
+  map_updated: |
+    آخر تحديث: {date}.
+  map_members: |
+    عدد الأعضاء: {n}
+  map_europe: |
+    أوروبا وجوارها، عدد الأعضاء: {europe}
+  map_list: |
+    الأعضاء بحسب البلد
+  map_label: |
+    خريطة العالم. عدد الأعضاء: {shown}. عدد البلدان والمناطق: {places}. القائمة الكاملة أسفل الخريطة.
+  map_quiz: |
+    لم تظهر على الخريطة بعد؟ أكمل اختبار «Member information» في مقرر ManyLanguages على [Canvas](https://canvas.psysciacc.org). ويمكنك أيضًا الاطلاع على [أعداد الأعضاء الحالية](https://shiny.thedoomlab.com/psadata/ManyLanguagesMap/).
+---
+
+{{< include /_home.qmd >}}
